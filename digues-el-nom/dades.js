@@ -34,5 +34,19 @@ window.JUGADORS = [
   { nom: "Aubameyang", foto: "pierre-emerick-aubameyang", noms: ["aubameyang", "auba", "obameyang"] },
   { nom: "Aitana Bonmatí", foto: "aitana-bonmati", noms: ["aitana", "bonmati", "aitana bonmati"] },
   { nom: "Clàudia Pina", foto: "claudia-pina", noms: ["pina", "claudia pina"] },
-  { nom: "Cata Coll", foto: "cata-coll", noms: ["cata", "cata coll"] }
+  { nom: "Cata Coll", foto: "cata-coll", noms: ["cata", "cata coll"] },
+  // noms complicats de pronunciar (dificil: true -> en surt un de cada tres cartes)
+  { nom: "Heung-min Son", foto: "son-heung-min", noms: ["son", "sonny", "heung min son", "son heung min", "heu ming soon"], dificil: true },
+  { nom: "Wojciech Szczęsny", foto: "wojciech-szczesny", noms: ["szczesny", "chesny", "chezny", "stesny", "wojciech"], dificil: true },
+  { nom: "Emmanuel Adebayor", foto: "emmanuel-adebayor", noms: ["adebayor"], dificil: true },
+  { nom: "Johan Cruyff", foto: "johan-cruyff", noms: ["cruyff", "cruif", "cruiff", "johan"], dificil: true },
+  { nom: "Ronald Koeman", foto: "ronald-koeman", noms: ["koeman", "cuman", "kuman", "coeman"], dificil: true },
+  { nom: "Mario Götze", foto: "mario-gotze", noms: ["gotze", "goetze", "gotse", "gutse"], dificil: true },
+  { nom: "Bastian Schweinsteiger", foto: "bastian-schweinsteiger", noms: ["schweinsteiger", "suainstaiger", "chuainstaiger", "bastian"], dificil: true },
+  { nom: "Manuel Neuer", foto: "manuel-neuer", noms: ["neuer", "noier"], dificil: true },
+  { nom: "Dominik Szoboszlai", foto: "dominik-szoboszlai", noms: ["szoboszlai", "soboslai", "soboslay", "choboslai"], dificil: true },
+  { nom: "Marco Reus", foto: "marco-reus", noms: ["reus", "rois"], dificil: true },
+  { nom: "İlkay Gündoğan", foto: "ilkay-gundogan", noms: ["gundogan", "ilkay"], dificil: true },
+  { nom: "Zlatan Ibrahimović", foto: "zlatan-ibrahimovic", noms: ["ibrahimovic", "zlatan", "ibra"], dificil: true },
+  { nom: "Henrikh Mkhitaryan", foto: "henrikh-mkhitaryan", noms: ["mkhitaryan", "mikitarian", "miquitarian", "mekhitaryan"], dificil: true }
 ];
