@@ -79,3 +79,5 @@
 - img/estadis/puskas-arena.jpg: Puskás Aréna · Puskás_Aréna_01.jpg · OD Pictures · CC BY-SA 4.0 · https://en.wikipedia.org/wiki/File:Pusk%C3%A1s_Ar%C3%A9na_01.jpg
 - img/estadis/olimpic-atenes.jpg: Athens Olympic Stadium · Panathinaikos_Inter_CL2008_09_b.jpg · Sportingn · Public domain · https://en.wikipedia.org/wiki/File:Panathinaikos_Inter_CL2008_09_b.jpg
 - img/estadis/olimpic-berlin.jpg: Olympiastadion (Berlin) · Olympiastadion_Berlin-Marathontor-msu-2020-3139.jpg · Matthias Süßen · CC BY-SA 4.0 · https://en.wikipedia.org/wiki/File:Olympiastadion_Berlin-Marathontor-msu-2020-3139.jpg
+- img/estadis/riazor.jpg: Estadio Riazor · Estadioriazor2023.jpg · Lisímaco de Egipto · CC0 · https://en.wikipedia.org/wiki/File:Estadioriazor2023.jpg
+- img/estadis/kingdom-arena.jpg: Kingdom Arena · Kingdom_Arena_Logo.svg · Cergun62 · CC BY 4.0 · https://en.wikipedia.org/wiki/File:Kingdom_Arena_Logo.svg
