@@ -24,7 +24,7 @@ window.ESTADIS = {
   "parc-ol": { nom: "Parc OL", escuts: ["parc-ol"] },
   "olimpico": { nom: "Estadi Olímpic de Roma", escuts: ["roma", "lazio"] },
   "lusail": { nom: "Lusail", escuts: [] },
-  "maracana": { nom: "Maracanã", escuts: [] },
+  "maracana": { nom: "Maracanà", escuts: [] },
   "principality": { nom: "Cardiff (Principality)", escuts: ["principality"] },
   "luzhniki": { nom: "Luzhniki (Moscou)", escuts: [] },
   "olimpiyskiy": { nom: "Olímpic de Kíiv", escuts: ["olimpiyskiy"] },
@@ -58,7 +58,7 @@ window.ESTADIS = {
 window.PREGUNTES = [
   { q: "Quin estadi té *MÉS* capacitat?",
     op: ["bernabeu", "old-trafford", "da-luz", "allianz-arena"], ok: 0,
-    x: ["83.186 seients", "74.158 seients", "68.118 seients", "75.024 seients"] },
+    x: ["83.186 seients", "75.635 seients", "68.118 seients", "75.024 seients"] },
   { q: "A quin estadi *NO* ha guanyat mai la Champions el Reial Madrid?",
     op: ["parc-des-princes", "san-siro", "wembley", "camp-nou"], ok: 3,
     x: ["Guanya el 1956 i perd el 1981", "Guanya el 2016, a penals", "Guanya el 2024: la 15a", "Mai hi ha jugat una final"] },
@@ -90,6 +90,6 @@ window.PREGUNTES = [
     op: ["olimpic-atenes", "bernabeu", "olimpic-berlin", "puskas-arena"], ok: 0,
     x: ["1994: perd 0-4 amb el Milan", "Cap final del Barça", "2015: guanya 3-1 a la Juventus", "2026: final PSG-Arsenal"] },
   { q: "A quin estadi *NO* ha guanyat mai Simeone com a entrenador?",
-    op: ["allianz-arena", "san-mames", "anfield", "stamford-bridge"], ok: 0,
-    x: ["Mai hi ha guanyat", "Hi ha guanyat en Lliga", "Hi va guanyar el 2020 (2-3)", "Hi va guanyar el 2014 (1-3)"] }
+    op: ["camp-nou", "san-mames", "anfield", "stamford-bridge"], ok: 0,
+    x: ["Mai hi ha guanyat en Lliga", "Hi ha guanyat en Lliga", "Hi va guanyar el 2020 (2-3)", "Hi va guanyar el 2014 (1-3)"] }
 ];
