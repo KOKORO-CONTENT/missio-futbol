@@ -355,6 +355,13 @@ window.PISTES = {
 
 // Fotos (img/jugadors/): nom -> fitxer
 window.FOTOS = {
+  "Diego Cholo Simeone": "diego-cholo-simeone.jpg",
+  "David Luiz": "david-luiz.jpg",
+  "Willian": "willian.jpg",
+  "Rafinha": "rafinha.jpg",
+  "Xavi Simons": "xavi-simons.jpg",
+  "Arnau Tenas": "arnau-tenas.jpg",
+  "Marc Guiu": "marc-guiu.jpg",
   "Casemiro": "casemiro.jpg",
   "Lionel Messi": "lionel-messi.jpg",
   "Neymar": "neymar.jpg",
