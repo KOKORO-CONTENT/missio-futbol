@@ -89,7 +89,10 @@ window.PREGUNTES = [
   { q: "A quin estadi ha perdut una final de Champions el *BARÇA*?",
     op: ["olimpic-atenes", "bernabeu", "olimpic-berlin", "puskas-arena"], ok: 0,
     x: ["1994: perd 0-4 amb el Milan", "Cap final del Barça", "2015: guanya 3-1 a la Juventus", "2026: final PSG-Arsenal"] },
-  { q: "A quin estadi *NO* ha guanyat mai Simeone com a entrenador?",
-    op: ["camp-nou", "san-mames", "anfield", "stamford-bridge"], ok: 0,
-    x: ["Mai hi ha guanyat en Lliga", "Hi ha guanyat en Lliga", "Hi va guanyar el 2020 (2-3)", "Hi va guanyar el 2014 (1-3)"] }
+  { q: "A quin estadi ha estat *EXPULSAT* Hansi Flick?", f: "hansi-flick",
+    op: ["villamarin", "metropolitano", "rcde", "coliseum"], ok: 0,
+    x: ["Vermella el 7-12-2024 (Betis 2-2 Barça)", "No l'han expulsat", "No l'han expulsat", "No l'han expulsat"] },
+  { q: "Quin estadi té *COBERTA* a les graderies?",
+    op: ["sanchez-pizjuan", "camp-nou", "mestalla", "rcde"], ok: 3,
+    x: ["Coberta només en part", "Coberta només en part", "Coberta només en part", "92% de places cobertes"] }
 ];
