@@ -1,6 +1,11 @@
 // Escuts (o banderes) dels clubs i seleccions de les trajectòries que no són a la baralla: nom tal com surt a la trajectòria -> imatge.
 // Filials (Barça B, Castilla...) amb l'escut del club; seleccions amb la bandera. Escuts de Transfermarkt (eines: veure la sessió del joc).
 window.ESCUTS_EXTRA = {
+ "Mèxic": "img/escuts/x-mexic.png",
+ "Pachuca": "img/escuts/x-pachuca.png",
+ "Osasuna": "img/escuts/x-osasuna.png",
+ "Leganés": "img/escuts/x-leganes.png",
+ "Atlético de Madrid": "img/escuts/atletico.png",
  "PSV": "img/escuts/x-psv.png",
  "Feyenoord": "img/escuts/x-feyenoord.png",
  "Southampton": "img/escuts/x-southampton.png",
