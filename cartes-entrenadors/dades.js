@@ -1,6 +1,6 @@
 // "Cartes entrenadors" (2 jugadors). Cartes: clubs i seleccions; a la taula en surten 5 alhora, sempre amb com a mínim una resposta.
 // El jugador amb torn (A = jugador 1, L = jugador 2) pre-selecciona 3, 4 o 5 cartes i escriu un entrenador que hagi dirigit TOTS els equips triats.
-// Cada carta val 1 punt; amb un ple (5 cartes) són 5 + 3 punts extra.
+// Cada carta val 1 punt; un ple (5 cartes) són 5 punts. Cada carta vàlida que no es tria resta 1 punt.
 // 10 rondes en total entre els dos jugadors (RONDES). El Barça surt a la taula a la primera ronda; després, a l'atzar. L'Espanyol surt en una de les rondes finals.
 // A cada ronda l'entrenador pot lligar 3, 4 o 5 cartes (a l'atzar) i no es repeteixen entrenadors.
 // Ordre d'una ronda: es demana torn (A o L; el primer que el demana) -> tria cartes -> escriu l'entrenador -> encert (cartell, es tanca amb un clic o l'espai).
@@ -13,14 +13,17 @@
 window.TITOL = ["Entrenadors", "Quin entrenador?"];
 window.MIN = 3;
 window.MAX = 5;
-window.PLE_EXTRA = 3;
+window.PLE_EXTRA = 0;           // punts de més per un ple
 window.BARCA_RONDES = 1;           // el Barça surt a la taula només a la primera ronda; després és aleatori
 window.TACTIL = false;             // false: sense seguiment de la mà (càmera) ni tocs a la pantalla; només ratolí
-window.NOMES = ["Pep Guardiola", "José Mourinho", "Xabi Alonso", "Hansi Flick", "Ronald Koeman", "Ernesto Valverde", "Mauricio Pochettino", "Luis Enrique", "Rafa Benítez", "Míchel Sánchez", "Javier Aguirre"];   // només aquests entrenadors (decisió de l'equip)
+window.NOMES = ["Pep Guardiola", "José Mourinho", "Xabi Alonso", "Hansi Flick", "Ronald Koeman", "Ernesto Valverde", "Mauricio Pochettino", "Luis Enrique", "Rafa Benítez", "Míchel Sánchez", "Javier Aguirre", "Enzo Maresca"];   // només aquests entrenadors (decisió de l'equip)
 window.RONDES = 10;               // rondes en total entre els dos jugadors
 window.RONDES_ESPANYOL = [8, 9, 10]; // l'Espanyol surt en una d'aquestes rondes finals (a l'atzar)
 // taula fixa de la ronda de l'Espanyol (les 5 de Javier Aguirre); les altres quatre no surten a cap altra ronda
 window.TAULA_ESPANYOL = ["espanyol", "sel-japo", "zaragoza", "mallorca", "monterrey"];
+// ronda d'Enzo Maresca: les seves 3 cartes barrejades amb 2 equips que no lliguen amb cap entrenador de 3 cartes
+window.TAULA_MARESCA = ["city", "parma", "leicester"];
+window.RONDES_MARESCA = [3, 4, 5, 6, 7];
 window.ERRORS_MAX = 6;            // torns fallats (entre els dos) en una ronda abans que es reveli l'entrenador sense punts
 window.SVG = ["sel-catalunya"];    // escuts en SVG (la resta, PNG)
 // [id (img/escuts/<id>.png), nom]; sel-* = seleccions (bandera)
@@ -77,13 +80,16 @@ window.EQUIPS = [
   ["sel-japo", "Japó"],
   ["zaragoza", "Saragossa"],
   ["mallorca", "Mallorca"],
-  ["monterrey", "Monterrey"]
+  ["monterrey", "Monterrey"],
+  ["parma", "Parma"],
+  ["leicester", "Leicester"]
 ];
 // codi (img/banderes/<codi>.png; "es-ct" = senyera, .svg) -> nom del país
 window.PAISOS = { "es": "Espanya", "es-ct": "Catalunya", "it": "Itàlia", "pt": "Portugal", "ar": "Argentina", "de": "Alemanya", "cl": "Xile", "gb-eng": "Anglaterra", "gb-sct": "Escòcia", "fr": "França", "nl": "Països Baixos", "br": "Brasil", "mx": "Mèxic" };
 // [nom, equips de la baralla que ha dirigit, paraules que es donen per bones, foto (img/cares), trajectòria [[anys, equip, id escut (si és a la baralla)]], nacionalitat (codi de PAISOS)]
 window.ENTRENADORS = [
   ["Javier Aguirre", ["espanyol", "sel-japo", "zaragoza", "mallorca", "monterrey", "valencia"], ["aguirre", "javier aguirre", "vasco aguirre"], "javier-aguirre", [["1995–96", "Atlante"], ["1998–01", "Pachuca"], ["2001–02", "Mèxic"], ["2002–06", "Osasuna"], ["2006–09", "Atlético de Madrid"], ["2009–10", "Mèxic"], ["2010–11", "Saragossa", "zaragoza"], ["2012–14", "Espanyol", "espanyol"], ["2014–15", "Japó", "sel-japo"], ["2015–17", "Al-Wahda"], ["2018–19", "Egipte"], ["2019–20", "Leganés"], ["2020–22", "Monterrey", "monterrey"], ["2022–24", "Mallorca", "mallorca"], ["2024–26", "Mèxic"], ["2026–", "València", "valencia"]], "mx"],
+  ["Enzo Maresca", ["parma", "leicester", "chelsea", "city"], ["maresca", "enzo maresca", "enzo"], "enzo-maresca", [["2021", "Parma", "parma"], ["2023–24", "Leicester", "leicester"], ["2024–26", "Chelsea", "chelsea"], ["2026–", "Manchester City", "city"]], "it"],
   ["Ronald Koeman", ["ajax", "benfica", "valencia", "everton", "barcelona", "sel-paisos-baixos"], ["koeman", "ronald", "ronald koeman"], "ronald-koeman", [["2001–05", "Ajax", "ajax"], ["2005–06", "Benfica", "benfica"], ["2006–07", "PSV"], ["2007–08", "València", "valencia"], ["2011–14", "Feyenoord"], ["2014–16", "Southampton"], ["2016–17", "Everton", "everton"], ["2018–20", "Països Baixos", "sel-paisos-baixos"], ["2020–21", "Barça", "barcelona"], ["2023–26", "Països Baixos", "sel-paisos-baixos"]], "nl"],
   ["Rafa Benítez", ["valencia", "liverpool", "everton", "celta", "inter", "chelsea", "napoli", "madrid"], ["benitez", "rafa benitez", "rafa"], "rafa-benitez", [["2001–04", "València", "valencia"], ["2004–10", "Liverpool", "liverpool"], ["2010", "Inter", "inter"], ["2012–13", "Chelsea", "chelsea"], ["2013–15", "Nàpols", "napoli"], ["2015–16", "Reial Madrid", "madrid"], ["2016–19", "Newcastle"], ["2019–21", "Dalian Pro"], ["2021–22", "Everton", "everton"], ["2023–24", "Celta", "celta"]], "es"],
   ["Míchel Sánchez", ["rayo", "huesca", "girona", "ajax"], ["michel", "míchel", "michel sanchez", "miguel angel sanchez"], "michel", [["2017–19", "Rayo Vallecano", "rayo"], ["2019–21", "Osca", "huesca"], ["2021–26", "Girona", "girona"], ["2026–", "Ajax", "ajax"]], "es"],
