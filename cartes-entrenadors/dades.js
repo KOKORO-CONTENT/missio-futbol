@@ -11,6 +11,7 @@
 // Trajectòries: Viquipèdia (infobox), generat amb eines/construeix_dades.py. Els filials (Barça B...) no compten com a l'equip.
 // Pistes (botó "Pista"): 1r clic = nacionalitat de l'entrenador (la senyera si és català); 2n clic = les cartes lligades.
 window.TITOL = ["Entrenadors", "Quin entrenador?"];
+window.NOMS = ["Ubieto", "Bonsi"];   // jugador 1 (tecla A) i jugador 2 (tecla L)
 window.MIN = 3;
 window.MAX = 5;
 window.PLE_EXTRA = 0;           // punts de més per un ple
