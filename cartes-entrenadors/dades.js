@@ -1,7 +1,7 @@
 // "Cartes entrenadors" (2 jugadors). Cartes: clubs i seleccions; a la taula en surten 5 alhora, sempre amb com a mínim una resposta.
 // El jugador amb torn (A = jugador 1, L = jugador 2) pre-selecciona 3, 4 o 5 cartes i escriu un entrenador que hagi dirigit TOTS els equips triats.
 // Cada carta val 1 punt; un ple (5 cartes) són 5 punts. Cada carta vàlida que no es tria resta 1 punt.
-// 10 rondes en total entre els dos jugadors (RONDES). El Barça surt a la taula a la primera ronda; després, a l'atzar. L'Espanyol surt en una de les rondes finals.
+// 16 rondes en total entre els dos jugadors (RONDES), una per entrenador i amb una sola resposta a cada ronda. El Barça surt a la taula a la primera ronda; després, a l'atzar. L'Espanyol surt en una de les rondes finals.
 // A cada ronda l'entrenador pot lligar 3, 4 o 5 cartes (a l'atzar) i no es repeteixen entrenadors.
 // Ordre d'una ronda: es demana torn (A o L; el primer que el demana) -> tria cartes -> escriu l'entrenador -> encert (cartell, es tanca amb un clic o l'espai).
 // Error: surt la 1a pista (es clica i es revela la nacionalitat); han de tornar a demanar torn (qui ha fallat no pot fins que falli l'altre).
@@ -18,9 +18,9 @@ window.PLE_EXTRA = 0;           // punts de més per un ple
 window.BARCA_RONDES = 1;           // el Barça surt a la taula només a la primera ronda; després és aleatori
 window.TACTIL = false;             // false: sense seguiment de la mà (càmera) ni tocs a la pantalla; només ratolí
 window.NOMES = ["Pep Guardiola", "José Mourinho", "Xabi Alonso", "Hansi Flick", "Ronald Koeman", "Ernesto Valverde", "Mauricio Pochettino", "Luis Enrique", "Rafa Benítez", "Míchel Sánchez", "Javier Aguirre", "Enzo Maresca", "Jagoba Arrasate", "Luciano Spalletti", "Antonio Hidalgo", "Manuel Pellegrini"];   // només aquests entrenadors (decisió de l'equip)
-window.RONDES = 10;               // rondes en total entre els dos jugadors
-window.RONDES_ESPANYOL = [8, 9, 10]; // l'Espanyol surt en una d'aquestes rondes finals (a l'atzar)
-// Entrenadors amb taula fixa: cadascun surt en una ronda (de la 2 a la 10, a l'atzar) i les úniques opcions bones són aquestes cartes;
+window.RONDES = 16;               // una ronda per entrenador: els 16 de NOMES surten a cada partida
+window.RONDES_ESPANYOL = [14, 15, 16]; // l'Espanyol surt en una d'aquestes rondes finals (a l'atzar)
+// Entrenadors amb taula fixa: cadascun surt en una ronda (de la 2 a la 16, a l'atzar) i les úniques opcions bones són aquestes cartes;
 // la taula s'omple fins a 5 amb equips que no ha dirigit i que no donen cap altra resposta. No són resposta a cap altra ronda.
 window.TAULES_FIXES = {
   "Javier Aguirre": ["sel-japo", "zaragoza", "monterrey"],
