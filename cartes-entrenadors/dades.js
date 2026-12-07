@@ -16,14 +16,19 @@ window.MAX = 5;
 window.PLE_EXTRA = 0;           // punts de més per un ple
 window.BARCA_RONDES = 1;           // el Barça surt a la taula només a la primera ronda; després és aleatori
 window.TACTIL = false;             // false: sense seguiment de la mà (càmera) ni tocs a la pantalla; només ratolí
-window.NOMES = ["Pep Guardiola", "José Mourinho", "Xabi Alonso", "Hansi Flick", "Ronald Koeman", "Ernesto Valverde", "Mauricio Pochettino", "Luis Enrique", "Rafa Benítez", "Míchel Sánchez", "Javier Aguirre", "Enzo Maresca"];   // només aquests entrenadors (decisió de l'equip)
+window.NOMES = ["Pep Guardiola", "José Mourinho", "Xabi Alonso", "Hansi Flick", "Ronald Koeman", "Ernesto Valverde", "Mauricio Pochettino", "Luis Enrique", "Rafa Benítez", "Míchel Sánchez", "Javier Aguirre", "Enzo Maresca", "Jagoba Arrasate", "Luciano Spalletti", "Antonio Hidalgo", "Manuel Pellegrini"];   // només aquests entrenadors (decisió de l'equip)
 window.RONDES = 10;               // rondes en total entre els dos jugadors
 window.RONDES_ESPANYOL = [8, 9, 10]; // l'Espanyol surt en una d'aquestes rondes finals (a l'atzar)
-// taula fixa de la ronda de l'Espanyol (les 5 de Javier Aguirre); les altres quatre no surten a cap altra ronda
-window.TAULA_ESPANYOL = ["espanyol", "sel-japo", "zaragoza", "mallorca", "monterrey"];
-// ronda d'Enzo Maresca: les seves 3 cartes barrejades amb 2 equips que no lliguen amb cap entrenador de 3 cartes
-window.TAULA_MARESCA = ["city", "parma", "leicester"];
-window.RONDES_MARESCA = [3, 4, 5, 6, 7];
+// Entrenadors amb taula fixa: cadascun surt en una ronda (de la 2 a la 10, a l'atzar) i les úniques opcions bones són aquestes cartes;
+// la taula s'omple fins a 5 amb equips que no ha dirigit i que no donen cap altra resposta. No són resposta a cap altra ronda.
+window.TAULES_FIXES = {
+  "Javier Aguirre": ["sel-japo", "zaragoza", "monterrey"],
+  "Enzo Maresca": ["city", "parma", "leicester"],
+  "Jagoba Arrasate": ["osasuna", "realsociedad", "mallorca"],
+  "Luciano Spalletti": ["juventus", "inter", "napoli"],
+  "Antonio Hidalgo": ["deportivo", "sabadell", "huesca", "larnaca"],
+  "Manuel Pellegrini": ["betis", "westham", "city", "malaga"]
+};
 window.ERRORS_MAX = 6;            // torns fallats (entre els dos) en una ronda abans que es reveli l'entrenador sense punts
 window.SVG = ["sel-catalunya"];    // escuts en SVG (la resta, PNG)
 // [id (img/escuts/<id>.png), nom]; sel-* = seleccions (bandera)
@@ -82,12 +87,22 @@ window.EQUIPS = [
   ["mallorca", "Mallorca"],
   ["monterrey", "Monterrey"],
   ["parma", "Parma"],
-  ["leicester", "Leicester"]
+  ["leicester", "Leicester"],
+  ["osasuna", "Osasuna"],
+  ["realsociedad", "Reial Societat"],
+  ["deportivo", "Deportivo"],
+  ["sabadell", "Sabadell"],
+  ["larnaca", "AEK Larnaca"],
+  ["westham", "West Ham"],
+  ["malaga", "Màlaga"]
 ];
 // codi (img/banderes/<codi>.png; "es-ct" = senyera, .svg) -> nom del país
 window.PAISOS = { "es": "Espanya", "es-ct": "Catalunya", "it": "Itàlia", "pt": "Portugal", "ar": "Argentina", "de": "Alemanya", "cl": "Xile", "gb-eng": "Anglaterra", "gb-sct": "Escòcia", "fr": "França", "nl": "Països Baixos", "br": "Brasil", "mx": "Mèxic" };
 // [nom, equips de la baralla que ha dirigit, paraules que es donen per bones, foto (img/cares), trajectòria [[anys, equip, id escut (si és a la baralla)]], nacionalitat (codi de PAISOS)]
 window.ENTRENADORS = [
+  ["Jagoba Arrasate", ["osasuna", "realsociedad", "mallorca"], ["arrasate", "jagoba", "jagoba arrasate"], "jagoba-arrasate", [["2007–08", "Berriatu"], ["2008–10", "Elgoibar"], ["2013–14", "Reial Societat", "realsociedad"], ["2015–18", "Numancia"], ["2018–24", "Osasuna", "osasuna"], ["2024–26", "Mallorca", "mallorca"], ["2026–", "Osasuna", "osasuna"]], "es"],
+  ["Luciano Spalletti", ["juventus", "inter", "napoli", "roma"], ["spalletti", "spalleti", "spalleri", "luciano spalletti", "luciano"], "luciano-spalletti", [["1994–98", "Empoli"], ["1998–99", "Sampdoria"], ["1999–00", "Venezia"], ["2001", "Udinese"], ["2001–02", "Ancona"], ["2002–05", "Udinese"], ["2005–09", "Roma", "roma"], ["2009–14", "Zenit"], ["2016–17", "Roma", "roma"], ["2017–19", "Inter", "inter"], ["2021–23", "Nàpols", "napoli"], ["2023–25", "Itàlia"], ["2025–", "Juventus", "juventus"]], "it"],
+  ["Antonio Hidalgo", ["deportivo", "sabadell", "huesca", "larnaca"], ["hidalgo", "antonio hidalgo"], "antonio-hidalgo", [["2016", "Granollers"], ["2016–19", "AEK Larnaca", "larnaca"], ["2019–21", "Sabadell", "sabadell"], ["2022–23", "Sevilla Atlètic"], ["2023–25", "Osca", "huesca"], ["2025–", "Deportivo", "deportivo"]], "es-ct"],
   ["Javier Aguirre", ["espanyol", "sel-japo", "zaragoza", "mallorca", "monterrey", "valencia"], ["aguirre", "javier aguirre", "vasco aguirre"], "javier-aguirre", [["1995–96", "Atlante"], ["1998–01", "Pachuca"], ["2001–02", "Mèxic"], ["2002–06", "Osasuna"], ["2006–09", "Atlético de Madrid"], ["2009–10", "Mèxic"], ["2010–11", "Saragossa", "zaragoza"], ["2012–14", "Espanyol", "espanyol"], ["2014–15", "Japó", "sel-japo"], ["2015–17", "Al-Wahda"], ["2018–19", "Egipte"], ["2019–20", "Leganés"], ["2020–22", "Monterrey", "monterrey"], ["2022–24", "Mallorca", "mallorca"], ["2024–26", "Mèxic"], ["2026–", "València", "valencia"]], "mx"],
   ["Enzo Maresca", ["parma", "leicester", "chelsea", "city"], ["maresca", "enzo maresca", "enzo"], "enzo-maresca", [["2021", "Parma", "parma"], ["2023–24", "Leicester", "leicester"], ["2024–26", "Chelsea", "chelsea"], ["2026–", "Manchester City", "city"]], "it"],
   ["Ronald Koeman", ["ajax", "benfica", "valencia", "everton", "barcelona", "sel-paisos-baixos"], ["koeman", "ronald", "ronald koeman"], "ronald-koeman", [["2001–05", "Ajax", "ajax"], ["2005–06", "Benfica", "benfica"], ["2006–07", "PSV"], ["2007–08", "València", "valencia"], ["2011–14", "Feyenoord"], ["2014–16", "Southampton"], ["2016–17", "Everton", "everton"], ["2018–20", "Països Baixos", "sel-paisos-baixos"], ["2020–21", "Barça", "barcelona"], ["2023–26", "Països Baixos", "sel-paisos-baixos"]], "nl"],
@@ -105,7 +120,7 @@ window.ENTRENADORS = [
   ["Jürgen Klopp", ["dortmund", "liverpool", "mainz", "sel-alemanya"], ["klopp", "jurgen"], "jurgen-klopp", [["2001–08", "Mainz", "mainz"], ["2008–15", "Dortmund", "dortmund"], ["2015–24", "Liverpool", "liverpool"], ["2026–", "Alemanya", "sel-alemanya"]], "de"],
   ["Hansi Flick", ["barcelona", "bayern", "hoffenheim", "sel-alemanya"], ["flick", "hansi"], "hansi-flick", [["1996–00", "Victoria Bammental"], ["2000–05", "Hoffenheim", "hoffenheim"], ["2019–21", "Bayern", "bayern"], ["2021–23", "Alemanya", "sel-alemanya"], ["2024–", "Barça", "barcelona"]], "de"],
   ["Julian Nagelsmann", ["bayern", "hoffenheim", "leipzig", "sel-alemanya"], ["nagelsmann", "julian"], "julian-nagelsmann", [["2016–19", "Hoffenheim", "hoffenheim"], ["2019–21", "RB Leipzig", "leipzig"], ["2021–23", "Bayern", "bayern"], ["2023–26", "Alemanya", "sel-alemanya"]], "de"],
-  ["Manuel Pellegrini", ["betis", "city", "madrid", "villarreal"], ["pellegrini", "ingeniero"], "manuel-pellegrini", [["1988–89", "Club Universidad de Chile"], ["1990–91", "Club Deportivo Palestino"], ["1991", "Chile national under-20 football team"], ["1992–93", "O'Higgins"], ["1994–96", "Club Deportivo Universidad Católica"], ["1998", "Club Deportivo Palestino"], ["1999–00", "LDU Quito"], ["2001–02", "San Lorenzo de Almagro"], ["2004–09", "Villarreal", "villarreal"], ["2009–10", "Reial Madrid", "madrid"], ["2013–16", "Manchester City", "city"], ["2020–", "Betis", "betis"]], "cl"],
+  ["Manuel Pellegrini", ["betis", "city", "madrid", "villarreal", "malaga", "westham"], ["pellegrini", "ingeniero"], "manuel-pellegrini", [["1988–89", "U. de Chile"], ["1990–91", "Palestino"], ["1991", "Xile sub-20"], ["1992–93", "O'Higgins"], ["1994–96", "U. Católica"], ["1998", "Palestino"], ["1999–00", "LDU Quito"], ["2001–02", "San Lorenzo"], ["2002–03", "River Plate"], ["2004–09", "Villarreal", "villarreal"], ["2009–10", "Reial Madrid", "madrid"], ["2010–13", "Màlaga", "malaga"], ["2013–16", "Manchester City", "city"], ["2016–18", "Hebei"], ["2018–19", "West Ham", "westham"], ["2020–", "Betis", "betis"]], "cl"],
   ["Quique Setién", ["barcelona", "betis", "laspalmas", "villarreal"], ["setien", "quique setien", "quique"], "quique-setien", [["2001–02", "Racing de Santander"], ["2003", "Polideportivo Ejido"], ["2006", "Equatorial Guinea national football team"], ["2007–08", "CD Logroñés"], ["2009–15", "CD Lugo"], ["2015–17", "Las Palmas", "laspalmas"], ["2017–19", "Betis", "betis"], ["2020", "Barça", "barcelona"], ["2022–23", "Villarreal", "villarreal"], ["2024–25", "Beijing Guoan"]], "es"],
   ["Pep Guardiola", ["barcelona", "bayern", "city"], ["guardiola", "pep", "josep guardiola"], "pep-guardiola", [["2007–08", "Barcelona B"], ["2008–12", "Barça", "barcelona"], ["2013–16", "Bayern", "bayern"], ["2016–26", "Manchester City", "city"]], "es-ct"],
   ["Xabi Alonso", ["chelsea", "leverkusen", "madrid"], ["xabi alonso", "xabi", "alonso"], "xabi-alonso", [["2019–22", "Real Sociedad B"], ["2022–25", "Leverkusen", "leverkusen"], ["2025–26", "Reial Madrid", "madrid"], ["2026–", "Chelsea", "chelsea"]], "es"],
