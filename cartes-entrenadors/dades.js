@@ -17,16 +17,15 @@ window.MAX = 5;
 window.PLE_EXTRA = 0;           // punts de més per un ple
 window.BARCA_RONDES = 1;           // el Barça surt a la taula només a la primera ronda; després és aleatori
 window.TACTIL = false;             // false: sense seguiment de la mà (càmera) ni tocs a la pantalla; només ratolí
-window.NOMES = ["Pep Guardiola", "José Mourinho", "Xabi Alonso", "Hansi Flick", "Ronald Koeman", "Ernesto Valverde", "Mauricio Pochettino", "Luis Enrique", "Rafa Benítez", "Míchel Sánchez", "Javier Aguirre", "Enzo Maresca", "Jagoba Arrasate", "Luciano Spalletti", "Antonio Hidalgo", "Manuel Pellegrini"];   // només aquests entrenadors (decisió de l'equip)
-window.RONDES = 16;               // una ronda per entrenador: els 16 de NOMES surten a cada partida
-window.RONDES_ESPANYOL = [14, 15, 16]; // l'Espanyol surt en una d'aquestes rondes finals (a l'atzar)
-// Entrenadors amb taula fixa: cadascun surt en una ronda (de la 2 a la 16, a l'atzar) i les úniques opcions bones són aquestes cartes;
+window.NOMES = ["José Mourinho", "Xabi Alonso", "Hansi Flick", "Ernesto Valverde", "Mauricio Pochettino", "Luis Enrique", "Rafa Benítez", "Míchel Sánchez", "Javier Aguirre", "Enzo Maresca", "Jagoba Arrasate", "Antonio Hidalgo", "Manuel Pellegrini"];   // només aquests entrenadors (decisió de l'equip)
+window.RONDES = 13;               // una ronda per entrenador: els 13 de NOMES surten a cada partida
+window.RONDES_ESPANYOL = [11, 12, 13]; // l'Espanyol surt en una d'aquestes rondes finals (a l'atzar)
+// Entrenadors amb taula fixa: cadascun surt en una ronda (de la 2 a la 13, a l'atzar) i les úniques opcions bones són aquestes cartes;
 // la taula s'omple fins a 5 amb equips que no ha dirigit i que no donen cap altra resposta. No són resposta a cap altra ronda.
 window.TAULES_FIXES = {
   "Javier Aguirre": ["sel-japo", "zaragoza", "monterrey"],
   "Enzo Maresca": ["city", "parma", "leicester"],
   "Jagoba Arrasate": ["osasuna", "realsociedad", "mallorca"],
-  "Luciano Spalletti": ["juventus", "inter", "napoli"],
   "Antonio Hidalgo": ["deportivo", "sabadell", "huesca", "larnaca"],
   "Manuel Pellegrini": ["betis", "westham", "city", "malaga"]
 };
