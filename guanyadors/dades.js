@@ -1,7 +1,7 @@
 // ANYS I GUANYADORS · dades del joc.
 // Si canvies aquest fitxer, puja el ?v= de l'index.html.
 
-// Les tres fases. `anys`: [any, guanyador, fitxer d'escuts/].  `trampes`: jugadors que NO han guanyat el títol
+// Les dues fases. Fase 1 · `anys`: [any, guanyador, fitxer d'escuts/].  `trampes`: jugadors que NO han guanyat el títol
 // en aquests anys i surten a la ruleta per enganyar (cal passar-los).
 window.FASES = [
   {
@@ -17,20 +17,10 @@ window.FASES = [
     trampes: ["kylian-mbappe", "harry-kane", "zlatan-ibrahimovic", "gianluigi-buffon", "francesco-totti", "antoine-griezmann", "pierre-emerick-aubameyang", "lamine-yamal"]
   },
   {
-    id: "mundial", titol: "Mundial", curt: "Mundial", segons: 120,
-    anys: [
-      [2002, "Brasil", "brasil"], [2006, "Itàlia", "italia"], [2010, "Espanya", "espanya"], [2014, "Alemanya", "alemanya"],
-      [2018, "França", "franca"], [2022, "Argentina", "argentina"], [2026, "Espanya", "espanya"]
-    ],
-    trampes: ["cristiano-ronaldo", "zlatan-ibrahimovic", "erling-haaland", "mohamed-salah", "luka-modric", "robert-lewandowski", "neymar", "harry-kane", "kevin-de-bruyne"]
-  },
-  {
-    id: "euro", titol: "Eurocopa", curt: "Eurocopa", segons: 120,
-    anys: [
-      [2000, "França", "franca"], [2004, "Grècia", "grecia.svg"], [2008, "Espanya", "espanya"], [2012, "Espanya", "espanya"],
-      [2016, "Portugal", "portugal"], [2020, "Itàlia", "italia"], [2024, "Espanya", "espanya"]
-    ],
-    trampes: ["luka-modric", "harry-kane", "jude-bellingham", "kylian-mbappe", "kevin-de-bruyne", "zlatan-ibrahimovic", "robert-lewandowski", "erling-haaland", "thibaut-courtois"]
+    // Fase 2: de cada jugador cal dir què ha guanyat amb la selecció.
+    id: "seleccions", titol: "Mundial o Euro?", curt: "Mundial / Euro", segons: 120, quiz: true,
+    perOpcio: 5,   // jugadors de cada resposta a cada partida (4 × 5 = 20)
+    opcions: [["mundial", "Mundial"], ["euro", "Eurocopa"], ["dos", "Els dos"], ["cap", "Cap"]]
   }
 ];
 
@@ -124,4 +114,18 @@ window.JUGADORS = {
   "harry-kane": ["Kane", {}],
   "zlatan-ibrahimovic": ["Ibrahimovic", {}],
   "pierre-emerick-aubameyang": ["Aubameyang", {}]
+};
+
+// Fase 2 · què ha guanyat cada jugador amb la selecció EN TOTA LA CARRERA (també abans del 2000: Zidane i Henry, 1998).
+window.SELECCIONS = {
+  mundial: ["lionel-messi", "ronaldinho", "ronaldo-nazario", "kaka", "roberto-carlos", "gianluigi-buffon", "francesco-totti", "andrea-pirlo",
+            "thomas-muller", "manuel-neuer", "toni-kroos", "kylian-mbappe", "antoine-griezmann", "paul-pogba", "ngolo-kante", "ousmane-dembele",
+            "angel-di-maria", "julian-alvarez", "pau-cubarsi"],
+  euro: ["cristiano-ronaldo", "pepe", "nani", "gianluigi-donnarumma", "giorgio-chiellini", "leonardo-bonucci", "jordi-alba", "nacho-fernandez",
+         "angelos-charisteas"],
+  dos: ["andres-iniesta", "xavi-hernandez", "iker-casillas", "sergio-ramos", "xabi-alonso", "fernando-torres", "david-villa", "carles-puyol",
+        "gerard-pique", "sergio-busquets", "zinedine-zidane", "thierry-henry", "lamine-yamal", "pedri", "rodri", "ferran-torres", "nico-williams", "dani-olmo"],
+  cap: ["luka-modric", "erling-haaland", "mohamed-salah", "robert-lewandowski", "neymar", "harry-kane", "kevin-de-bruyne", "zlatan-ibrahimovic",
+        "thibaut-courtois", "jude-bellingham", "virgil-van-dijk", "samuel-etoo", "didier-drogba", "paolo-maldini", "steven-gerrard", "wayne-rooney",
+        "arjen-robben", "vinicius-junior"]
 };
