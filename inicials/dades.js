@@ -1,9 +1,7 @@
-// "Amb aquesta inicial": a cada ronda surt una lletra al cap i cal escriure un jugador per a cada condició.
-// CONDICIONS: les caselles de la llista, en ordre (les semblants van separades). Si porten "l", la inicial és sempre aquesta;
-//   si no, és la lletra de la ronda. "resposta" és només una nota per a qui condueix (no surt a pantalla).
-// LLETRES: les lletres que poden sortir (sense les que no tenen gairebé jugadors). Cada ronda en surt una de diferent.
-// TEMPS: segons per ronda.
-window.TEMPS = 90;
+// "Amb aquesta inicial": una ronda per casella; a cada ronda surt al cap una lletra diferent i cal escriure un jugador.
+// CONDICIONS: les caselles, en ordre. Les lletres surten a l'atzar, menys les que porten "l": en aquella casella
+//   surt sempre aquella (trucat). "resposta" és només una nota per a qui condueix (no surt a pantalla).
+// LLETRES: les lletres que poden sortir (sense les que no tenen gairebé jugadors).
 window.LLETRES = "ABCDEFGHIJKLMNOPRSTVZ".split("");
 window.CONDICIONS = [
   { t: "Guanyador de la Premier League" },
