@@ -18,3 +18,14 @@ window.CONDICIONS = [
   { t: "Golden Boy", k: "golden", l: "C", resposta: "Cubarsí" },
   { t: "Jugador de +1,90 m", k: "mes190" }
 ];
+
+// FOTOS: foto de cada jugador quan la resposta és correcta (clau: nom complet sense accents ni majúscules -> fitxer d'img/).
+// MOSTRA: mentre no hi ha totes les fotos, es mostra el perfil d'un d'aquests jugadors a l'atzar (només per a la prova del joc).
+window.FOTOS = {};
+window.FOTOS_MOSTRA = [
+  { nom: "Lionel Messi", foto: "lionel-messi" }, { nom: "Cristiano Ronaldo", foto: "cristiano-ronaldo" },
+  { nom: "Erling Haaland", foto: "erling-haaland" }, { nom: "Kylian Mbappé", foto: "kylian-mbappe" },
+  { nom: "Lamine Yamal", foto: "lamine-yamal" }, { nom: "Mohamed Salah", foto: "mohamed-salah" },
+  { nom: "Harry Kane", foto: "harry-kane" }, { nom: "Rodri", foto: "rodri" },
+  { nom: "Jude Bellingham", foto: "jude-bellingham" }, { nom: "Pau Cubarsí", foto: "pau-cubarsi" }
+];
