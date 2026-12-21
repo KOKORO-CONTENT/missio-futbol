@@ -11,7 +11,7 @@
 // Trajectòries: Viquipèdia (infobox), generat amb eines/construeix_dades.py. Els filials (Barça B...) no compten com a l'equip.
 // Pistes (botó "Pista"): 1r clic = nacionalitat de l'entrenador (la senyera si és català); 2n clic = les cartes lligades.
 window.TITOL = ["Entrenadors", "Quin entrenador?"];
-window.NOMS = ["Ubieto", "Bonsi"];   // jugador 1 (tecla A) i jugador 2 (tecla L)
+window.NOMS = ["Ubietoo", "Bonsi"];   // jugador 1 (tecla A) i jugador 2 (tecla L)
 window.MIN = 3;
 window.MAX = 5;
 window.PLE_EXTRA = 0;           // punts de més per un ple
@@ -92,7 +92,7 @@ window.EQUIPS = [
   ["realsociedad", "Reial Societat"],
   ["deportivo", "Deportivo"],
   ["sabadell", "Sabadell"],
-  ["larnaca", "AEK Larnaca"],
+  ["larnaca", "AEK Làrnaca"],
   ["westham", "West Ham"],
   ["malaga", "Màlaga"]
 ];
@@ -102,7 +102,7 @@ window.PAISOS = { "es": "Espanya", "es-ct": "Catalunya", "it": "Itàlia", "pt": 
 window.ENTRENADORS = [
   ["Jagoba Arrasate", ["osasuna", "realsociedad", "mallorca"], ["arrasate", "jagoba", "jagoba arrasate"], "jagoba-arrasate", [["2007–08", "Berriatu"], ["2008–10", "Elgoibar"], ["2013–14", "Reial Societat", "realsociedad"], ["2015–18", "Numancia"], ["2018–24", "Osasuna", "osasuna"], ["2024–26", "Mallorca", "mallorca"], ["2026–", "Osasuna", "osasuna"]], "es"],
   ["Luciano Spalletti", ["juventus", "inter", "napoli", "roma"], ["spalletti", "spalleti", "spalleri", "luciano spalletti", "luciano"], "luciano-spalletti", [["1994–98", "Empoli"], ["1998–99", "Sampdoria"], ["1999–00", "Venezia"], ["2001", "Udinese"], ["2001–02", "Ancona"], ["2002–05", "Udinese"], ["2005–09", "Roma", "roma"], ["2009–14", "Zenit"], ["2016–17", "Roma", "roma"], ["2017–19", "Inter", "inter"], ["2021–23", "Nàpols", "napoli"], ["2023–25", "Itàlia"], ["2025–", "Juventus", "juventus"]], "it"],
-  ["Antonio Hidalgo", ["deportivo", "sabadell", "huesca", "larnaca"], ["hidalgo", "antonio hidalgo"], "antonio-hidalgo", [["2016", "Granollers"], ["2016–19", "AEK Larnaca", "larnaca"], ["2019–21", "Sabadell", "sabadell"], ["2022–23", "Sevilla Atlètic"], ["2023–25", "Osca", "huesca"], ["2025–", "Deportivo", "deportivo"]], "es-ct"],
+  ["Antonio Hidalgo", ["deportivo", "sabadell", "huesca", "larnaca"], ["hidalgo", "antonio hidalgo"], "antonio-hidalgo", [["2016", "Granollers"], ["2016–19", "AEK Làrnaca", "larnaca"], ["2019–21", "Sabadell", "sabadell"], ["2022–23", "Sevilla Atlètic"], ["2023–25", "Osca", "huesca"], ["2025–", "Deportivo", "deportivo"]], "es-ct"],
   ["Javier Aguirre", ["espanyol", "sel-japo", "zaragoza", "mallorca", "monterrey", "valencia"], ["aguirre", "javier aguirre", "vasco aguirre"], "javier-aguirre", [["1995–96", "Atlante"], ["1998–01", "Pachuca"], ["2001–02", "Mèxic"], ["2002–06", "Osasuna"], ["2006–09", "Atlético de Madrid"], ["2009–10", "Mèxic"], ["2010–11", "Saragossa", "zaragoza"], ["2012–14", "Espanyol", "espanyol"], ["2014–15", "Japó", "sel-japo"], ["2015–17", "Al-Wahda"], ["2018–19", "Egipte"], ["2019–20", "Leganés"], ["2020–22", "Monterrey", "monterrey"], ["2022–24", "Mallorca", "mallorca"], ["2024–26", "Mèxic"], ["2026–", "València", "valencia"]], "mx"],
   ["Enzo Maresca", ["parma", "leicester", "chelsea", "city"], ["maresca", "enzo maresca", "enzo"], "enzo-maresca", [["2021", "Parma", "parma"], ["2023–24", "Leicester", "leicester"], ["2024–26", "Chelsea", "chelsea"], ["2026–", "Manchester City", "city"]], "it"],
   ["Ronald Koeman", ["ajax", "benfica", "valencia", "everton", "barcelona", "sel-paisos-baixos"], ["koeman", "ronald", "ronald koeman"], "ronald-koeman", [["2001–05", "Ajax", "ajax"], ["2005–06", "Benfica", "benfica"], ["2006–07", "PSV"], ["2007–08", "València", "valencia"], ["2011–14", "Feyenoord"], ["2014–16", "Southampton"], ["2016–17", "Everton", "everton"], ["2018–20", "Països Baixos", "sel-paisos-baixos"], ["2020–21", "Barça", "barcelona"], ["2023–26", "Països Baixos", "sel-paisos-baixos"]], "nl"],
