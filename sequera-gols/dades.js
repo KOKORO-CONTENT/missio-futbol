@@ -3,7 +3,7 @@
 // [nom, foto (img/cares), club (temporada), minuts, partits, context de la ratxa, minuts en text, mitjana min./partit, escut del club de la sequera (img/escuts)]
 window.TITOL = ["Minuts seguits sense marcar", "Sequera de gols"];
 window.LLISTA = [
-  ["Sandro Ramírez","sandro","Málaga · Everton · Sevilla · Real Sociedad · Valladolid (2017–2019)",2514,53,"Només LaLiga i Premier: del 7 de maig de 2017 (contra el Celta) al 3 de novembre de 2019 (contra el Mallorca) va estar 2.514 minuts sense marcar, passant per Málaga, Everton, Sevilla, Real Sociedad i Valladolid. Amb els 18 minuts d'aquell partit fins al gol al 90+4', 2.532 minuts.","2.514 min","47,4'","malaga"],
+  ["Sandro Ramírez","sandro","Màlaga · Everton · Sevilla · Reial Societat · Valladolid (2017–2019)",2514,53,"Del 7 de maig de 2017 (contra el Celta) al 3 de novembre de 2019 (contra el Mallorca): 2.514 minuts sense marcar, amb Màlaga, Everton, Sevilla, Reial Societat i Valladolid.","2.514 min","47,4'","malaga"],
   ["Fernando Torres","torres","Chelsea FC (2011–2012)",1541,25,"La seva adaptació més feixuga a Stamford Bridge després d'arribar del Liverpool.","1.541 min (~25,7 h)","61,6'","chelsea"],
   ["Rodrygo Goes","rodrygo","Real Madrid (2025)",1339,30,"Rècord històric de sequera en partits i minuts d'un davanter madridista al segle XXI.","1.339+ min (~22,3 h)","44,6'","real-madrid"],
   ["Eden Hazard","hazard","Real Madrid (2019–2020)",1318,24,"Més d'un any natural sense anotar, encadenant lesions musculars i manca de ritme.","1.318 min (~22,0 h)","54,9'","real-madrid"],
