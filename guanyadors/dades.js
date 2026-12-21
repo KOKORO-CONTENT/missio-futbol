@@ -30,7 +30,7 @@ window.FASES = [
       [2025, "PSG", "psg"],
       [2026, "PSG", "psg"]
     ],
-    bonus: [["barcelona", "Barça", 30], ["real-madrid", "Madrid", 30]],
+    bonus: [["barcelona", "Barça", 15], ["real-madrid", "Madrid", 15]],
     trampes: ["kylian-mbappe", "harry-kane", "zlatan-ibrahimovic", "gianluigi-buffon", "francesco-totti", "antoine-griezmann", "pierre-emerick-aubameyang", "lamine-yamal", "paul-pogba", "mario-gotze", "pedri", "ferran-torres", "fabio-cannavaro", "nico-williams", "dani-olmo", "pau-cubarsi", "emiliano-martinez", "giorgio-chiellini", "leonardo-bonucci", "zinedine-zidane"]
   }
 ];
