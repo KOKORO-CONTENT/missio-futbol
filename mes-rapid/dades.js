@@ -4,7 +4,7 @@
 window.JUGADORS = [
   { id: "gordon",   nom: "Anthony Gordon",   img: "anthony-gordon",   v: 37.9,  club: "Newcastle", font: "CIES Football Observatory, Champions 2025/26" },
   { id: "mbappe",   nom: "Kylian Mbappé",    img: "kylian-mbappe",    v: 37.6,  club: "Real Madrid", font: "FIFA, Mundial 2026" },
-  { id: "vandeven", nom: "Micky van de Ven", img: "micky-van-de-ven", v: 37.38, club: "Tottenham", font: "Premier League / Opta (rècord)" },
+  { id: "leao",     nom: "Rafael Leão",      img: "rafael-leao",      v: 36.5,  club: "AC Milan", font: "UEFA, Champions 2022/23" },
   { id: "walker",   nom: "Kyle Walker",      img: "kyle-walker",      v: 37.31, club: "Burnley", font: "Premier League / Opta, maig 2023" },
   { id: "adeyemi",  nom: "Karim Adeyemi",    img: "karim-adeyemi",    v: 36.65, club: "Borussia Dortmund", font: "Bundesliga, oficial (2022/23)" },
   { id: "dembele",  nom: "Ousmane Dembélé",  img: "ousmane-dembele",  v: 36.6,  club: "PSG", font: "UEFA, Champions 2022/23" },
