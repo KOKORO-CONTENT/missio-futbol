@@ -1,1463 +1,836 @@
-// Combinacions de 'Combinació de títols': un títol de selecció + dos títols de club. Jugadors per ordre d'importància (els primers surten com a resposta).
-// Generat per eines/dades.py (taula de palmarès). Sufix -f = edició femenina; mai es barregen homes i dones.
-window.NIVELLS = [
- {
-  "nac": "mundial",
-  "a": "champions",
-  "b": "laliga",
-  "jugadors": [
-   "Lionel Messi",
-   "Thierry Henry",
-   "Andrés Iniesta",
-   "Xavi Hernández",
-   "Iker Casillas",
-   "Sergio Ramos",
-   "Toni Kroos",
-   "Ronaldinho",
-   "Raphaël Varane",
-   "Ousmane Dembélé",
-   "Gerard Piqué",
-   "Sergio Busquets",
-   "Kaká",
-   "Ángel Di María",
-   "Carles Puyol",
-   "David Villa",
-   "Xabi Alonso",
-   "Víctor Valdés",
-   "Pedro",
-   "Sami Khedira",
-   "Álvaro Arbeloa"
-  ],
-  "altres": [
-   "Zinedine Zidane",
-   "Rivaldo",
-   "Roberto Carlos",
-   "Lilian Thuram",
-   "Paul Breitner",
-   "Edmilson"
-  ],
-  "eq": {
-   "barcelona": [
-    "Lionel Messi",
-    "Thierry Henry",
-    "Andrés Iniesta",
-    "Xavi Hernández",
-    "Ronaldinho",
-    "Ousmane Dembélé",
-    "Gerard Piqué",
-    "Sergio Busquets",
-    "Carles Puyol",
-    "David Villa",
-    "Víctor Valdés",
-    "Pedro"
-   ],
-   "real-madrid": [
-    "Iker Casillas",
-    "Sergio Ramos",
-    "Toni Kroos",
-    "Raphaël Varane",
-    "Kaká",
-    "Ángel Di María",
-    "Xabi Alonso",
-    "Sami Khedira",
-    "Álvaro Arbeloa"
-   ],
-   "psg": [
-    "Lionel Messi",
-    "Sergio Ramos",
-    "Ronaldinho",
-    "Ousmane Dembélé",
-    "Ángel Di María"
-   ],
-   "bayern": [
-    "Toni Kroos",
-    "Xabi Alonso"
-   ],
-   "juventus": [
-    "Ángel Di María",
-    "Sami Khedira"
-   ],
-   "inter-miami": [
-    "Lionel Messi",
-    "Sergio Busquets"
-   ],
-   "chelsea": [
-    "Pedro"
-   ],
-   "man-united": [
-    "Raphaël Varane",
-    "Gerard Piqué",
-    "Ángel Di María",
-    "Víctor Valdés"
-   ]
-  },
-  "eqAltres": {
-   "barcelona": [
-    "Rivaldo",
-    "Lilian Thuram",
-    "Edmilson"
-   ],
-   "real-madrid": [
-    "Zinedine Zidane",
-    "Roberto Carlos",
-    "Paul Breitner"
-   ],
-   "bayern": [
-    "Paul Breitner"
-   ],
-   "juventus": [
-    "Zinedine Zidane",
-    "Lilian Thuram"
-   ],
-   "inter": [
-    "Roberto Carlos"
-   ]
-  }
- },
- {
-  "nac": "mundial",
-  "a": "champions",
-  "b": "premier",
-  "jugadors": [
-   "Thierry Henry",
-   "N'Golo Kanté",
-   "Gerard Piqué",
-   "Julián Álvarez",
-   "Pedro"
-  ],
-  "altres": [],
-  "eq": {
-   "barcelona": [
-    "Thierry Henry",
-    "Gerard Piqué",
-    "Pedro"
-   ],
-   "man-city": [
-    "Julián Álvarez"
-   ],
-   "chelsea": [
-    "N'Golo Kanté",
-    "Pedro"
-   ],
-   "man-united": [
-    "Gerard Piqué"
-   ]
-  },
-  "eqAltres": {}
- },
- {
-  "nac": "mundial",
-  "a": "champions",
-  "b": "ligue1",
-  "jugadors": [
-   "Lionel Messi",
-   "Thierry Henry",
-   "Sergio Ramos",
-   "Ousmane Dembélé",
-   "Ángel Di María",
-   "Olivier Giroud",
-   "Lucas Hernández"
-  ],
-  "altres": [
-   "Didier Deschamps",
-   "Edmilson"
-  ],
-  "eq": {
-   "barcelona": [
-    "Lionel Messi",
-    "Thierry Henry",
-    "Ousmane Dembélé"
-   ],
-   "real-madrid": [
-    "Sergio Ramos",
-    "Ángel Di María"
-   ],
-   "psg": [
-    "Lionel Messi",
-    "Sergio Ramos",
-    "Ousmane Dembélé",
-    "Ángel Di María",
-    "Lucas Hernández"
-   ],
-   "bayern": [
-    "Lucas Hernández"
-   ],
-   "juventus": [
-    "Ángel Di María"
-   ],
-   "inter-miami": [
-    "Lionel Messi"
-   ],
-   "chelsea": [
-    "Olivier Giroud"
-   ],
-   "man-united": [
-    "Ángel Di María"
-   ]
-  },
-  "eqAltres": {
-   "barcelona": [
-    "Edmilson"
-   ],
-   "juventus": [
-    "Didier Deschamps"
-   ],
-   "chelsea": [
-    "Didier Deschamps"
-   ]
-  }
- },
- {
-  "nac": "mundial",
-  "a": "champions",
-  "b": "seriea",
-  "jugadors": [
-   "Andrea Pirlo",
-   "Kaká",
-   "Olivier Giroud",
-   "Cafu",
-   "Sami Khedira",
-   "Gennaro Gattuso",
-   "Alessandro Nesta",
-   "Filippo Inzaghi",
-   "Benjamin Pavard",
-   "Marco Materazzi",
-   "Lúcio",
-   "Dida",
-   "Massimo Oddo"
-  ],
-  "altres": [
-   "Zinedine Zidane",
-   "Lilian Thuram",
-   "Marcel Desailly",
-   "Paolo Rossi",
-   "Didier Deschamps",
-   "Jürgen Kohler",
-   "Andreas Möller"
-  ],
-  "eq": {
-   "real-madrid": [
-    "Kaká",
-    "Sami Khedira"
-   ],
-   "bayern": [
-    "Benjamin Pavard",
-    "Lúcio",
-    "Massimo Oddo"
-   ],
-   "juventus": [
-    "Andrea Pirlo",
-    "Sami Khedira",
-    "Filippo Inzaghi"
-   ],
-   "inter": [
-    "Andrea Pirlo",
-    "Benjamin Pavard",
-    "Marco Materazzi",
-    "Lúcio"
-   ],
-   "chelsea": [
-    "Olivier Giroud"
-   ]
-  },
-  "eqAltres": {
-   "barcelona": [
-    "Lilian Thuram"
-   ],
-   "real-madrid": [
-    "Zinedine Zidane"
-   ],
-   "juventus": [
-    "Zinedine Zidane",
-    "Lilian Thuram",
-    "Paolo Rossi",
-    "Didier Deschamps",
-    "Jürgen Kohler",
-    "Andreas Möller"
-   ],
-   "chelsea": [
-    "Marcel Desailly",
-    "Didier Deschamps"
-   ]
-  }
- },
- {
-  "nac": "mundial",
-  "a": "champions",
-  "b": "bundesliga",
-  "jugadors": [
-   "Toni Kroos",
-   "Manuel Neuer",
-   "Thomas Müller",
-   "Xabi Alonso",
-   "Philipp Lahm",
-   "Bastian Schweinsteiger",
-   "Jérôme Boateng",
-   "Lucas Hernández",
-   "Benjamin Pavard",
-   "Lúcio",
-   "Corentin Tolisso",
-   "Javi Martínez",
-   "Massimo Oddo"
-  ],
-  "altres": [
-   "Franz Beckenbauer",
-   "Gerd Müller",
-   "Bixente Lizarazu",
-   "Paul Breitner",
-   "Sepp Maier",
-   "Jürgen Kohler",
-   "Andreas Möller"
-  ],
-  "eq": {
-   "real-madrid": [
-    "Toni Kroos",
-    "Xabi Alonso"
-   ],
-   "psg": [
-    "Lucas Hernández"
-   ],
-   "man-city": [
-    "Jérôme Boateng"
-   ],
-   "bayern": [
-    "Toni Kroos",
-    "Manuel Neuer",
-    "Thomas Müller",
-    "Xabi Alonso",
-    "Philipp Lahm",
-    "Bastian Schweinsteiger",
-    "Jérôme Boateng",
-    "Lucas Hernández",
-    "Benjamin Pavard",
-    "Lúcio",
-    "Corentin Tolisso",
-    "Javi Martínez",
-    "Massimo Oddo"
-   ],
-   "inter": [
-    "Benjamin Pavard",
-    "Lúcio"
-   ],
-   "man-united": [
-    "Bastian Schweinsteiger"
-   ]
-  },
-  "eqAltres": {
-   "real-madrid": [
-    "Paul Breitner"
-   ],
-   "bayern": [
-    "Franz Beckenbauer",
-    "Gerd Müller",
-    "Bixente Lizarazu",
-    "Paul Breitner",
-    "Sepp Maier"
-   ],
-   "juventus": [
-    "Jürgen Kohler",
-    "Andreas Möller"
-   ]
-  }
- },
- {
-  "nac": "mundial",
-  "a": "laliga",
-  "b": "premier",
-  "jugadors": [
-   "Thierry Henry",
-   "Gerard Piqué",
-   "Cesc Fàbregas",
-   "Pedro"
-  ],
-  "altres": [],
-  "eq": {
-   "barcelona": [
-    "Thierry Henry",
-    "Gerard Piqué",
-    "Cesc Fàbregas",
-    "Pedro"
-   ],
-   "chelsea": [
-    "Cesc Fàbregas",
-    "Pedro"
-   ],
-   "man-united": [
-    "Gerard Piqué"
-   ]
-  },
-  "eqAltres": {}
- },
- {
-  "nac": "mundial",
-  "a": "laliga",
-  "b": "ligue1",
-  "jugadors": [
-   "Lionel Messi",
-   "Thierry Henry",
-   "Sergio Ramos",
-   "Ousmane Dembélé",
-   "Ángel Di María"
-  ],
-  "altres": [
-   "Edmilson"
-  ],
-  "eq": {
-   "barcelona": [
-    "Lionel Messi",
-    "Thierry Henry",
-    "Ousmane Dembélé"
-   ],
-   "real-madrid": [
-    "Sergio Ramos",
-    "Ángel Di María"
-   ],
-   "psg": [
-    "Lionel Messi",
-    "Sergio Ramos",
-    "Ousmane Dembélé",
-    "Ángel Di María"
-   ],
-   "juventus": [
-    "Ángel Di María"
-   ],
-   "inter-miami": [
-    "Lionel Messi"
-   ],
-   "man-united": [
-    "Ángel Di María"
-   ]
-  },
-  "eqAltres": {
-   "barcelona": [
-    "Edmilson"
-   ]
-  }
- },
- {
-  "nac": "mundial",
-  "a": "laliga",
-  "b": "seriea",
-  "jugadors": [
-   "Kaká",
-   "Sami Khedira"
-  ],
-  "altres": [
-   "Zinedine Zidane",
-   "Lilian Thuram"
-  ],
-  "eq": {
-   "real-madrid": [
-    "Kaká",
-    "Sami Khedira"
-   ],
-   "juventus": [
-    "Sami Khedira"
-   ]
-  },
-  "eqAltres": {
-   "barcelona": [
-    "Lilian Thuram"
-   ],
-   "real-madrid": [
-    "Zinedine Zidane"
-   ],
-   "juventus": [
-    "Zinedine Zidane",
-    "Lilian Thuram"
-   ]
-  }
- },
- {
-  "nac": "mundial",
-  "a": "laliga",
-  "b": "bundesliga",
-  "jugadors": [
-   "Toni Kroos",
-   "Xabi Alonso"
-  ],
-  "altres": [
-   "Paul Breitner"
-  ],
-  "eq": {
-   "real-madrid": [
-    "Toni Kroos",
-    "Xabi Alonso"
-   ],
-   "bayern": [
-    "Toni Kroos",
-    "Xabi Alonso"
-   ]
-  },
-  "eqAltres": {
-   "real-madrid": [
-    "Paul Breitner"
-   ],
-   "bayern": [
-    "Paul Breitner"
-   ]
-  }
- },
- {
-  "nac": "mundial",
-  "a": "premier",
-  "b": "ligue1",
-  "jugadors": [
-   "Thierry Henry",
-   "Benjamin Mendy"
-  ],
-  "altres": [
-   "Emmanuel Petit",
-   "Fabien Barthez"
-  ],
-  "eq": {
-   "barcelona": [
-    "Thierry Henry"
-   ],
-   "man-city": [
-    "Benjamin Mendy"
-   ]
-  },
-  "eqAltres": {
-   "barcelona": [
-    "Emmanuel Petit"
-   ],
-   "chelsea": [
-    "Emmanuel Petit"
-   ],
-   "man-united": [
-    "Fabien Barthez"
-   ]
-  }
- },
- {
-  "nac": "mundial",
-  "a": "ligue1",
-  "b": "seriea",
-  "jugadors": [
-   "Gianluigi Buffon",
-   "Olivier Giroud",
-   "Blaise Matuidi"
-  ],
-  "altres": [
-   "David Trezeguet",
-   "Didier Deschamps"
-  ],
-  "eq": {
-   "psg": [
-    "Gianluigi Buffon",
-    "Blaise Matuidi"
-   ],
-   "juventus": [
-    "Gianluigi Buffon",
-    "Blaise Matuidi"
-   ],
-   "inter-miami": [
-    "Blaise Matuidi"
-   ],
-   "chelsea": [
-    "Olivier Giroud"
-   ]
-  },
-  "eqAltres": {
-   "juventus": [
-    "David Trezeguet",
-    "Didier Deschamps"
-   ],
-   "chelsea": [
-    "Didier Deschamps"
-   ]
-  }
- },
- {
-  "nac": "mundial",
-  "a": "seriea",
-  "b": "bundesliga",
-  "jugadors": [
-   "Benjamin Pavard",
-   "Lúcio",
-   "Andrea Barzagli",
-   "Massimo Oddo"
-  ],
-  "altres": [
-   "Lothar Matthäus",
-   "Andreas Brehme",
-   "Jürgen Kohler",
-   "Andreas Möller"
-  ],
-  "eq": {
-   "bayern": [
-    "Benjamin Pavard",
-    "Lúcio",
-    "Massimo Oddo"
-   ],
-   "juventus": [
-    "Andrea Barzagli"
-   ],
-   "inter": [
-    "Benjamin Pavard",
-    "Lúcio"
-   ]
-  },
-  "eqAltres": {
-   "bayern": [
-    "Lothar Matthäus",
-    "Andreas Brehme"
-   ],
-   "juventus": [
-    "Jürgen Kohler",
-    "Andreas Möller"
-   ],
-   "inter": [
-    "Lothar Matthäus",
-    "Andreas Brehme"
-   ]
-  }
- },
- {
-  "nac": "eurocopa",
-  "a": "champions",
-  "b": "laliga",
-  "jugadors": [
-   "Cristiano Ronaldo",
-   "Thierry Henry",
-   "Andrés Iniesta",
-   "Xavi Hernández",
-   "Iker Casillas",
-   "Sergio Ramos",
-   "Gerard Piqué",
-   "Sergio Busquets",
-   "Carles Puyol",
-   "David Villa",
-   "Xabi Alonso",
-   "Dani Carvajal",
-   "Víctor Valdés",
-   "Pedro",
-   "Jordi Alba",
-   "Álvaro Morata",
-   "Pepe",
-   "Álvaro Arbeloa",
-   "Nacho Fernández",
-   "Joselu"
-  ],
-  "altres": [
-   "Zinedine Zidane",
-   "Lilian Thuram",
-   "Ronald Koeman"
-  ],
-  "eq": {
-   "barcelona": [
-    "Thierry Henry",
-    "Andrés Iniesta",
-    "Xavi Hernández",
-    "Gerard Piqué",
-    "Sergio Busquets",
-    "Carles Puyol",
-    "David Villa",
-    "Víctor Valdés",
-    "Pedro",
-    "Jordi Alba"
-   ],
-   "real-madrid": [
-    "Cristiano Ronaldo",
-    "Iker Casillas",
-    "Sergio Ramos",
-    "Xabi Alonso",
-    "Dani Carvajal",
-    "Álvaro Morata",
-    "Pepe",
-    "Álvaro Arbeloa",
-    "Nacho Fernández",
-    "Joselu"
-   ],
-   "psg": [
-    "Sergio Ramos"
-   ],
-   "bayern": [
-    "Xabi Alonso"
-   ],
-   "juventus": [
-    "Cristiano Ronaldo",
-    "Álvaro Morata"
-   ],
-   "inter-miami": [
-    "Sergio Busquets",
-    "Jordi Alba"
-   ],
-   "chelsea": [
-    "Pedro",
-    "Álvaro Morata"
-   ],
-   "man-united": [
-    "Cristiano Ronaldo",
-    "Gerard Piqué",
-    "Víctor Valdés"
-   ]
-  },
-  "eqAltres": {
-   "barcelona": [
-    "Lilian Thuram",
-    "Ronald Koeman"
-   ],
-   "real-madrid": [
-    "Zinedine Zidane"
-   ],
-   "juventus": [
-    "Zinedine Zidane",
-    "Lilian Thuram"
-   ]
-  }
- },
- {
-  "nac": "eurocopa",
-  "a": "champions",
-  "b": "premier",
-  "jugadors": [
-   "Cristiano Ronaldo",
-   "Thierry Henry",
-   "Gerard Piqué",
-   "Rodri",
-   "Pedro",
-   "Aymeric Laporte",
-   "Nani"
-  ],
-  "altres": [
-   "Peter Schmeichel"
-  ],
-  "eq": {
-   "barcelona": [
-    "Thierry Henry",
-    "Gerard Piqué",
-    "Pedro"
-   ],
-   "real-madrid": [
-    "Cristiano Ronaldo"
-   ],
-   "man-city": [
-    "Rodri",
-    "Aymeric Laporte"
-   ],
-   "juventus": [
-    "Cristiano Ronaldo"
-   ],
-   "chelsea": [
-    "Pedro"
-   ],
-   "man-united": [
-    "Cristiano Ronaldo",
-    "Gerard Piqué",
-    "Nani"
-   ]
-  },
-  "eqAltres": {
-   "man-city": [
-    "Peter Schmeichel"
-   ],
-   "man-united": [
-    "Peter Schmeichel"
-   ]
-  }
- },
- {
-  "nac": "eurocopa",
-  "a": "champions",
-  "b": "ligue1",
-  "jugadors": [
-   "Thierry Henry",
-   "Sergio Ramos",
-   "Gianluigi Donnarumma",
-   "Fabián Ruiz"
-  ],
-  "altres": [
-   "Michel Platini",
-   "Didier Deschamps"
-  ],
-  "eq": {
-   "barcelona": [
-    "Thierry Henry"
-   ],
-   "real-madrid": [
-    "Sergio Ramos"
-   ],
-   "psg": [
-    "Sergio Ramos",
-    "Gianluigi Donnarumma",
-    "Fabián Ruiz"
-   ],
-   "man-city": [
-    "Gianluigi Donnarumma"
-   ]
-  },
-  "eqAltres": {
-   "juventus": [
-    "Michel Platini",
-    "Didier Deschamps"
-   ],
-   "chelsea": [
-    "Didier Deschamps"
-   ]
-  }
- },
- {
-  "nac": "eurocopa",
-  "a": "champions",
-  "b": "seriea",
-  "jugadors": [
-   "Cristiano Ronaldo",
-   "Álvaro Morata",
-   "Gianluigi Donnarumma"
-  ],
-  "altres": [
-   "Zinedine Zidane",
-   "Michel Platini",
-   "Marco van Basten",
-   "Ruud Gullit",
-   "Frank Rijkaard",
-   "Lilian Thuram",
-   "Marcel Desailly",
-   "Didier Deschamps",
-   "Jürgen Kohler",
-   "Andreas Möller"
-  ],
-  "eq": {
-   "real-madrid": [
-    "Cristiano Ronaldo",
-    "Álvaro Morata"
-   ],
-   "psg": [
-    "Gianluigi Donnarumma"
-   ],
-   "man-city": [
-    "Gianluigi Donnarumma"
-   ],
-   "juventus": [
-    "Cristiano Ronaldo",
-    "Álvaro Morata"
-   ],
-   "chelsea": [
-    "Álvaro Morata"
-   ],
-   "man-united": [
-    "Cristiano Ronaldo"
-   ]
-  },
-  "eqAltres": {
-   "barcelona": [
-    "Lilian Thuram"
-   ],
-   "real-madrid": [
-    "Zinedine Zidane"
-   ],
-   "juventus": [
-    "Zinedine Zidane",
-    "Michel Platini",
-    "Lilian Thuram",
-    "Didier Deschamps",
-    "Jürgen Kohler",
-    "Andreas Möller"
-   ],
-   "chelsea": [
-    "Marcel Desailly",
-    "Didier Deschamps"
-   ]
-  }
- },
- {
-  "nac": "eurocopa",
-  "a": "champions",
-  "b": "bundesliga",
-  "jugadors": [
-   "Xabi Alonso",
-   "Javi Martínez"
-  ],
-  "altres": [
-   "Franz Beckenbauer",
-   "Gerd Müller",
-   "Bixente Lizarazu",
-   "Matthias Sammer",
-   "Sepp Maier",
-   "Jürgen Kohler",
-   "Andreas Möller"
-  ],
-  "eq": {
-   "real-madrid": [
-    "Xabi Alonso"
-   ],
-   "bayern": [
-    "Xabi Alonso",
-    "Javi Martínez"
-   ]
-  },
-  "eqAltres": {
-   "bayern": [
-    "Franz Beckenbauer",
-    "Gerd Müller",
-    "Bixente Lizarazu",
-    "Sepp Maier"
-   ],
-   "juventus": [
-    "Jürgen Kohler",
-    "Andreas Möller"
-   ],
-   "inter": [
-    "Matthias Sammer"
-   ]
-  }
- },
- {
-  "nac": "eurocopa",
-  "a": "laliga",
-  "b": "premier",
-  "jugadors": [
-   "Cristiano Ronaldo",
-   "Thierry Henry",
-   "Gerard Piqué",
-   "Cesc Fàbregas",
-   "Pedro",
-   "Ferran Torres"
-  ],
-  "altres": [],
-  "eq": {
-   "barcelona": [
-    "Thierry Henry",
-    "Gerard Piqué",
-    "Cesc Fàbregas",
-    "Pedro",
-    "Ferran Torres"
-   ],
-   "real-madrid": [
-    "Cristiano Ronaldo"
-   ],
-   "man-city": [
-    "Ferran Torres"
-   ],
-   "juventus": [
-    "Cristiano Ronaldo"
-   ],
-   "chelsea": [
-    "Cesc Fàbregas",
-    "Pedro"
-   ],
-   "man-united": [
-    "Cristiano Ronaldo",
-    "Gerard Piqué"
-   ]
-  },
-  "eqAltres": {}
- },
- {
-  "nac": "eurocopa",
-  "a": "laliga",
-  "b": "ligue1",
-  "jugadors": [
-   "Thierry Henry",
-   "Sergio Ramos"
-  ],
-  "altres": [],
-  "eq": {
-   "barcelona": [
-    "Thierry Henry"
-   ],
-   "real-madrid": [
-    "Sergio Ramos"
-   ],
-   "psg": [
-    "Sergio Ramos"
-   ]
-  },
-  "eqAltres": {}
- },
- {
-  "nac": "eurocopa",
-  "a": "laliga",
-  "b": "seriea",
-  "jugadors": [
-   "Cristiano Ronaldo",
-   "Álvaro Morata"
-  ],
-  "altres": [
-   "Zinedine Zidane",
-   "Lilian Thuram"
-  ],
-  "eq": {
-   "real-madrid": [
-    "Cristiano Ronaldo",
-    "Álvaro Morata"
-   ],
-   "juventus": [
-    "Cristiano Ronaldo",
-    "Álvaro Morata"
-   ],
-   "chelsea": [
-    "Álvaro Morata"
-   ],
-   "man-united": [
-    "Cristiano Ronaldo"
-   ]
-  },
-  "eqAltres": {
-   "barcelona": [
-    "Lilian Thuram"
-   ],
-   "real-madrid": [
-    "Zinedine Zidane"
-   ],
-   "juventus": [
-    "Zinedine Zidane",
-    "Lilian Thuram"
-   ]
-  }
- },
- {
-  "nac": "copaamerica",
-  "a": "champions",
-  "b": "laliga",
-  "jugadors": [
-   "Lionel Messi",
-   "Ronaldinho",
-   "Luis Suárez",
-   "Kaká",
-   "Dani Alves",
-   "Ángel Di María",
-   "Casemiro",
-   "Éder Militão",
-   "Philippe Coutinho",
-   "Claudio Bravo",
-   "Danilo"
-  ],
-  "altres": [
-   "Rivaldo",
-   "Roberto Carlos"
-  ],
-  "eq": {
-   "barcelona": [
-    "Lionel Messi",
-    "Ronaldinho",
-    "Luis Suárez",
-    "Dani Alves",
-    "Philippe Coutinho",
-    "Claudio Bravo"
-   ],
-   "real-madrid": [
-    "Kaká",
-    "Ángel Di María",
-    "Casemiro",
-    "Éder Militão",
-    "Danilo"
-   ],
-   "psg": [
-    "Lionel Messi",
-    "Ronaldinho",
-    "Dani Alves",
-    "Ángel Di María"
-   ],
-   "man-city": [
-    "Claudio Bravo",
-    "Danilo"
-   ],
-   "bayern": [
-    "Philippe Coutinho"
-   ],
-   "juventus": [
-    "Dani Alves",
-    "Ángel Di María",
-    "Danilo"
-   ],
-   "inter-miami": [
-    "Lionel Messi",
-    "Luis Suárez"
-   ],
-   "man-united": [
-    "Ángel Di María",
-    "Casemiro"
-   ]
-  },
-  "eqAltres": {
-   "barcelona": [
-    "Rivaldo"
-   ],
-   "real-madrid": [
-    "Roberto Carlos"
-   ],
-   "inter": [
-    "Roberto Carlos"
-   ]
-  }
- },
- {
-  "nac": "copaamerica",
-  "a": "champions",
-  "b": "premier",
-  "jugadors": [
-   "Alisson Becker",
-   "Julián Álvarez",
-   "Fabinho",
-   "Roberto Firmino",
-   "Danilo"
-  ],
-  "altres": [],
-  "eq": {
-   "real-madrid": [
-    "Danilo"
-   ],
-   "man-city": [
-    "Julián Álvarez",
-    "Danilo"
-   ],
-   "juventus": [
-    "Danilo"
-   ]
-  },
-  "eqAltres": {}
- },
- {
-  "nac": "copaamerica",
-  "a": "champions",
-  "b": "ligue1",
-  "jugadors": [
-   "Lionel Messi",
-   "Dani Alves",
-   "Thiago Silva",
-   "Ángel Di María",
-   "Marquinhos",
-   "Fabinho"
-  ],
-  "altres": [],
-  "eq": {
-   "barcelona": [
-    "Lionel Messi",
-    "Dani Alves"
-   ],
-   "real-madrid": [
-    "Ángel Di María"
-   ],
-   "psg": [
-    "Lionel Messi",
-    "Dani Alves",
-    "Thiago Silva",
-    "Ángel Di María",
-    "Marquinhos"
-   ],
-   "juventus": [
-    "Dani Alves",
-    "Ángel Di María"
-   ],
-   "inter-miami": [
-    "Lionel Messi"
-   ],
-   "chelsea": [
-    "Thiago Silva"
-   ],
-   "man-united": [
-    "Ángel Di María"
-   ]
-  },
-  "eqAltres": {}
- },
- {
-  "nac": "copaamerica",
-  "a": "champions",
-  "b": "seriea",
-  "jugadors": [
-   "Kaká",
-   "Dani Alves",
-   "Thiago Silva",
-   "Cafu",
-   "Lúcio",
-   "Júlio César",
-   "Maicon",
-   "Dida",
-   "Danilo"
-  ],
-  "altres": [],
-  "eq": {
-   "barcelona": [
-    "Dani Alves"
-   ],
-   "real-madrid": [
-    "Kaká",
-    "Danilo"
-   ],
-   "psg": [
-    "Dani Alves",
-    "Thiago Silva"
-   ],
-   "man-city": [
-    "Maicon",
-    "Danilo"
-   ],
-   "bayern": [
-    "Lúcio"
-   ],
-   "juventus": [
-    "Dani Alves",
-    "Danilo"
-   ],
-   "inter": [
-    "Lúcio",
-    "Júlio César",
-    "Maicon"
-   ],
-   "chelsea": [
-    "Thiago Silva"
-   ]
-  },
-  "eqAltres": {}
- },
- {
-  "nac": "copaamerica",
-  "a": "champions",
-  "b": "bundesliga",
-  "jugadors": [
-   "Philippe Coutinho",
-   "Lúcio"
-  ],
-  "altres": [],
-  "eq": {
-   "barcelona": [
-    "Philippe Coutinho"
-   ],
-   "bayern": [
-    "Philippe Coutinho",
-    "Lúcio"
-   ],
-   "inter": [
-    "Lúcio"
-   ]
-  },
-  "eqAltres": {}
- },
- {
-  "nac": "copaamerica",
-  "a": "laliga",
-  "b": "ligue1",
-  "jugadors": [
-   "Lionel Messi",
-   "Dani Alves",
-   "Ángel Di María"
-  ],
-  "altres": [],
-  "eq": {
-   "barcelona": [
-    "Lionel Messi",
-    "Dani Alves"
-   ],
-   "real-madrid": [
-    "Ángel Di María"
-   ],
-   "psg": [
-    "Lionel Messi",
-    "Dani Alves",
-    "Ángel Di María"
-   ],
-   "juventus": [
-    "Dani Alves",
-    "Ángel Di María"
-   ],
-   "inter-miami": [
-    "Lionel Messi"
-   ],
-   "man-united": [
-    "Ángel Di María"
-   ]
-  },
-  "eqAltres": {}
- },
- {
-  "nac": "copaamerica",
-  "a": "laliga",
-  "b": "seriea",
-  "jugadors": [
-   "Kaká",
-   "Dani Alves",
-   "Alexis Sánchez",
-   "Arturo Vidal",
-   "Robinho",
-   "Diego Godín",
-   "Danilo",
-   "Arthur Melo"
-  ],
-  "altres": [],
-  "eq": {
-   "barcelona": [
-    "Dani Alves",
-    "Alexis Sánchez",
-    "Arturo Vidal",
-    "Arthur Melo"
-   ],
-   "real-madrid": [
-    "Kaká",
-    "Robinho",
-    "Danilo"
-   ],
-   "psg": [
-    "Dani Alves"
-   ],
-   "man-city": [
-    "Robinho",
-    "Danilo"
-   ],
-   "bayern": [
-    "Arturo Vidal"
-   ],
-   "juventus": [
-    "Dani Alves",
-    "Arturo Vidal",
-    "Danilo",
-    "Arthur Melo"
-   ],
-   "inter": [
-    "Alexis Sánchez",
-    "Arturo Vidal",
-    "Diego Godín"
-   ],
-   "man-united": [
-    "Alexis Sánchez"
-   ]
-  },
-  "eqAltres": {}
- },
- {
-  "nac": "copaamerica",
-  "a": "laliga",
-  "b": "bundesliga",
-  "jugadors": [
-   "Arturo Vidal",
-   "Philippe Coutinho"
-  ],
-  "altres": [],
-  "eq": {
-   "barcelona": [
-    "Arturo Vidal",
-    "Philippe Coutinho"
-   ],
-   "bayern": [
-    "Arturo Vidal",
-    "Philippe Coutinho"
-   ],
-   "juventus": [
-    "Arturo Vidal"
-   ],
-   "inter": [
-    "Arturo Vidal"
-   ]
-  },
-  "eqAltres": {}
- },
- {
-  "nac": "copaamerica",
-  "a": "ligue1",
-  "b": "seriea",
-  "jugadors": [
-   "Dani Alves",
-   "Thiago Silva"
-  ],
-  "altres": [],
-  "eq": {
-   "barcelona": [
-    "Dani Alves"
-   ],
-   "psg": [
-    "Dani Alves",
-    "Thiago Silva"
-   ],
-   "juventus": [
-    "Dani Alves"
-   ],
-   "chelsea": [
-    "Thiago Silva"
-   ]
-  },
-  "eqAltres": {}
- },
- {
-  "nac": "copaamerica",
-  "a": "seriea",
-  "b": "bundesliga",
-  "jugadors": [
-   "Arturo Vidal",
-   "Lúcio"
-  ],
-  "altres": [],
-  "eq": {
-   "barcelona": [
-    "Arturo Vidal"
-   ],
-   "bayern": [
-    "Arturo Vidal",
-    "Lúcio"
-   ],
-   "juventus": [
-    "Arturo Vidal"
-   ],
-   "inter": [
-    "Arturo Vidal",
-    "Lúcio"
-   ]
-  },
-  "eqAltres": {}
- },
- {
-  "nac": "mundial-f",
-  "a": "champions-f",
-  "b": "laliga-f",
-  "jugadors": [
-   "Alèxia Putellas",
-   "Aitana Bonmatí",
-   "Salma Paralluelo",
-   "Jenni Hermoso",
-   "Mariona Caldentey",
-   "Ona Batlle",
-   "Irene Paredes",
-   "Cata Coll"
-  ],
-  "altres": [],
-  "eq": {
-   "barcelona": [
-    "Alèxia Putellas",
-    "Aitana Bonmatí",
-    "Salma Paralluelo",
-    "Jenni Hermoso",
-    "Mariona Caldentey",
-    "Ona Batlle",
-    "Irene Paredes",
-    "Cata Coll"
-   ],
-   "psg": [
-    "Irene Paredes"
-   ]
-  },
-  "eqAltres": {}
- },
- {
-  "nac": "eurocopa-f",
-  "a": "champions-f",
-  "b": "laliga-f",
-  "jugadors": [
-   "Lucy Bronze",
-   "Keira Walsh",
-   "Lieke Martens"
-  ],
-  "altres": [],
-  "eq": {
-   "barcelona": [
-    "Lucy Bronze",
-    "Keira Walsh",
-    "Lieke Martens"
-   ],
-   "psg": [
-    "Lieke Martens"
-   ],
-   "man-city": [
-    "Lucy Bronze",
-    "Keira Walsh"
-   ],
-   "chelsea": [
-    "Lucy Bronze"
-   ]
-  },
-  "eqAltres": {}
- }
+// Campions (Wikipedia: convocatòries i palmarès). [nom, nacionalitat, títols de selecció, lligues/Champions, equips (dels sis grans), actual(2005+)]
+// Ordenats: primer els actuals i, dins de cada grup, els més coneguts (mida de l'article). Generat per eines/dades2.py.
+window.JUGADORS = [
+["Gianluigi Buffon", "Italiana", ["mundial"], ["ligue1", "seriea"], ["psg"], 1],
+["Cristiano Ronaldo", "Portuguesa", ["eurocopa"], ["champions", "laliga", "premier", "seriea"], ["real-madrid"], 1],
+["Lionel Messi", "Argentina", ["copaamerica", "mundial"], ["champions", "laliga", "ligue1"], ["barcelona", "psg"], 1],
+["Luis Suárez", "Uruguaiana", ["copaamerica"], ["champions", "laliga"], ["barcelona"], 1],
+["Keira Walsh", "Anglesa", ["eurocopa-f"], ["champions-f", "laliga-f", "premier-f"], ["barcelona", "chelsea", "man-city"], 1],
+["Alèxia Putellas", "Espanyola", ["mundial-f"], ["champions-f", "laliga-f"], ["barcelona"], 1],
+["Kylian Mbappé", "Francesa", ["mundial"], ["ligue1"], ["psg", "real-madrid"], 1],
+["Ronaldo Nazário", "Brasilera", ["mundial"], ["laliga"], ["barcelona", "real-madrid"], 1],
+["Francesco Totti", "Italiana", ["mundial"], ["seriea"], [], 1],
+["Alessandro Del Piero", "Italiana", ["mundial"], ["champions", "seriea"], [], 1],
+["Sergio Ramos", "Espanyola", ["eurocopa", "mundial"], ["champions", "laliga", "ligue1"], ["psg", "real-madrid"], 1],
+["Thiago Silva", "Brasilera", ["copaamerica"], ["champions", "ligue1", "seriea"], ["chelsea", "psg"], 1],
+["Thomas Müller", "Alemanya", ["mundial"], ["bundesliga", "champions"], ["bayern"], 1],
+["Ronaldinho", "Brasilera", ["mundial"], ["champions", "laliga", "seriea"], ["barcelona", "psg"], 1],
+["Megan Rapinoe", "Estatunidenca", ["mundial-f"], ["ligue1-f"], [], 1],
+["Lucy Bronze", "Anglesa", ["eurocopa-f"], ["champions-f", "laliga-f", "ligue1-f", "premier-f"], ["barcelona", "chelsea", "man-city"], 1],
+["Naldo", "Brasilera", ["copaamerica"], [], [], 1],
+["Olivier Giroud", "Francesa", ["mundial"], ["champions", "ligue1", "seriea"], ["chelsea"], 1],
+["Sergio Agüero", "Argentina", ["copaamerica"], ["premier"], ["barcelona", "man-city"], 1],
+["Andrea Pirlo", "Italiana", ["mundial"], ["champions", "seriea"], [], 1],
+["Antoine Griezmann", "Francesa", ["mundial"], [], ["barcelona"], 1],
+["Alex Morgan", "Estatunidenca", ["mundial-f"], ["champions-f", "ligue1-f"], [], 1],
+["Mesut Özil", "Alemanya", ["mundial"], ["laliga"], ["real-madrid"], 1],
+["Thierry Henry", "Francesa", ["eurocopa", "mundial"], ["champions", "laliga", "ligue1", "premier"], ["barcelona"], 1],
+["Kaká", "Brasilera", ["mundial"], ["champions", "laliga", "seriea"], ["real-madrid"], 1],
+["Dida", "Brasilera", ["mundial"], ["champions", "seriea"], [], 1],
+["Beth Mead", "Anglesa", ["eurocopa-f"], ["champions-f", "premier-f"], ["man-city"], 1],
+["Carli Lloyd", "Estatunidenca", ["mundial-f"], [], ["man-city"], 1],
+["David Villa", "Espanyola", ["eurocopa", "mundial"], ["champions", "laliga"], ["barcelona"], 1],
+["Cesc Fàbregas", "Espanyola", ["eurocopa", "mundial"], ["laliga", "premier"], ["barcelona", "chelsea"], 1],
+["Ashlyn Harris", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Xabi Alonso", "Espanyola", ["eurocopa", "mundial"], ["bundesliga", "champions", "laliga"], ["bayern", "real-madrid"], 1],
+["Christen Press", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Ángel Di María", "Argentina", ["copaamerica", "mundial"], ["champions", "laliga", "ligue1"], ["psg", "real-madrid"], 1],
+["Giorgio Chiellini", "Italiana", ["eurocopa"], ["seriea"], [], 1],
+["Fernando Torres", "Espanyola", ["eurocopa", "mundial"], ["champions"], ["chelsea"], 1],
+["Daniele De Rossi", "Italiana", ["mundial"], [], [], 1],
+["Leonardo Bonucci", "Italiana", ["eurocopa"], ["champions", "seriea"], [], 1],
+["Paul Pogba", "Francesa", ["mundial"], ["seriea"], [], 1],
+["Becky Sauerbrunn", "Estatunidenca", ["mundial-f"], [], [], 1],
+["David Silva", "Espanyola", ["eurocopa", "mundial"], ["premier"], ["man-city"], 1],
+["Manuel Neuer", "Alemanya", ["mundial"], ["bundesliga", "champions"], ["bayern"], 1],
+["Hope Solo", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Abby Wambach", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Alexis Sánchez", "Xilena", ["copaamerica"], ["laliga", "seriea"], ["barcelona"], 1],
+["Toni Kroos", "Alemanya", ["mundial"], ["bundesliga", "champions", "laliga"], ["bayern", "real-madrid"], 1],
+["Edinson Cavani", "Uruguaiana", ["copaamerica"], ["ligue1"], ["psg"], 1],
+["Xavi Hernández", "Espanyola", ["eurocopa", "mundial"], ["champions", "laliga"], ["barcelona"], 1],
+["Iker Casillas", "Espanyola", ["eurocopa", "mundial"], ["champions", "laliga"], ["real-madrid"], 1],
+["Álvaro Morata", "Espanyola", ["eurocopa"], ["champions", "laliga", "seriea"], ["chelsea", "real-madrid"], 1],
+["Andrés Iniesta", "Espanyola", ["eurocopa", "mundial"], ["champions", "laliga"], ["barcelona"], 1],
+["Lamine Yamal", "Espanyola", ["eurocopa", "mundial"], ["laliga"], ["barcelona"], 1],
+["Emily Sonnett", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Dani Alves", "Brasilera", ["copaamerica"], ["champions", "laliga", "ligue1", "seriea"], ["barcelona", "psg"], 1],
+["Patrick Vieira", "Francesa", ["eurocopa", "mundial"], ["champions", "premier", "seriea"], ["man-city"], 1],
+["Marta", "Brasilera", ["copaamerica-f"], ["champions-f"], [], 1],
+["Ousmane Dembélé", "Francesa", ["mundial"], ["champions", "laliga", "ligue1"], ["barcelona", "psg"], 1],
+["Aitana Bonmatí", "Espanyola", ["mundial-f"], ["champions-f", "laliga-f"], ["barcelona"], 1],
+["Nani", "Portuguesa", ["eurocopa"], ["champions", "premier"], [], 1],
+["Philippe Coutinho", "Brasilera", ["copaamerica"], ["bundesliga", "champions", "laliga"], ["barcelona", "bayern"], 1],
+["Lieke Martens", "Neerlandesa", ["eurocopa-f"], ["champions-f", "laliga-f"], ["barcelona", "psg"], 1],
+["N'Golo Kanté", "Francesa", ["mundial"], ["champions", "premier"], ["chelsea"], 1],
+["Sydney Leroux", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Fabio Cannavaro", "Italiana", ["mundial"], ["laliga", "seriea"], ["real-madrid"], 1],
+["Lukas Podolski", "Alemanya", ["mundial"], ["bundesliga"], ["bayern"], 1],
+["Gennaro Gattuso", "Italiana", ["mundial"], ["champions", "seriea"], [], 1],
+["Romário", "Brasilera", ["mundial"], ["laliga"], [], 1],
+["Vivianne Miedema", "Neerlandesa", ["eurocopa-f"], ["bundesliga-f", "premier-f"], ["bayern", "man-city"], 1],
+["Hugo Lloris", "Francesa", ["mundial"], [], [], 1],
+["Arturo Vidal", "Xilena", ["copaamerica"], ["bundesliga", "laliga", "seriea"], ["barcelona", "bayern"], 1],
+["Roberto Firmino", "Brasilera", ["copaamerica"], ["champions", "premier"], [], 1],
+["Tobin Heath", "Estatunidenca", ["mundial-f"], [], ["psg"], 1],
+["Rodri", "Espanyola", ["eurocopa", "mundial"], ["champions", "premier"], ["barcelona", "man-city"], 1],
+["Ali Krieger", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Diego Forlán", "Uruguaiana", ["copaamerica"], ["premier"], [], 1],
+["Crystal Dunn", "Estatunidenca", ["mundial-f"], [], ["chelsea", "psg"], 1],
+["Bastian Schweinsteiger", "Alemanya", ["mundial"], ["bundesliga", "champions"], ["bayern"], 1],
+["Nikita Parris", "Anglesa", ["eurocopa-f"], ["champions-f", "ligue1-f", "premier-f"], ["man-city"], 1],
+["Casemiro", "Brasilera", ["copaamerica"], ["champions", "laliga"], ["real-madrid"], 1],
+["Júlio César", "Brasilera", ["copaamerica"], ["champions", "seriea"], [], 1],
+["Juan Mata", "Espanyola", ["eurocopa", "mundial"], ["champions"], ["chelsea"], 1],
+["Robinho", "Brasilera", ["copaamerica"], ["laliga", "seriea"], ["man-city", "real-madrid"], 1],
+["Paulo Dybala", "Argentina", ["mundial"], ["seriea"], [], 1],
+["Morgan Gautrat", "Estatunidenca", ["mundial-f"], ["ligue1-f"], [], 1],
+["Alessandro Nesta", "Italiana", ["mundial"], ["champions", "seriea"], [], 1],
+["Emiliano Martínez", "Argentina", ["copaamerica", "mundial"], [], ["chelsea"], 1],
+["Marquinhos", "Brasilera", ["copaamerica"], ["champions", "ligue1"], ["psg"], 1],
+["Miroslav Klose", "Alemanya", ["mundial"], ["bundesliga"], ["bayern"], 1],
+["Leah Williamson", "Anglesa", ["eurocopa-f"], ["champions-f", "premier-f"], [], 1],
+["Roberto Carlos", "Brasilera", ["mundial"], ["champions", "laliga"], [], 1],
+["Ciro Immobile", "Italiana", ["eurocopa"], [], [], 1],
+["Pedro", "Espanyola", ["eurocopa", "mundial"], ["champions", "laliga", "premier"], ["barcelona", "chelsea"], 1],
+["Ferran Torres", "Espanyola", ["eurocopa", "mundial"], ["laliga", "premier"], ["barcelona", "man-city", "psg"], 1],
+["Philipp Lahm", "Alemanya", ["mundial"], ["bundesliga", "champions"], ["bayern"], 1],
+["Nicolas Anelka", "Francesa", ["eurocopa"], ["champions", "premier"], ["chelsea", "man-city", "psg", "real-madrid"], 1],
+["Luca Toni", "Italiana", ["mundial"], ["bundesliga"], ["bayern"], 1],
+["Per Mertesacker", "Alemanya", ["mundial"], [], [], 1],
+["Jenni Hermoso", "Espanyola", ["mundial-f"], ["champions-f", "laliga-f"], ["barcelona", "psg"], 1],
+["Pepe Reina", "Espanyola", ["eurocopa", "mundial"], ["bundesliga"], ["barcelona", "bayern"], 1],
+["Mallory Swanson", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Alberto Gilardino", "Italiana", ["mundial"], ["champions"], [], 1],
+["Pepe", "Portuguesa", ["eurocopa"], ["champions", "laliga"], ["real-madrid"], 1],
+["Mana Iwabuchi", "Japonesa", ["mundial-f"], ["bundesliga-f"], ["bayern"], 1],
+["Lindsey Heaps", "Estatunidenca", ["mundial-f"], ["champions-f", "ligue1-f"], ["psg"], 1],
+["Gerard Piqué", "Espanyola", ["eurocopa", "mundial"], ["champions", "laliga", "premier"], ["barcelona"], 1],
+["Richarlison", "Brasilera", ["copaamerica"], [], [], 1],
+["Jorginho", "Italiana", ["eurocopa"], ["champions"], ["chelsea"], 1],
+["Willian", "Brasilera", ["copaamerica"], ["premier"], ["chelsea"], 1],
+["Lautaro Martínez", "Argentina", ["copaamerica", "mundial"], ["seriea"], [], 1],
+["Gianluigi Donnarumma", "Italiana", ["eurocopa"], ["champions", "ligue1"], ["man-city", "psg"], 1],
+["Sergio Busquets", "Espanyola", ["eurocopa", "mundial"], ["champions", "laliga"], ["barcelona"], 1],
+["Alessia Russo", "Anglesa", ["eurocopa-f"], ["champions-f"], ["chelsea"], 1],
+["Carles Puyol", "Espanyola", ["eurocopa", "mundial"], ["champions", "laliga"], ["barcelona"], 1],
+["Homare Sawa", "Japonesa", ["mundial-f"], [], [], 1],
+["Mario Götze", "Alemanya", ["mundial"], ["bundesliga"], ["bayern"], 1],
+["Marco Materazzi", "Italiana", ["mundial"], ["champions", "seriea"], [], 1],
+["Alisson Becker", "Brasilera", ["copaamerica"], ["champions", "premier"], [], 1],
+["Ricardo Carvalho", "Portuguesa", ["eurocopa"], ["champions", "laliga", "premier"], ["chelsea", "real-madrid"], 1],
+["Rivaldo", "Brasilera", ["mundial"], ["champions", "laliga"], ["barcelona"], 1],
+["Santi Cazorla", "Espanyola", ["eurocopa"], [], [], 1],
+["Kelley O'Hara", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Georgia Stanway", "Anglesa", ["eurocopa-f"], ["bundesliga-f", "premier-f"], ["bayern", "man-city"], 1],
+["Andrea Barzagli", "Italiana", ["mundial"], ["bundesliga", "seriea"], [], 1],
+["Julián Alvarez", "Argentina", ["copaamerica", "mundial"], ["champions", "premier"], ["man-city"], 1],
+["Rose Lavelle", "Estatunidenca", ["mundial-f"], [], ["man-city"], 1],
+["Dani Carvajal", "Espanyola", ["eurocopa"], ["champions", "laliga"], ["real-madrid"], 1],
+["Ella Toone", "Anglesa", ["eurocopa-f"], ["premier-f"], ["man-city"], 1],
+["Fábio", "Brasilera", ["copaamerica"], [], [], 1],
+["Heather O'Reilly", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Ricardo Quaresma", "Portuguesa", ["eurocopa"], ["champions", "seriea"], [], 1],
+["Filippo Inzaghi", "Italiana", ["mundial"], ["champions", "seriea"], [], 1],
+["Jordi Alba", "Espanyola", ["eurocopa"], ["champions", "laliga"], ["barcelona"], 1],
+["Gilberto Silva", "Brasilera", ["copaamerica", "mundial"], ["premier"], [], 1],
+["Jean Beausejour", "Xilena", ["copaamerica"], [], [], 1],
+["Oliver Kahn", "Alemanya", ["eurocopa"], ["bundesliga", "champions"], ["bayern"], 1],
+["Fernandinho", "Brasilera", ["copaamerica"], ["premier"], ["man-city"], 1],
+["Marco Verratti", "Italiana", ["eurocopa"], ["ligue1"], ["psg"], 1],
+["Pedri", "Espanyola", ["eurocopa", "mundial"], ["laliga"], ["barcelona"], 1],
+["Blaise Matuidi", "Francesa", ["mundial"], ["ligue1", "seriea"], ["psg"], 1],
+["Formiga", "Brasilera", ["copaamerica-f"], ["ligue1-f"], ["psg"], 1],
+["Raphaël Varane", "Francesa", ["mundial"], ["champions", "laliga"], ["real-madrid"], 1],
+["João Moutinho", "Portuguesa", ["eurocopa"], ["ligue1"], [], 1],
+["Lauren Holiday", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Jérôme Boateng", "Alemanya", ["mundial"], ["bundesliga", "champions"], ["bayern", "man-city"], 1],
+["Nicolás Otamendi", "Argentina", ["copaamerica", "mundial"], ["premier"], ["man-city"], 1],
+["Fernando Llorente", "Espanyola", ["eurocopa", "mundial"], ["seriea"], [], 1],
+["Amy Rodriguez", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Domenico Berardi", "Italiana", ["eurocopa"], [], [], 1],
+["Diego", "Brasilera", ["copaamerica"], ["laliga"], [], 1],
+["Nicolò Barella", "Italiana", ["eurocopa"], ["seriea"], [], 1],
+["Dani Olmo", "Espanyola", ["eurocopa", "mundial"], ["laliga"], ["barcelona"], 1],
+["Mats Hummels", "Alemanya", ["mundial"], ["bundesliga"], ["bayern"], 1],
+["Martín Cáceres", "Uruguaiana", ["copaamerica"], ["champions", "laliga", "seriea"], [], 1],
+["Álex Grimaldo", "Espanyola", ["eurocopa", "mundial"], ["bundesliga"], [], 1],
+["Álvaro Negredo", "Espanyola", ["eurocopa"], ["premier"], [], 1],
+["Renato Sanches", "Portuguesa", ["eurocopa"], ["bundesliga", "ligue1"], ["bayern", "psg"], 1],
+["Enzo Fernández", "Argentina", ["copaamerica", "mundial"], [], ["chelsea", "man-city"], 1],
+["Julie Ertz", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Birgit Prinz", "Alemanya", ["eurocopa-f", "mundial-f"], ["bundesliga-f", "champions-f"], [], 1],
+["Diego Godín", "Uruguaiana", ["copaamerica"], ["laliga"], [], 1],
+["Jesús Navas", "Espanyola", ["eurocopa", "mundial"], ["premier"], [], 1],
+["Aymeric Laporte", "Espanyola", ["eurocopa", "mundial"], ["champions", "premier"], ["man-city"], 1],
+["Fran Kirby", "Anglesa", ["eurocopa-f"], ["premier-f"], ["chelsea"], 1],
+["Gabriel Jesus", "Brasilera", ["copaamerica"], ["premier"], ["barcelona", "man-city"], 1],
+["Fabián Ruiz", "Espanyola", ["eurocopa", "mundial"], ["champions", "ligue1"], ["psg"], 1],
+["Alex Greenwood", "Anglesa", ["eurocopa-f"], ["champions-f", "ligue1-f", "premier-f"], ["man-city"], 1],
+["Whitney Engen", "Estatunidenca", ["mundial-f"], ["premier-f"], [], 1],
+["Rogério Ceni", "Brasilera", ["mundial"], [], [], 1],
+["Claudio Bravo", "Xilena", ["copaamerica"], ["champions", "laliga", "premier"], ["barcelona", "man-city"], 1],
+["Lucas Hernandez", "Francesa", ["mundial"], ["bundesliga", "champions", "ligue1"], ["bayern", "psg"], 1],
+["David Raya", "Espanyola", ["eurocopa", "mundial"], ["premier"], [], 1],
+["Steven Nzonzi", "Francesa", ["mundial"], [], [], 1],
+["Adriano", "Brasilera", ["copaamerica"], ["seriea"], [], 1],
+["Sebastián Abreu", "Uruguaiana", ["copaamerica"], [], [], 1],
+["Ederson", "Brasilera", ["copaamerica"], ["champions", "premier"], ["man-city"], 1],
+["Pedro Porro", "Espanyola", ["mundial"], [], ["man-city"], 1],
+["Filipe Luís", "Brasilera", ["copaamerica"], ["laliga", "premier"], ["chelsea"], 1],
+["Alexis Mac Allister", "Argentina", ["copaamerica", "mundial"], ["premier"], [], 1],
+["Alex", "Brasilera", ["copaamerica"], [], [], 1],
+["Vágner Love", "Brasilera", ["copaamerica"], [], [], 1],
+["Mikel Merino", "Espanyola", ["eurocopa", "mundial"], ["premier"], [], 1],
+["Felipe Gutiérrez", "Xilena", ["copaamerica"], [], [], 1],
+["Cristian Romero", "Argentina", ["copaamerica", "mundial"], [], [], 1],
+["Lorenzo Insigne", "Italiana", ["eurocopa"], [], [], 1],
+["Mariona Caldentey", "Espanyola", ["mundial-f"], ["champions-f", "laliga-f"], ["barcelona"], 1],
+["Adrien Silva", "Portuguesa", ["eurocopa"], [], [], 1],
+["Gianluca Zambrotta", "Italiana", ["mundial"], ["seriea"], ["barcelona"], 1],
+["Mary Earps", "Anglesa", ["eurocopa-f"], ["bundesliga-f"], ["psg"], 1],
+["Eduardo Vargas", "Xilena", ["copaamerica"], [], [], 1],
+["Daniëlle van de Donk", "Neerlandesa", ["eurocopa-f"], ["champions-f", "ligue1-f", "premier-f"], [], 1],
+["Chloe Kelly", "Anglesa", ["eurocopa-f"], ["champions-f"], ["man-city"], 1],
+["Robert Pires", "Francesa", ["eurocopa", "mundial"], ["premier"], [], 1],
+["Jorge Valdivia", "Xilena", ["copaamerica"], [], [], 1],
+["Dani Güiza", "Espanyola", ["eurocopa"], [], [], 1],
+["Salvatore Sirigu", "Italiana", ["eurocopa"], ["ligue1"], ["psg"], 1],
+["Mikel Oyarzabal", "Espanyola", ["eurocopa", "mundial"], [], [], 1],
+["Jess Park", "Anglesa", ["eurocopa-f"], [], ["man-city"], 1],
+["Anderson", "Brasilera", ["copaamerica"], ["champions", "premier"], [], 1],
+["Fernando Muslera", "Uruguaiana", ["copaamerica"], [], [], 1],
+["Elano", "Brasilera", ["copaamerica"], [], ["man-city"], 1],
+["José Fonte", "Portuguesa", ["eurocopa"], ["ligue1"], [], 1],
+["Joan Garcia", "Espanyola", ["mundial"], ["laliga"], ["barcelona"], 1],
+["Joselu", "Espanyola", ["eurocopa"], ["champions", "laliga"], ["real-madrid"], 1],
+["Lauren James", "Anglesa", ["eurocopa-f"], ["premier-f"], ["chelsea"], 1],
+["Unai Simón", "Espanyola", ["eurocopa", "mundial"], [], [], 1],
+["Rui Patrício", "Portuguesa", ["eurocopa"], [], [], 1],
+["Bruno Alves", "Portuguesa", ["eurocopa"], [], [], 1],
+["Nacho", "Espanyola", ["eurocopa"], ["champions", "laliga"], ["real-madrid"], 1],
+["David Trezeguet", "Francesa", ["eurocopa", "mundial"], ["ligue1", "seriea"], [], 1],
+["Irene Paredes", "Espanyola", ["mundial-f"], ["champions-f", "laliga-f", "ligue1-f"], ["barcelona", "psg"], 1],
+["Lilian Thuram", "Francesa", ["eurocopa", "mundial"], ["seriea"], ["barcelona"], 1],
+["Papu Gómez", "Argentina", ["copaamerica", "mundial"], [], [], 1],
+["Federico Chiesa", "Italiana", ["eurocopa"], ["premier"], [], 1],
+["Lúcio", "Brasilera", ["mundial"], ["bundesliga", "champions", "seriea"], ["bayern"], 1],
+["Adil Rami", "Francesa", ["mundial"], ["ligue1"], [], 1],
+["Lauren Hemp", "Anglesa", ["eurocopa-f"], ["premier-f"], ["man-city"], 1],
+["Mauro Camoranesi", "Italiana", ["mundial"], ["seriea"], [], 1],
+["Cafu", "Brasilera", ["mundial"], ["champions", "seriea"], [], 1],
+["Sam Mewis", "Estatunidenca", ["mundial-f"], [], ["man-city"], 1],
+["Marcelo Díaz", "Xilena", ["copaamerica"], [], [], 1],
+["Danilo Pereira", "Portuguesa", ["eurocopa"], ["ligue1"], [], 1],
+["Andrea Belotti", "Italiana", ["eurocopa"], [], [], 1],
+["Nicolás Lodeiro", "Uruguaiana", ["copaamerica"], [], [], 1],
+["Maxi Pereira", "Uruguaiana", ["copaamerica"], [], [], 1],
+["Alyssa Naeher", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Gary Medel", "Xilena", ["copaamerica"], [], [], 1],
+["Nico Williams", "Espanyola", ["eurocopa", "mundial"], [], [], 1],
+["Marcos Llorente", "Espanyola", ["mundial"], ["champions", "laliga"], [], 1],
+["Federico Bernardeschi", "Italiana", ["eurocopa"], ["seriea"], [], 1],
+["Sami Khedira", "Alemanya", ["mundial"], ["bundesliga", "champions", "laliga", "seriea"], ["real-madrid"], 1],
+["Francesco Acerbi", "Italiana", ["eurocopa"], ["seriea"], [], 1],
+["Julian Draxler", "Alemanya", ["mundial"], ["ligue1"], ["psg"], 1],
+["William Carvalho", "Portuguesa", ["eurocopa"], [], [], 1],
+["André Schürrle", "Alemanya", ["mundial"], ["premier"], ["chelsea"], 1],
+["Javi Martínez", "Espanyola", ["eurocopa", "mundial"], ["bundesliga", "champions"], ["bayern"], 1],
+["Hannah Hampton", "Anglesa", ["eurocopa-f"], ["premier-f"], ["chelsea"], 1],
+["Millie Bright", "Anglesa", ["eurocopa-f"], ["premier-f"], ["chelsea"], 1],
+["Geyse", "Brasilera", ["copaamerica-f"], ["champions-f", "laliga-f"], ["barcelona"], 1],
+["Bia Zaneratto", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Aggie Beever-Jones", "Anglesa", ["eurocopa-f"], ["premier-f"], ["chelsea"], 1],
+["Shannon Boxx", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Ricardo Oliveira", "Brasilera", ["copaamerica"], ["champions", "laliga"], [], 1],
+["João Mário", "Portuguesa", ["eurocopa"], [], [], 1],
+["Bethany England", "Anglesa", ["eurocopa-f"], ["premier-f"], ["chelsea"], 1],
+["Jess Carter", "Anglesa", ["eurocopa-f"], ["premier-f"], ["chelsea"], 1],
+["Víctor Valdés", "Espanyola", ["eurocopa", "mundial"], ["champions", "laliga"], ["barcelona"], 1],
+["Florian Thauvin", "Francesa", ["mundial"], [], [], 1],
+["Emerson Palmieri", "Italiana", ["eurocopa"], ["champions"], ["chelsea"], 1],
+["Jill Roord", "Neerlandesa", ["eurocopa-f"], ["bundesliga-f"], ["bayern", "man-city"], 1],
+["Alphonse Areola", "Francesa", ["mundial"], ["laliga", "ligue1"], ["psg", "real-madrid"], 1],
+["Pau Cubarsí", "Espanyola", ["mundial"], ["laliga"], ["barcelona"], 1],
+["Ron-Robert Zieler", "Alemanya", ["mundial"], [], [], 1],
+["Alex Sandro", "Brasilera", ["copaamerica"], ["seriea"], [], 1],
+["Cristian Rodríguez", "Uruguaiana", ["copaamerica"], ["laliga"], [], 1],
+["Gavi", "Espanyola", ["mundial"], ["laliga"], ["barcelona"], 1],
+["Benjamin Mendy", "Francesa", ["mundial"], ["ligue1", "premier"], ["man-city"], 1],
+["Fabio Grosso", "Italiana", ["mundial"], ["ligue1", "seriea"], [], 1],
+["Ayoze Pérez", "Espanyola", ["eurocopa"], [], [], 1],
+["Kerolin", "Brasilera", ["copaamerica-f"], ["premier-f"], ["barcelona", "man-city"], 1],
+["Vieirinha", "Portuguesa", ["eurocopa"], [], [], 1],
+["Nabil Fekir", "Francesa", ["mundial"], [], [], 1],
+["Diego Lugano", "Uruguaiana", ["copaamerica"], [], ["psg"], 1],
+["Lisandro Martínez", "Argentina", ["copaamerica", "mundial"], [], [], 1],
+["Eric Garcia", "Espanyola", ["mundial"], ["laliga", "premier"], ["barcelona", "man-city"], 1],
+["Ona Batlle", "Espanyola", ["mundial-f"], ["champions-f", "laliga-f"], ["barcelona"], 1],
+["Borja Iglesias", "Espanyola", ["mundial"], ["bundesliga"], [], 1],
+["Giovani Lo Celso", "Argentina", ["copaamerica"], ["ligue1"], ["psg"], 1],
+["Benjamin Pavard", "Francesa", ["mundial"], ["bundesliga", "champions", "seriea"], ["bayern"], 1],
+["Tierna Davidson", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Mauricio Isla", "Xilena", ["copaamerica"], ["seriea"], [], 1],
+["André Gomes", "Portuguesa", ["eurocopa"], ["laliga"], [], 1],
+["Fred", "Brasilera", ["copaamerica"], ["ligue1"], [], 1],
+["Debinha", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Allie Long", "Estatunidenca", ["mundial-f"], [], ["chelsea", "psg"], 1],
+["Ellie Roebuck", "Anglesa", ["eurocopa-f"], ["laliga-f", "premier-f"], ["barcelona", "man-city"], 1],
+["Rodrigo De Paul", "Argentina", ["copaamerica", "mundial"], [], [], 1],
+["Samuel Umtiti", "Francesa", ["mundial"], ["laliga"], ["barcelona"], 1],
+["Grace Clinton", "Anglesa", ["eurocopa-f"], ["premier-f"], ["man-city"], 1],
+["Maicon", "Brasilera", ["copaamerica"], ["champions", "seriea"], ["man-city"], 1],
+["Júlio Baptista", "Brasilera", ["copaamerica"], ["laliga"], [], 1],
+["Abby Dahlkemper", "Estatunidenca", ["mundial-f"], [], ["man-city"], 1],
+["Sebastián Coates", "Uruguaiana", ["copaamerica"], [], [], 1],
+["Inka Grings", "Alemanya", ["eurocopa-f"], ["champions-f"], [], 1],
+["Marc Cucurella", "Espanyola", ["eurocopa", "mundial"], [], ["barcelona", "chelsea", "real-madrid"], 1],
+["Leandro Paredes", "Argentina", ["copaamerica", "mundial"], ["ligue1"], ["psg"], 1],
+["Alex (Brasilera)", "Brasilera", ["copaamerica"], ["champions", "ligue1", "premier"], ["chelsea", "psg"], 1],
+["Nahomi Kawasumi", "Japonesa", ["mundial-f"], [], [], 1],
+["Thomas Lemar", "Francesa", ["mundial"], ["laliga", "ligue1"], [], 1],
+["Rachel Daly", "Anglesa", ["eurocopa-f"], [], [], 1],
+["Steve Mandanda", "Francesa", ["mundial"], ["ligue1"], [], 1],
+["Juan Castillo", "Uruguaiana", ["copaamerica"], [], [], 1],
+["Corentin Tolisso", "Francesa", ["mundial"], ["bundesliga", "champions"], ["bayern"], 1],
+["Lucas Paquetá", "Brasilera", ["copaamerica"], [], [], 1],
+["Eder", "Portuguesa", ["eurocopa"], [], [], 1],
+["Thiago Almada", "Argentina", ["mundial"], [], [], 1],
+["Raúl Albiol", "Espanyola", ["eurocopa", "mundial"], ["laliga"], [], 1],
+["Álvaro Arbeloa", "Espanyola", ["eurocopa", "mundial"], ["champions", "laliga"], [], 1],
+["Dzsenifer Marozsán", "Alemanya", ["eurocopa-f"], ["champions-f", "ligue1-f"], [], 1],
+["Gio Garbelini", "Brasilera", ["copaamerica-f"], ["champions-f", "laliga-f"], ["barcelona"], 1],
+["Shkodran Mustafi", "Alemanya", ["mundial"], [], [], 1],
+["Adrianna Franch", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Lotte Wubben-Moy", "Anglesa", ["eurocopa-f"], ["champions-f"], [], 1],
+["Manuel Locatelli", "Italiana", ["eurocopa"], [], [], 1],
+["Éder Militão", "Brasilera", ["copaamerica"], ["champions", "laliga"], ["real-madrid"], 1],
+["Joan Capdevila", "Espanyola", ["eurocopa", "mundial"], [], [], 1],
+["Marcos Senna", "Espanyola", ["eurocopa"], [], [], 1],
+["Abel Hernández", "Uruguaiana", ["copaamerica"], [], [], 1],
+["Alessandro Florenzi", "Italiana", ["eurocopa"], ["seriea"], ["psg"], 1],
+["Jessica McDonald", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Cédric Soares", "Portuguesa", ["eurocopa"], [], [], 1],
+["Cristiane", "Brasilera", ["copaamerica-f"], ["champions-f"], ["psg"], 1],
+["Miranda", "Brasilera", ["copaamerica"], ["laliga"], [], 1],
+["Agustín Marchesín", "Argentina", ["copaamerica"], [], [], 1],
+["Raphaël Guerreiro", "Portuguesa", ["eurocopa"], ["bundesliga"], [], 1],
+["Alejandro Garnacho", "Argentina", ["copaamerica"], [], ["chelsea"], 1],
+["Marco Amelia", "Italiana", ["mundial"], ["seriea"], ["chelsea"], 1],
+["Sherida Spitse", "Neerlandesa", ["eurocopa-f"], [], [], 1],
+["Maya Le Tissier", "Anglesa", ["eurocopa-f"], [], [], 1],
+["Angelo Peruzzi", "Italiana", ["mundial"], ["champions", "seriea"], [], 1],
+["Salma Paralluelo", "Espanyola", ["mundial-f"], ["champions-f", "laliga-f"], [], 1],
+["Eliseu", "Portuguesa", ["eurocopa"], [], [], 1],
+["Christie Pearce", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Gerónimo Rulli", "Argentina", ["copaamerica", "mundial"], [], ["man-city"], 1],
+["Felipe", "Brasilera", ["copaamerica"], [], [], 1],
+["Érika", "Brasilera", ["copaamerica-f"], [], ["psg"], 1],
+["Luís Fabiano", "Brasilera", ["copaamerica"], [], [], 1],
+["Ángel Correa", "Argentina", ["copaamerica", "mundial"], ["laliga"], [], 1],
+["Gonzalo Montiel", "Argentina", ["copaamerica", "mundial"], [], [], 1],
+["Demi Stokes", "Anglesa", ["eurocopa-f"], ["premier-f"], ["man-city"], 1],
+["Carlos Marchena", "Espanyola", ["eurocopa", "mundial"], ["laliga"], [], 1],
+["Mauricio Pinilla", "Xilena", ["copaamerica"], [], [], 1],
+["Massimo Oddo", "Italiana", ["mundial"], ["seriea"], [], 1],
+["Charles Aránguiz", "Xilena", ["copaamerica"], [], [], 1],
+["Alessandro Bastoni", "Italiana", ["eurocopa"], ["seriea"], [], 1],
+["Juanfran", "Espanyola", ["eurocopa"], ["laliga"], [], 1],
+["Álvaro Pereira", "Uruguaiana", ["copaamerica"], [], [], 1],
+["Sylvain Wiltord", "Francesa", ["eurocopa"], ["ligue1", "premier"], [], 1],
+["Cristian Zaccardo", "Italiana", ["mundial"], ["bundesliga"], [], 1],
+["Meghan Klingenberg", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Jackie Groenen", "Neerlandesa", ["eurocopa-f"], [], ["chelsea", "psg"], 1],
+["Kléberson", "Brasilera", ["copaamerica", "mundial"], [], [], 1],
+["Anna Moorhouse", "Anglesa", ["eurocopa-f"], [], ["man-city"], 1],
+["Michelle Agyemang", "Anglesa", ["eurocopa-f"], [], [], 1],
+["Laia Codina", "Espanyola", ["mundial-f"], ["champions-f", "laliga-f"], ["barcelona"], 1],
+["Sergio García", "Espanyola", ["eurocopa"], [], [], 1],
+["Simone Perrotta", "Italiana", ["mundial"], [], [], 1],
+["Matteo Pessina", "Italiana", ["eurocopa"], [], [], 1],
+["Nadine Angerer", "Alemanya", ["eurocopa-f", "mundial-f"], ["champions-f"], ["bayern"], 1],
+["Matías Fernández", "Xilena", ["copaamerica"], [], [], 1],
+["Vincenzo Iaquinta", "Italiana", ["mundial"], ["seriea"], [], 1],
+["Presnel Kimpembe", "Francesa", ["mundial"], ["champions", "ligue1"], ["psg"], 1],
+["Khiara Keating", "Anglesa", ["eurocopa-f"], ["premier-f"], ["man-city"], 1],
+["Rafa Silva", "Portuguesa", ["eurocopa"], [], [], 1],
+["Ángelo Henríquez", "Xilena", ["copaamerica"], [], [], 1],
+["Bryan Cristante", "Italiana", ["eurocopa"], [], [], 1],
+["Luisão", "Brasilera", ["copaamerica"], [], [], 1],
+["Saki Kumagai", "Japonesa", ["mundial-f"], ["bundesliga-f", "champions-f", "ligue1-f"], ["bayern"], 1],
+["Lineth Beerensteyn", "Neerlandesa", ["eurocopa-f"], ["bundesliga-f"], ["bayern", "real-madrid"], 1],
+["Yūki Nagasato", "Japonesa", ["mundial-f"], ["champions-f"], ["chelsea"], 1],
+["Valentín Carboni", "Argentina", ["copaamerica"], [], [], 1],
+["Fermín López", "Espanyola", ["eurocopa"], ["laliga"], ["barcelona"], 1],
+["Allan", "Brasilera", ["copaamerica"], [], [], 1],
+["Arthur Melo", "Brasilera", ["copaamerica"], ["laliga"], ["barcelona"], 1],
+["Juninho Paulista", "Brasilera", ["mundial"], [], [], 1],
+["Joaquín Correa", "Argentina", ["copaamerica"], [], [], 1],
+["Juliano Belletti", "Brasilera", ["mundial"], ["champions", "laliga", "premier"], ["barcelona", "chelsea"], 1],
+["Leonardo Spinazzola", "Italiana", ["eurocopa"], ["seriea"], [], 1],
+["Robin Le Normand", "Espanyola", ["eurocopa"], [], [], 1],
+["Álex Baena", "Espanyola", ["eurocopa", "mundial"], [], [], 1],
+["Everton Soares", "Brasilera", ["copaamerica"], [], [], 1],
+["Cris", "Brasilera", ["copaamerica"], ["ligue1"], [], 1],
+["Mancini", "Brasilera", ["copaamerica"], ["seriea"], [], 1],
+["Anthony Lopes", "Portuguesa", ["eurocopa"], [], [], 1],
+["Mark González", "Xilena", ["copaamerica"], [], [], 1],
+["Esther González", "Espanyola", ["mundial-f"], ["laliga-f"], ["real-madrid"], 1],
+["Giovanni Di Lorenzo", "Italiana", ["eurocopa"], ["seriea"], [], 1],
+["Lori Chalupny", "Estatunidenca", ["mundial-f"], [], [], 1],
+["Dominique Janssen", "Neerlandesa", ["eurocopa-f"], ["premier-f"], [], 1],
+["Benedikt Höwedes", "Alemanya", ["mundial"], ["seriea"], [], 1],
+["David Neres", "Brasilera", ["copaamerica"], ["seriea"], [], 1],
+["Eduardo Carvalho", "Portuguesa", ["eurocopa"], [], [], 1],
+["Nico González", "Argentina", ["copaamerica"], [], [], 1],
+["Martín Zubimendi", "Espanyola", ["eurocopa", "mundial"], ["premier"], [], 1],
+["Ricardinho", "Brasilera", ["mundial"], [], [], 1],
+["Cata Coll", "Espanyola", ["mundial-f"], ["champions-f", "laliga-f"], ["barcelona"], 1],
+["David Pizarro", "Xilena", ["copaamerica"], ["seriea"], ["man-city"], 1],
+["Kevin Großkreutz", "Alemanya", ["mundial"], ["bundesliga"], [], 1],
+["Gonzalo Jara", "Xilena", ["copaamerica"], [], [], 1],
+["Marcos Acuña", "Argentina", ["copaamerica", "mundial"], [], [], 1],
+["Sebastián Eguren", "Uruguaiana", ["copaamerica"], [], [], 1],
+["Nicolás Tagliafico", "Argentina", ["copaamerica", "mundial"], [], [], 1],
+["Anja Mittag", "Alemanya", ["eurocopa-f", "mundial-f"], ["bundesliga-f", "champions-f"], ["psg"], 1],
+["Aya Miyama", "Japonesa", ["mundial-f"], [], [], 1],
+["Cristopher Toselli", "Xilena", ["copaamerica"], [], [], 1],
+["Alex Meret", "Italiana", ["eurocopa"], ["seriea"], [], 1],
+["Melanie Leupolz", "Alemanya", ["eurocopa-f"], ["premier-f"], ["bayern", "chelsea", "real-madrid"], 1],
+["Andrés Palop", "Espanyola", ["eurocopa"], ["laliga"], [], 1],
+["Gabi Portilho", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Djibril Sidibé", "Francesa", ["mundial"], ["ligue1"], [], 1],
+["Giacomo Raspadori", "Italiana", ["eurocopa"], ["seriea"], [], 1],
+["Célia Šašić", "Alemanya", ["eurocopa-f"], ["champions-f"], [], 1],
+["Matthias Ginter", "Alemanya", ["mundial"], [], [], 1],
+["Maurine", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Rubén de la Red", "Espanyola", ["eurocopa"], ["laliga"], [], 1],
+["Roman Weidenfeller", "Alemanya", ["mundial"], ["bundesliga"], [], 1],
+["Shanice van de Sanden", "Neerlandesa", ["eurocopa-f"], ["champions-f", "ligue1-f"], [], 1],
+["Rafael Tolói", "Italiana", ["eurocopa"], [], [], 1],
+["Tamires", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Shinobu Ohno", "Japonesa", ["mundial-f"], [], [], 1],
+["Adriano (Brasilera)", "Brasilera", ["copaamerica"], ["champions", "laliga"], ["barcelona"], 1],
+["Fabiana", "Brasilera", ["copaamerica-f"], [], ["barcelona"], 1],
+["Andressinha", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Juan Foyth", "Argentina", ["mundial"], [], [], 1],
+["Nicolás Castillo", "Xilena", ["copaamerica"], [], [], 1],
+["Christoph Kramer", "Alemanya", ["mundial"], [], [], 1],
+["Miiko Albornoz", "Xilena", ["copaamerica"], [], [], 1],
+["Athenea del Castillo", "Espanyola", ["mundial-f"], [], ["real-madrid"], 1],
+["Helton", "Brasilera", ["copaamerica"], [], [], 1],
+["Marc Pubill", "Espanyola", ["mundial"], [], [], 1],
+["Esme Morgan", "Anglesa", ["eurocopa-f"], [], ["man-city"], 1],
+["Johan Micoud", "Francesa", ["eurocopa"], ["bundesliga", "ligue1"], [], 1],
+["Yeremy Pino", "Espanyola", ["mundial"], [], [], 1],
+["Renato", "Brasilera", ["copaamerica"], [], [], 1],
+["Thaisa Moreno", "Brasilera", ["copaamerica-f"], [], ["real-madrid"], 1],
+["Andressa Alves", "Brasilera", ["copaamerica-f"], [], ["barcelona"], 1],
+["Alba Redondo", "Espanyola", ["mundial-f"], [], ["real-madrid"], 1],
+["Marcos", "Brasilera", ["mundial"], [], [], 1],
+["Adriana", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Niamh Charles", "Anglesa", ["eurocopa-f"], ["premier-f"], ["chelsea", "man-city"], 1],
+["Germán Pezzella", "Argentina", ["copaamerica", "mundial"], [], [], 1],
+["Doni", "Brasilera", ["copaamerica"], [], [], 1],
+["Erik Durm", "Alemanya", ["mundial"], [], [], 1],
+["Edu", "Brasilera", ["copaamerica"], ["premier"], [], 1],
+["Cássio", "Brasilera", ["copaamerica"], [], [], 1],
+["Johnny Herrera", "Xilena", ["copaamerica"], [], [], 1],
+["Afonso Alves", "Brasilera", ["copaamerica"], [], [], 1],
+["Olga Carmona", "Espanyola", ["mundial-f"], [], ["psg", "real-madrid"], 1],
+["Álex Remiro", "Espanyola", ["eurocopa"], [], [], 1],
+["Poliana", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Mizuho Sakaguchi", "Japonesa", ["mundial-f"], [], [], 1],
+["Aline", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Erick Pulgar", "Xilena", ["copaamerica"], [], [], 1],
+["Yukari Kinga", "Japonesa", ["mundial-f"], [], [], 1],
+["Pablo Hernández", "Xilena", ["copaamerica"], [], [], 1],
+["Exequiel Palacios", "Argentina", ["copaamerica", "mundial"], ["bundesliga"], [], 1],
+["Aldair", "Brasilera", ["mundial"], ["seriea"], [], 1],
+["Rafaelle Souza", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Svenja Huth", "Alemanya", ["eurocopa-f"], ["bundesliga-f", "champions-f"], [], 1],
+["Franco Armani", "Argentina", ["copaamerica", "mundial"], [], [], 1],
+["Fatmire Alushi", "Alemanya", ["eurocopa-f", "mundial-f"], ["bundesliga-f", "champions-f"], [], 1],
+["Fabián Orellana", "Xilena", ["copaamerica"], [], [], 1],
+["Juanito", "Espanyola", ["eurocopa"], [], [], 1],
+["Luana", "Brasilera", ["copaamerica-f"], ["ligue1-f"], ["psg"], 1],
+["Letícia Santos", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Thaisinha", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Eugenio Mena", "Xilena", ["copaamerica"], [], [], 1],
+["Fernando Navarro", "Espanyola", ["eurocopa"], ["laliga"], [], 1],
+["Edson Puch", "Xilena", ["copaamerica"], [], [], 1],
+["Juan", "Brasilera", ["copaamerica"], [], [], 1],
+["Enzo Roco", "Xilena", ["copaamerica"], [], [], 1],
+["Walter Gargano", "Uruguaiana", ["copaamerica"], [], [], 1],
+["José Pedro Fuenzalida", "Xilena", ["copaamerica"], [], [], 1],
+["Mineiro", "Brasilera", ["copaamerica"], [], ["chelsea"], 1],
+["Guido Rodríguez", "Argentina", ["copaamerica", "mundial"], [], [], 1],
+["Mandy van den Berg", "Neerlandesa", ["eurocopa-f"], [], [], 1],
+["Ivana Andrés", "Espanyola", ["mundial-f"], [], ["real-madrid"], 1],
+["Desiree van Lunteren", "Neerlandesa", ["eurocopa-f"], [], [], 1],
+["Martina Müller", "Alemanya", ["eurocopa-f", "mundial-f"], ["champions-f"], [], 1],
+["Tarciane", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Sara Däbritz", "Alemanya", ["eurocopa-f"], ["ligue1-f"], ["bayern", "psg", "real-madrid"], 1],
+["Stefanie van der Gragt", "Neerlandesa", ["eurocopa-f"], ["champions-f", "laliga-f"], ["barcelona", "bayern"], 1],
+["Nadine Keßler", "Alemanya", ["eurocopa-f"], ["bundesliga-f", "champions-f"], [], 1],
+["Melanie Behringer", "Alemanya", ["eurocopa-f", "mundial-f"], ["bundesliga-f"], ["bayern"], 1],
+["Gilberto", "Brasilera", ["copaamerica"], [], [], 1],
+["Sandra Smisek", "Alemanya", ["mundial-f"], ["bundesliga-f", "champions-f"], [], 1],
+["Babett Peter", "Alemanya", ["eurocopa-f", "mundial-f"], ["bundesliga-f", "champions-f"], ["real-madrid"], 1],
+["Daniel Vivian", "Espanyola", ["eurocopa"], [], [], 1],
+["Simone Barone", "Italiana", ["mundial"], [], [], 1],
+["Nahuel Molina", "Argentina", ["copaamerica", "mundial"], [], [], 1],
+["Ary Borges", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Edmílson", "Brasilera", ["mundial"], ["champions", "laliga", "ligue1"], ["barcelona"], 1],
+["Kozue Ando", "Japonesa", ["mundial-f"], ["champions-f"], [], 1],
+["Renate Jansen", "Neerlandesa", ["eurocopa-f"], [], [], 1],
+["Sari van Veenendaal", "Neerlandesa", ["eurocopa-f"], ["premier-f"], [], 1],
+["Juan Musso", "Argentina", ["copaamerica"], [], [], 1],
+["Leonie Maier", "Alemanya", ["eurocopa-f"], ["bundesliga-f"], ["bayern"], 1],
+["Roque Júnior", "Brasilera", ["mundial"], ["champions"], [], 1],
+["Simone Laudehr", "Alemanya", ["eurocopa-f", "mundial-f"], ["bundesliga-f", "champions-f"], ["bayern"], 1],
+["Fagner", "Brasilera", ["copaamerica"], [], [], 1],
+["Sisca Folkertsma", "Neerlandesa", ["eurocopa-f"], [], [], 1],
+["Dudinha", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Martín Silva", "Uruguaiana", ["copaamerica"], [], [], 1],
+["Teresa Abelleira", "Espanyola", ["mundial-f"], [], ["real-madrid"], 1],
+["Daiane Limeira", "Brasilera", ["copaamerica-f"], [], ["psg", "real-madrid"], 1],
+["Aya Sameshima", "Japonesa", ["mundial-f"], [], [], 1],
+["Laura Benkarth", "Alemanya", ["eurocopa-f"], ["bundesliga-f", "ligue1-f"], ["bayern"], 1],
+["Víctor Muñoz", "Espanyola", ["mundial"], [], ["real-madrid"], 1],
+["Yasmim", "Brasilera", ["copaamerica-f"], [], ["real-madrid"], 1],
+["Kerstin Garefrekes", "Alemanya", ["eurocopa-f", "mundial-f"], ["bundesliga-f", "champions-f"], [], 1],
+["Thaís Picarte", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Francisco Silva", "Xilena", ["copaamerica"], [], [], 1],
+["Egidio Arévalo", "Uruguaiana", ["copaamerica"], [], [], 1],
+["Misa Rodríguez", "Espanyola", ["mundial-f"], ["laliga-f"], ["real-madrid"], 1],
+["Amanda Gutierres", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Rumi Utsugi", "Japonesa", ["mundial-f"], [], [], 1],
+["Azusa Iwashimizu", "Japonesa", ["mundial-f"], [], [], 1],
+["Gaetano Castrovilli", "Italiana", ["eurocopa"], [], [], 1],
+["Duda Sampaio", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Irene Guerrero", "Espanyola", ["mundial-f"], [], [], 1],
+["Kléber", "Brasilera", ["copaamerica"], [], [], 1],
+["Annike Krahn", "Alemanya", ["eurocopa-f", "mundial-f"], ["champions-f"], ["psg"], 1],
+["Tainara", "Brasilera", ["copaamerica-f"], ["bundesliga-f"], ["bayern"], 1],
+["Angelina", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Ariane Hingst", "Alemanya", ["eurocopa-f", "mundial-f"], ["bundesliga-f", "champions-f"], [], 1],
+["Alline Calandrini", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Paulo Garcés", "Xilena", ["copaamerica"], [], [], 1],
+["Vanity Lewerissa", "Neerlandesa", ["eurocopa-f"], [], [], 1],
+["Oihane Hernández", "Espanyola", ["mundial-f"], [], ["real-madrid"], 1],
+["Dudu Cearense", "Brasilera", ["copaamerica"], [], [], 1],
+["Bárbara", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Almuth Schult", "Alemanya", ["eurocopa-f"], ["champions-f"], [], 1],
+["Vitória Yaya", "Brasilera", ["copaamerica-f"], [], ["psg"], 1],
+["Loes Geurts", "Neerlandesa", ["eurocopa-f"], [], [], 1],
+["Letícia Izidoro", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Andrés Scotti", "Uruguaiana", ["copaamerica"], [], [], 1],
+["Lorena", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Kathellen", "Brasilera", ["copaamerica-f"], [], ["real-madrid"], 1],
+["Karina Maruyama", "Japonesa", ["mundial-f"], [], [], 1],
+["Josephine Henning", "Alemanya", ["eurocopa-f"], ["bundesliga-f", "champions-f", "ligue1-f"], [], 1],
+["Anouk Dekker", "Neerlandesa", ["eurocopa-f"], [], [], 1],
+["Bianca Schmidt", "Alemanya", ["eurocopa-f"], ["champions-f"], [], 1],
+["Renate Lingor", "Alemanya", ["mundial-f"], ["champions-f"], [], 1],
+["Diego Pérez", "Uruguaiana", ["copaamerica"], [], [], 1],
+["Luciana", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Ursula Holl", "Alemanya", ["eurocopa-f", "mundial-f"], ["bundesliga-f", "champions-f"], [], 1],
+["Alex Silva", "Brasilera", ["copaamerica"], [], [], 1],
+["Ânderson Polga", "Brasilera", ["mundial"], [], [], 1],
+["Darlene de Souza", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Megumi Takase", "Japonesa", ["mundial-f"], [], [], 1],
+["Chú Santos", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Raquel Fernandes", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Tayla", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Mônica", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Kim Kulig", "Alemanya", ["eurocopa-f"], [], [], 1],
+["Luizão", "Brasilera", ["mundial"], [], [], 1],
+["Lucas Martínez Quarta", "Argentina", ["copaamerica"], [], [], 1],
+["Nicolás Domínguez", "Argentina", ["copaamerica"], [], [], 1],
+["Lena Goeßling", "Alemanya", ["eurocopa-f"], ["champions-f"], [], 1],
+["Linda Bresonik", "Alemanya", ["eurocopa-f", "mundial-f"], ["champions-f"], [], 1],
+["Asuna Tanaka", "Japonesa", ["mundial-f"], [], [], 1],
+["Ulrich Ramé", "Francesa", ["eurocopa"], ["ligue1"], [], 1],
+["Álvaro González", "Uruguaiana", ["copaamerica"], [], [], 1],
+["Josué", "Brasilera", ["copaamerica"], ["bundesliga"], [], 1],
+["Liza van der Most", "Neerlandesa", ["eurocopa-f"], [], [], 1],
+["Sheila van den Bulk", "Neerlandesa", ["eurocopa-f"], [], [], 1],
+["Kika van Es", "Neerlandesa", ["eurocopa-f"], [], [], 1],
+["Isa Haas", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Miho Fukumoto", "Japonesa", ["mundial-f"], [], [], 1],
+["Jhonson", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Bruna Benites", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Saskia Bartusiak", "Alemanya", ["eurocopa-f", "mundial-f"], ["champions-f"], [], 1],
+["Duda Santos", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Rocío Gálvez", "Espanyola", ["mundial-f"], ["laliga-f"], ["real-madrid"], 1],
+["Nozomi Yamago", "Japonesa", ["mundial-f"], [], [], 1],
+["Sonja Fuss", "Alemanya", ["eurocopa-f", "mundial-f"], [], [], 1],
+["Angela Christ", "Neerlandesa", ["eurocopa-f"], [], [], 1],
+["Kelly Zeeman", "Neerlandesa", ["eurocopa-f"], [], [], 1],
+["Antônia", "Brasilera", ["copaamerica-f"], [], ["real-madrid"], 1],
+["Fe Palermo", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Claudia Zornoza", "Espanyola", ["mundial-f"], ["laliga-f"], ["real-madrid"], 1],
+["Mariza", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Lisa Weiß", "Alemanya", ["eurocopa-f"], ["champions-f", "ligue1-f"], [], 1],
+["Fernando Menegazzo", "Brasilera", ["copaamerica"], ["ligue1"], [], 1],
+["Kyoko Yano", "Japonesa", ["mundial-f"], [], [], 1],
+["Kerstin Stegemann", "Alemanya", ["eurocopa-f", "mundial-f"], [], [], 1],
+["Luany", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Ayumi Kaihori", "Japonesa", ["mundial-f"], [], [], 1],
+["Fátima Dutra", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Rilany", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Mauricio Victorino", "Uruguaiana", ["copaamerica"], [], [], 1],
+["Gustavo Nery", "Brasilera", ["copaamerica"], [], [], 1],
+["Natascha Honegger", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Wolfgang Kleff", "Alemanya", ["mundial"], ["bundesliga"], [], 1],
+["Lena Lotzen", "Alemanya", ["eurocopa-f"], ["bundesliga-f"], ["bayern"], 1],
+["Sandra Minnert", "Alemanya", ["mundial-f"], ["champions-f"], [], 1],
+["Camila Rodrigues", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Marcelo Bordon", "Brasilera", ["copaamerica"], [], [], 1],
+["Andréia Suntaque", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Luisa Wensing", "Alemanya", ["eurocopa-f"], ["champions-f"], [], 1],
+["Megumi Kamionobe", "Japonesa", ["mundial-f"], [], [], 1],
+["Jennifer Cramer", "Alemanya", ["eurocopa-f"], [], [], 1],
+["Júnior", "Brasilera", ["mundial"], [], [], 1],
+["José Rojas", "Xilena", ["copaamerica"], [], [], 1],
+["Isabelle Linden", "Alemanya", ["eurocopa-f"], [], [], 1],
+["Kaká (Brasilera)", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Silke Rottenberg", "Alemanya", ["mundial-f"], [], [], 1],
+["Giovânia", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Bia Vaz", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Duda Francelino", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Enith Salón", "Espanyola", ["mundial-f"], [], [], 1],
+["Cláudia", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Aline Milene", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Petra Wimbersky", "Alemanya", ["mundial-f"], ["champions-f"], ["bayern"], 1],
+["Millene", "Brasilera", ["copaamerica-f"], [], [], 1],
+["Jennifer Zietz", "Alemanya", ["eurocopa-f"], ["champions-f"], [], 1],
+["María Pérez", "Espanyola", ["mundial-f"], [], [], 1],
+["Jill Scott", "Anglesa", ["eurocopa-f"], [], [], 1],
+["Ellen White", "Anglesa", ["eurocopa-f"], [], [], 1],
+["Eva Navarro", "Espanyola", ["mundial-f"], [], [], 1],
+["Diego Maradona", "Argentina", ["mundial"], ["seriea"], ["barcelona"], 0],
+["Zinedine Zidane", "Francesa", ["eurocopa", "mundial"], ["champions", "laliga", "seriea"], ["real-madrid"], 0],
+["Jupp Heynckes", "Alemanya", ["mundial"], ["bundesliga", "champions"], [], 0],
+["Franz Beckenbauer", "Alemanya", ["mundial"], ["bundesliga", "champions", "ligue1"], ["bayern"], 0],
+["Marco van Basten", "Neerlandesa", ["eurocopa"], ["champions", "seriea"], [], 0],
+["Jürgen Klinsmann", "Alemanya", ["eurocopa", "mundial"], ["bundesliga"], ["bayern"], 0],
+["Lothar Matthäus", "Alemanya", ["mundial"], ["bundesliga", "seriea"], ["bayern"], 0],
+["Michel Platini", "Francesa", ["eurocopa"], ["ligue1", "seriea"], [], 0],
+["Ronald Koeman", "Neerlandesa", ["eurocopa"], ["champions", "laliga"], ["barcelona"], 0],
+["Didier Deschamps", "Francesa", ["eurocopa", "mundial"], ["champions", "ligue1", "seriea"], ["chelsea"], 0],
+["Ruud Gullit", "Neerlandesa", ["eurocopa"], ["seriea"], ["chelsea"], 0],
+["Dino Zoff", "Italiana", ["mundial"], ["champions", "seriea"], [], 0],
+["Franco Baresi", "Italiana", ["mundial"], ["champions", "seriea"], [], 0],
+["Dunga", "Brasilera", ["mundial"], [], [], 0],
+["Giuseppe Bergomi", "Italiana", ["mundial"], ["seriea"], [], 0],
+["Laurent Blanc", "Francesa", ["eurocopa", "mundial"], ["ligue1", "premier"], ["barcelona"], 0],
+["Peter Schmeichel", "Danesa", ["eurocopa"], ["champions", "premier"], [], 0],
+["Fabien Barthez", "Francesa", ["eurocopa", "mundial"], ["champions", "ligue1", "premier"], [], 0],
+["Frank Rijkaard", "Neerlandesa", ["eurocopa"], ["champions", "seriea"], [], 0],
+["Brian Laudrup", "Danesa", ["eurocopa"], ["champions", "seriea"], ["bayern", "chelsea"], 0],
+["Gerd Müller", "Alemanya", ["mundial"], ["bundesliga", "champions"], ["bayern"], 0],
+["Andreas Möller", "Alemanya", ["eurocopa", "mundial"], ["bundesliga", "champions"], [], 0],
+["Rudi Völler", "Alemanya", ["mundial"], ["champions"], [], 0],
+["Youri Djorkaeff", "Francesa", ["eurocopa", "mundial"], [], ["psg"], 0],
+["Paolo Rossi", "Italiana", ["mundial"], ["seriea"], [], 0],
+["Cláudio Taffarel", "Brasilera", ["mundial"], [], [], 0],
+["Kim Vilfort", "Danesa", ["eurocopa"], [], [], 0],
+["Daniel Passarella", "Argentina", ["mundial"], [], [], 0],
+["Uli Hoeneß", "Alemanya", ["mundial"], ["bundesliga", "champions"], ["bayern"], 0],
+["Thomas Häßler", "Alemanya", ["eurocopa", "mundial"], [], [], 0],
+["Bebeto", "Brasilera", ["mundial"], [], [], 0],
+["Leonardo Araújo", "Brasilera", ["mundial"], ["seriea"], ["psg"], 0],
+["Marcel Desailly", "Francesa", ["eurocopa", "mundial"], ["champions", "seriea"], ["chelsea"], 0],
+["Marco Tardelli", "Italiana", ["mundial"], ["champions", "seriea"], [], 0],
+["Matthias Sammer", "Alemanya", ["eurocopa"], ["bundesliga", "champions"], [], 0],
+["Denílson", "Brasilera", ["mundial"], [], [], 0],
+["Bixente Lizarazu", "Francesa", ["eurocopa", "mundial"], ["bundesliga", "champions"], ["bayern"], 0],
+["Andreas Brehme", "Alemanya", ["mundial"], ["bundesliga", "seriea"], ["bayern"], 0],
+["Oliver Bierhoff", "Alemanya", ["eurocopa"], ["seriea"], [], 0],
+["Osvaldo Ardiles", "Argentina", ["mundial"], [], ["psg"], 0],
+["Alessandro Altobelli", "Italiana", ["mundial"], ["seriea"], [], 0],
+["Hans van Breukelen", "Neerlandesa", ["eurocopa"], ["champions"], [], 0],
+["Berti Vogts", "Alemanya", ["mundial"], ["bundesliga"], [], 0],
+["Emmanuel Petit", "Francesa", ["eurocopa", "mundial"], ["ligue1", "premier"], ["barcelona", "chelsea"], 0],
+["Jorginho (Brasilera)", "Brasilera", ["mundial"], ["bundesliga"], ["bayern"], 0],
+["Paul Breitner", "Alemanya", ["mundial"], ["bundesliga", "champions", "laliga"], ["bayern"], 0],
+["Francesco Graziani", "Italiana", ["mundial"], ["champions", "seriea"], [], 0],
+["Pierre Littbarski", "Alemanya", ["mundial"], [], [], 0],
+["Mario Kempes", "Argentina", ["mundial"], [], [], 0],
+["Markus Babbel", "Alemanya", ["eurocopa"], ["bundesliga"], ["bayern"], 0],
+["Gerald Vanenburg", "Neerlandesa", ["eurocopa"], ["champions"], [], 0],
+["Frank Leboeuf", "Francesa", ["eurocopa", "mundial"], [], ["chelsea"], 0],
+["Christian Ziege", "Alemanya", ["eurocopa"], ["bundesliga", "seriea"], ["bayern"], 0],
+["Gaetano Scirea", "Italiana", ["mundial"], ["champions", "seriea"], [], 0],
+["Günter Netzer", "Alemanya", ["mundial"], ["bundesliga", "laliga"], [], 0],
+["Mehmet Scholl", "Alemanya", ["eurocopa"], ["bundesliga", "champions"], [], 0],
+["Daniele Massaro", "Italiana", ["mundial"], ["champions", "seriea"], [], 0],
+["Christian Karembeu", "Francesa", ["eurocopa", "mundial"], ["champions", "ligue1"], ["real-madrid"], 0],
+["Claudio Gentile", "Italiana", ["mundial"], ["champions", "seriea"], [], 0],
+["Aron Winter", "Neerlandesa", ["eurocopa"], [], [], 0],
+["Klaus Augenthaler", "Alemanya", ["mundial"], ["bundesliga"], ["bayern"], 0],
+["Raí", "Brasilera", ["mundial"], ["ligue1"], ["psg"], 0],
+["Sepp Maier", "Alemanya", ["mundial"], ["bundesliga", "champions"], ["bayern"], 0],
+["John van 't Schip", "Neerlandesa", ["eurocopa"], [], [], 0],
+["Erwin Koeman", "Neerlandesa", ["eurocopa"], [], [], 0],
+["Luis Fernandez", "Francesa", ["eurocopa"], [], ["psg"], 0],
+["Pietro Vierchowod", "Italiana", ["mundial"], ["champions", "seriea"], [], 0],
+["Jorge Burruchaga", "Argentina", ["mundial"], [], [], 0],
+["Jürgen Kohler", "Alemanya", ["eurocopa", "mundial"], ["bundesliga", "champions", "seriea"], ["bayern"], 0],
+["Bruno Conti", "Italiana", ["mundial"], ["champions", "seriea"], [], 0],
+["Jan Wouters", "Neerlandesa", ["eurocopa"], [], ["bayern"], 0],
+["Christophe Dugarry", "Francesa", ["eurocopa", "mundial"], [], ["barcelona"], 0],
+["Jean Tigana", "Francesa", ["eurocopa"], ["ligue1"], [], 0],
+["Wolfgang Overath", "Alemanya", ["mundial"], ["bundesliga"], [], 0],
+["Ricardo Bochini", "Argentina", ["mundial"], [], [], 0],
+["Alain Giresse", "Francesa", ["eurocopa"], [], [], 0],
+["Stefan Reuter", "Alemanya", ["eurocopa", "mundial"], ["bundesliga", "champions", "seriea"], ["bayern"], 0],
+["Giovanni Galli", "Italiana", ["mundial"], ["champions", "seriea"], [], 0],
+["Karl-Heinz Riedle", "Alemanya", ["mundial"], ["bundesliga", "champions"], [], 0],
+["John Jensen", "Danesa", ["eurocopa"], [], [], 0],
+["Claudio Borghi", "Argentina", ["mundial"], [], [], 0],
+["Stéphane Guivarc'h", "Francesa", ["mundial"], [], [], 0],
+["Antonio Cabrini", "Italiana", ["mundial"], ["seriea"], [], 0],
+["Giancarlo Antognoni", "Italiana", ["mundial"], [], [], 0],
+["John Bosman", "Neerlandesa", ["eurocopa"], [], [], 0],
+["Ricardo La Volpe", "Argentina", ["mundial"], [], [], 0],
+["Stefan Kuntz", "Alemanya", ["eurocopa"], ["bundesliga"], [], 0],
+["Claus Christiansen", "Danesa", ["eurocopa"], [], [], 0],
+["Norberto Alonso", "Argentina", ["mundial"], [], [], 0],
+["Ubaldo Fillol", "Argentina", ["mundial"], [], [], 0],
+["Arnold Mühren", "Neerlandesa", ["eurocopa"], ["champions"], [], 0],
+["Oliver Reck", "Alemanya", ["eurocopa"], ["bundesliga"], [], 0],
+["Gabriele Oriali", "Italiana", ["mundial"], ["seriea"], [], 0],
+["Mauro Silva", "Brasilera", ["mundial"], ["laliga"], [], 0],
+["Fredi Bobic", "Alemanya", ["eurocopa"], ["bundesliga"], [], 0],
+["Jorge Valdano", "Argentina", ["mundial"], ["laliga"], ["real-madrid"], 0],
+["Lars Olsen", "Danesa", ["eurocopa"], [], [], 0],
+["Jürgen Grabowski", "Alemanya", ["mundial"], [], [], 0],
+["Rainer Bonhof", "Alemanya", ["mundial"], ["bundesliga"], [], 0],
+["Wim Kieft", "Neerlandesa", ["eurocopa"], ["champions"], [], 0],
+["Edílson", "Brasilera", ["mundial"], [], [], 0],
+["Ivano Bordon", "Italiana", ["mundial"], ["seriea"], [], 0],
+["Dominique Rocheteau", "Francesa", ["eurocopa"], ["ligue1"], ["psg"], 0],
+["Guido Buchwald", "Alemanya", ["mundial"], ["bundesliga"], [], 0],
+["Bernard Lama", "Francesa", ["eurocopa", "mundial"], ["ligue1"], ["psg"], 0],
+["José Luis Brown", "Argentina", ["mundial"], [], [], 0],
+["Kent Nielsen", "Danesa", ["eurocopa"], [], [], 0],
+["Didier Six", "Francesa", ["eurocopa"], [], [], 0],
+["Bent Christensen Arensøe", "Danesa", ["eurocopa"], [], [], 0],
+["Dieter Eilts", "Alemanya", ["eurocopa"], ["bundesliga"], [], 0],
+["Marco Bode", "Alemanya", ["eurocopa"], ["bundesliga"], [], 0],
+["Giuseppe Dossena", "Italiana", ["mundial"], ["seriea"], [], 0],
+["Branco", "Brasilera", ["mundial"], [], [], 0],
+["Américo Gallego", "Argentina", ["mundial"], [], [], 0],
+["Bernard Lacombe", "Francesa", ["eurocopa"], ["ligue1"], [], 0],
+["Andreas Köpke", "Alemanya", ["eurocopa", "mundial"], [], [], 0],
+["Zinho", "Brasilera", ["mundial"], [], [], 0],
+["Horst-Dieter Höttges", "Alemanya", ["mundial"], ["bundesliga"], [], 0],
+["Müller", "Brasilera", ["mundial"], [], [], 0],
+["Gianpiero Marini", "Italiana", ["mundial"], ["seriea"], [], 0],
+["Olaf Thon", "Alemanya", ["mundial"], ["bundesliga"], ["bayern"], 0],
+["Oscar Ruggeri", "Argentina", ["mundial"], ["laliga"], ["real-madrid"], 0],
+["Sergio Batista", "Argentina", ["mundial"], [], [], 0],
+["Vincent Candela", "Francesa", ["eurocopa", "mundial"], ["seriea"], [], 0],
+["Lionel Charbonnier", "Francesa", ["mundial"], [], [], 0],
+["Bodo Illgner", "Alemanya", ["mundial"], ["champions", "laliga"], ["real-madrid"], 0],
+["Uwe Bein", "Alemanya", ["mundial"], [], [], 0],
+["Nery Pumpido", "Argentina", ["mundial"], [], [], 0],
+["Thomas Helmer", "Alemanya", ["eurocopa"], ["bundesliga", "champions"], ["bayern"], 0],
+["Marcelo Trobbiani", "Argentina", ["mundial"], [], [], 0],
+["Steffen Freund", "Alemanya", ["eurocopa"], ["bundesliga", "champions"], [], 0],
+["Henrik Larsen", "Danesa", ["eurocopa"], [], [], 0],
+["Paulo Sérgio", "Brasilera", ["mundial"], ["bundesliga", "champions"], ["bayern"], 0],
+["Márcio Santos", "Brasilera", ["mundial"], [], [], 0],
+["Joël Bats", "Francesa", ["eurocopa"], ["ligue1"], [], 0],
+["Mario Basler", "Alemanya", ["eurocopa"], ["bundesliga"], ["bayern"], 0],
+["Leopoldo Luque", "Argentina", ["mundial"], [], [], 0],
+["Viola", "Brasilera", ["mundial"], [], [], 0],
+["Alain Boghossian", "Francesa", ["mundial"], [], [], 0],
+["Franco Causio", "Italiana", ["mundial"], ["seriea"], [], 0],
+["Vampeta", "Brasilera", ["mundial"], [], ["psg"], 0],
+["Pedro Pasculli", "Argentina", ["mundial"], [], [], 0],
+["Thomas Berthold", "Alemanya", ["mundial"], [], ["bayern"], 0],
+["Albert Rust", "Francesa", ["eurocopa"], [], [], 0],
+["Bernard Diomède", "Francesa", ["mundial"], ["ligue1"], [], 0],
+["Fulvio Collovati", "Italiana", ["mundial"], ["seriea"], [], 0],
+["Frank Mill", "Alemanya", ["mundial"], [], [], 0],
+["René Houseman", "Argentina", ["mundial"], [], [], 0],
+["Bernd Hölzenbein", "Alemanya", ["mundial"], [], [], 0],
+["Luis Islas", "Argentina", ["mundial"], [], [], 0],
+["Helmut Kremers", "Alemanya", ["mundial"], [], [], 0],
+["Joop Hiele", "Neerlandesa", ["eurocopa"], [], [], 0],
+["Maxime Bossis", "Francesa", ["eurocopa"], ["ligue1"], [], 0],
+["Hans Pflügler", "Alemanya", ["mundial"], ["bundesliga"], [], 0],
+["Patrick Battiston", "Francesa", ["eurocopa"], ["ligue1"], [], 0],
+["Alberto Tarantini", "Argentina", ["mundial"], [], [], 0],
+["Mazinho", "Brasilera", ["mundial"], [], [], 0],
+["Daniel Bertoni", "Argentina", ["mundial"], [], [], 0],
+["Thomas Strunz", "Alemanya", ["eurocopa"], ["bundesliga"], [], 0],
+["Flemming Povlsen", "Danesa", ["eurocopa"], ["bundesliga"], [], 0],
+["Néstor Clausen", "Argentina", ["mundial"], [], [], 0],
+["John Sivebæk", "Danesa", ["eurocopa"], [], [], 0],
+["Mogens Krogh", "Danesa", ["eurocopa"], [], [], 0],
+["Berry van Aerle", "Neerlandesa", ["eurocopa"], ["champions"], [], 0],
+["Manuel Amoros", "Francesa", ["eurocopa"], ["champions"], [], 0],
+["Ricardo Rocha", "Brasilera", ["mundial"], [], ["real-madrid"], 0],
+["Adri van Tiggelen", "Neerlandesa", ["eurocopa"], [], [], 0],
+["Daniel Killer", "Argentina", ["mundial"], [], [], 0],
+["Luis Galván", "Argentina", ["mundial"], [], [], 0],
+["Kim Christofte", "Danesa", ["eurocopa"], [], [], 0],
+["Lars Elstrup", "Danesa", ["eurocopa"], [], [], 0],
+["Hendrie Krüzen", "Neerlandesa", ["eurocopa"], [], [], 0],
+["Hans-Georg Schwarzenbeck", "Alemanya", ["mundial"], ["bundesliga", "champions"], ["bayern"], 0],
+["Ricardo Villa", "Argentina", ["mundial"], [], [], 0],
+["Günter Hermann", "Alemanya", ["mundial"], ["bundesliga"], [], 0],
+["Torben Piechnik", "Danesa", ["eurocopa"], [], [], 0],
+["Franco Selvaggi", "Italiana", ["mundial"], [], [], 0],
+["Héctor Enrique", "Argentina", ["mundial"], [], [], 0],
+["Gilmar Rinaldi", "Brasilera", ["mundial"], [], [], 0],
+["Herbert Wimmer", "Alemanya", ["mundial"], ["bundesliga"], [], 0],
+["Jorge Olguín", "Argentina", ["mundial"], [], [], 0],
+["Ronaldão", "Brasilera", ["mundial"], [], [], 0],
+["Henrik Andersen", "Danesa", ["eurocopa"], [], [], 0],
+["Wim Koevermans", "Neerlandesa", ["eurocopa"], [], [], 0],
+["Carlos Daniel Tapia", "Argentina", ["mundial"], [], [], 0],
+["Morten Bruun", "Danesa", ["eurocopa"], [], [], 0],
+["Jens Todt", "Alemanya", ["eurocopa"], [], [], 0],
+["Zetti", "Brasilera", ["mundial"], [], [], 0],
+["Heinz Flohe", "Alemanya", ["mundial"], ["bundesliga"], [], 0],
+["Norbert Nigbur", "Alemanya", ["mundial"], [], [], 0],
+["Omar Larrosa", "Argentina", ["mundial"], [], [], 0],
+["Daniel Bravo", "Francesa", ["eurocopa"], ["ligue1"], ["psg"], 0],
+["José Daniel Valencia", "Argentina", ["mundial"], [], [], 0],
+["Bruno Bellone", "Francesa", ["eurocopa"], [], [], 0],
+["Dieter Herzog", "Alemanya", ["mundial"], [], [], 0],
+["Ricardo Giusti", "Argentina", ["mundial"], [], [], 0],
+["Jupp Kapellmann", "Alemanya", ["mundial"], ["bundesliga", "champions"], ["bayern"], 0],
+["Wilbert Suvrijn", "Neerlandesa", ["eurocopa"], [], [], 0],
+["Philippe Bergerôo", "Francesa", ["eurocopa"], [], [], 0],
+["Oscar Ortiz", "Argentina", ["mundial"], [], [], 0],
+["Bernd Cullmann", "Alemanya", ["mundial"], ["bundesliga"], [], 0],
+["Paul Steiner", "Alemanya", ["mundial"], [], [], 0],
+["Raimond Aumann", "Alemanya", ["mundial"], ["bundesliga"], ["bayern"], 0],
+["Julio Olarticoechea", "Argentina", ["mundial"], [], [], 0],
+["Johnny Mølby", "Danesa", ["eurocopa"], [], [], 0],
+["Peter Nielsen", "Danesa", ["eurocopa"], [], [], 0],
+["Rubén Galván", "Argentina", ["mundial"], [], [], 0],
+["José Luis Cuciuffo", "Argentina", ["mundial"], [], [], 0],
+["Rubén Pagnanini", "Argentina", ["mundial"], [], [], 0],
+["Héctor Zelada", "Argentina", ["mundial"], [], [], 0],
+["Bernard Genghini", "Francesa", ["eurocopa"], [], [], 0],
+["Oscar Garré", "Argentina", ["mundial"], [], [], 0],
+["René Schneider", "Alemanya", ["eurocopa"], [], [], 0],
+["Héctor Baley", "Argentina", ["mundial"], [], [], 0],
+["Sjaak Troost", "Neerlandesa", ["eurocopa"], [], [], 0],
+["Miguel Oviedo", "Argentina", ["mundial"], [], [], 0],
+["Jean-Marc Ferreri", "Francesa", ["eurocopa"], ["champions", "ligue1"], [], 0],
+["Yvon Le Roux", "Francesa", ["eurocopa"], ["ligue1"], ["psg"], 0],
+["Torben Frank", "Danesa", ["eurocopa"], [], [], 0],
+["Sergio Almirón", "Argentina", ["mundial"], [], [], 0],
+["Thierry Tusseau", "Francesa", ["eurocopa"], [], [], 0],
+["Jean-François Domergue", "Francesa", ["eurocopa"], [], [], 0]
 ];
-window.PAIS = {"Zinedine Zidane": "França", "Didier Deschamps": "França", "Lilian Thuram": "França", "Marcel Desailly": "França", "Emmanuel Petit": "França", "Thierry Henry": "França", "David Trezeguet": "França", "Patrick Vieira": "França", "Fabien Barthez": "França", "Bixente Lizarazu": "França", "Laurent Blanc": "França", "Robert Pires": "França", "Paul Pogba": "França", "N'Golo Kanté": "França", "Raphaël Varane": "França", "Olivier Giroud": "França", "Ousmane Dembélé": "França", "Lucas Hernández": "França", "Benjamin Pavard": "França", "Corentin Tolisso": "França", "Benjamin Mendy": "França", "Samuel Umtiti": "França", "Blaise Matuidi": "França", "Michel Platini": "França", "Víctor Valdés": "Espanya", "Javi Martínez": "Espanya", "Joselu": "Espanya", "Andrés Iniesta": "Espanya", "Xavi Hernández": "Espanya", "Iker Casillas": "Espanya", "Carles Puyol": "Espanya", "Gerard Piqué": "Espanya", "Sergio Busquets": "Espanya", "David Villa": "Espanya", "Fernando Torres": "Espanya", "Cesc Fàbregas": "Espanya", "Xabi Alonso": "Espanya", "Sergio Ramos": "Espanya", "David Silva": "Espanya", "Pedro": "Espanya", "Jesús Navas": "Espanya", "Juan Mata": "Espanya", "Álvaro Arbeloa": "Espanya", "Pepe Reina": "Espanya", "Fernando Llorente": "Espanya", "Raúl Albiol": "Espanya", "Jordi Alba": "Espanya", "Rodri": "Espanya", "Dani Carvajal": "Espanya", "Nacho Fernández": "Espanya", "Aymeric Laporte": "Espanya", "Álvaro Morata": "Espanya", "Lamine Yamal": "Espanya", "Pedri": "Espanya", "Dani Olmo": "Espanya", "Ferran Torres": "Espanya", "Fabián Ruiz": "Espanya", "Alèxia Putellas": "Espanya", "Aitana Bonmatí": "Espanya", "Salma Paralluelo": "Espanya", "Jenni Hermoso": "Espanya", "Mariona Caldentey": "Espanya", "Ona Batlle": "Espanya", "Irene Paredes": "Espanya", "Cata Coll": "Espanya", "Manuel Neuer": "Alemanya", "Toni Kroos": "Alemanya", "Thomas Müller": "Alemanya", "Jérôme Boateng": "Alemanya", "Philipp Lahm": "Alemanya", "Bastian Schweinsteiger": "Alemanya", "Mesut Özil": "Alemanya", "Sami Khedira": "Alemanya", "Mats Hummels": "Alemanya", "Mario Götze": "Alemanya", "Miroslav Klose": "Alemanya", "Julian Draxler": "Alemanya", "Lukas Podolski": "Alemanya", "Lothar Matthäus": "Alemanya", "Andreas Brehme": "Alemanya", "Jürgen Kohler": "Alemanya", "Andreas Möller": "Alemanya", "Matthias Sammer": "Alemanya", "Oliver Bierhoff": "Alemanya", "Franz Beckenbauer": "Alemanya", "Gerd Müller": "Alemanya", "Sepp Maier": "Alemanya", "Paul Breitner": "Alemanya", "Andrea Pirlo": "Itàlia", "Gianluigi Buffon": "Itàlia", "Fabio Cannavaro": "Itàlia", "Francesco Totti": "Itàlia", "Gennaro Gattuso": "Itàlia", "Alessandro Nesta": "Itàlia", "Filippo Inzaghi": "Itàlia", "Marco Materazzi": "Itàlia", "Andrea Barzagli": "Itàlia", "Massimo Oddo": "Itàlia", "Paolo Rossi": "Itàlia", "Gianluigi Donnarumma": "Itàlia", "Giorgio Chiellini": "Itàlia", "Leonardo Bonucci": "Itàlia", "Marco Verratti": "Itàlia", "Jorginho": "Itàlia", "Nicolò Barella": "Itàlia", "Leonardo Spinazzola": "Itàlia", "Federico Chiesa": "Itàlia", "Emerson Palmieri": "Itàlia", "Federico Bernardeschi": "Itàlia", "Giovanni Di Lorenzo": "Itàlia", "Cristiano Ronaldo": "Portugal", "Pepe": "Portugal", "Nani": "Portugal", "Renato Sanches": "Portugal", "Raphaël Guerreiro": "Portugal", "João Moutinho": "Portugal", "Danilo Pereira": "Portugal", "Júlio César": "Brasil", "Maicon": "Brasil", "Éder Militão": "Brasil", "Ronaldo Nazário": "Brasil", "Ronaldinho": "Brasil", "Rivaldo": "Brasil", "Roberto Carlos": "Brasil", "Cafu": "Brasil", "Kaká": "Brasil", "Dida": "Brasil", "Lúcio": "Brasil", "Edmilson": "Brasil", "Gilberto Silva": "Brasil", "Robinho": "Brasil", "Dani Alves": "Brasil", "Thiago Silva": "Brasil", "Casemiro": "Brasil", "Philippe Coutinho": "Brasil", "Gabriel Jesus": "Brasil", "Alisson Becker": "Brasil", "Fabinho": "Brasil", "Roberto Firmino": "Brasil", "Arthur Melo": "Brasil", "Danilo": "Brasil", "Alex Sandro": "Brasil", "Willian": "Brasil", "Marquinhos": "Brasil", "Sergio Agüero": "Argentina", "Lionel Messi": "Argentina", "Ángel Di María": "Argentina", "Julián Álvarez": "Argentina", "Leandro Paredes": "Argentina", "Nicolás Otamendi": "Argentina", "Lautaro Martínez": "Argentina", "Rodrigo De Paul": "Argentina", "Ángel Correa": "Argentina", "Exequiel Palacios": "Argentina", "Alexis Mac Allister": "Argentina", "Paulo Dybala": "Argentina", "Diego Maradona": "Argentina", "Luis Suárez": "Uruguai", "Edinson Cavani": "Uruguai", "Diego Forlán": "Uruguai", "Diego Godín": "Uruguai", "Alexis Sánchez": "Xile", "Arturo Vidal": "Xile", "Claudio Bravo": "Xile", "Mauricio Isla": "Xile", "Marco van Basten": "Països Baixos", "Ruud Gullit": "Països Baixos", "Frank Rijkaard": "Països Baixos", "Ronald Koeman": "Països Baixos", "Lieke Martens": "Països Baixos", "Peter Schmeichel": "Dinamarca", "Lucy Bronze": "Anglaterra", "Keira Walsh": "Anglaterra"};
-window.ALIES = {"Cristiano Ronaldo": ["cristiano", "cr7"], "Ronaldo Nazário": ["ronaldo", "fenomeno", "r9", "ronaldo nazario"], "Lionel Messi": ["leo", "pulga"], "Xavi Hernández": ["xavi"], "Andrés Iniesta": ["iniesta"], "Cesc Fàbregas": ["cesc"], "Gerard Piqué": ["pique"], "Dani Alves": ["alves", "daniel alves"], "Zinedine Zidane": ["zizou"], "Diego Maradona": ["diego armando"], "Luis Suárez": ["luis suarez", "pistolero"], "Aitana Bonmatí": ["aitana"], "Alèxia Putellas": ["alexia", "putellas"], "Pepe": ["kepler"], "Alisson Becker": ["alisson"], "Ángel Di María": ["fideo", "di maria"], "Jenni Hermoso": ["jennifer hermoso"], "Pedro": ["pedro rodriguez"], "Kaká": ["kaka"], "N'Golo Kanté": ["kante"], "Mesut Özil": ["ozil"], "Thomas Müller": ["muller"], "Gerd Müller": ["gerd muller"], "Lamine Yamal": ["yamal"], "Éder Militão": ["militao"], "Sergio Agüero": ["kun", "aguero"], "Víctor Valdés": ["valdes"]};
+window.ALIES = {"Cristiano Ronaldo": ["cristiano", "cr7"], "Ronaldo Nazário": ["ronaldo", "fenomeno", "r9", "ronaldo nazario"], "Lionel Messi": ["leo", "pulga"], "Xavi Hernández": ["xavi"], "Andrés Iniesta": ["iniesta"], "Cesc Fàbregas": ["cesc"], "Gerard Piqué": ["pique"], "Dani Alves": ["alves", "daniel alves"], "Zinedine Zidane": ["zizou"], "Diego Maradona": ["diego armando"], "Luis Suárez": ["luis suarez", "pistolero"], "Aitana Bonmatí": ["aitana"], "Alèxia Putellas": ["alexia", "putellas"], "Pepe": ["kepler"], "Alisson Becker": ["alisson"], "Ángel Di María": ["fideo", "di maria"], "Jenni Hermoso": ["jennifer hermoso"], "Pedro": ["pedro rodriguez"], "Kaká": ["kaka"], "N'Golo Kanté": ["kante"], "Mesut Özil": ["ozil"], "Thomas Müller": ["muller"], "Gerd Müller": ["gerd muller"], "Lamine Yamal": ["lamine"], "Éder Militão": ["militao"], "Sergio Agüero": ["kun"], "Víctor Valdés": ["valdes"], "Rodri": ["rodrigo hernandez"], "Vinícius Júnior": ["vinicius"]};
