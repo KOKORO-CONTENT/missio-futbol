@@ -14,7 +14,7 @@ window.CONDICIONS = [
   { t: "Pilota d'Or", k: "pilota" },
   { t: "Guanyador de la Ligue 1", k: "ligue1" },
   { t: "Guanyador de la Champions", k: "champions" },
-  { t: "Bota d'Or de LaLiga", k: "bota" },
+  { t: "Bota d'Or de LaLiga", k: "bota", l: "D", resposta: "Dovbyk" },
   { t: "Golden Boy", k: "golden", l: "C", resposta: "Cubarsí" },
   { t: "Jugador de +1,90 m", k: "mes190" }
 ];
