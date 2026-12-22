@@ -7,7 +7,6 @@ window.NIVELLS = [
   "b": "laliga",
   "jugadors": [
    "Lionel Messi",
-   "Zinedine Zidane",
    "Thierry Henry",
    "Andrés Iniesta",
    "Xavi Hernández",
@@ -24,13 +23,17 @@ window.NIVELLS = [
    "Carles Puyol",
    "David Villa",
    "Xabi Alonso",
+   "Víctor Valdés",
+   "Pedro",
+   "Sami Khedira",
+   "Álvaro Arbeloa"
+  ],
+  "altres": [
+   "Zinedine Zidane",
    "Rivaldo",
    "Roberto Carlos",
    "Lilian Thuram",
-   "Pedro",
-   "Sami Khedira",
    "Paul Breitner",
-   "Álvaro Arbeloa",
    "Edmilson"
   ],
   "eq": {
@@ -45,13 +48,10 @@ window.NIVELLS = [
     "Sergio Busquets",
     "Carles Puyol",
     "David Villa",
-    "Rivaldo",
-    "Lilian Thuram",
-    "Pedro",
-    "Edmilson"
+    "Víctor Valdés",
+    "Pedro"
    ],
    "real-madrid": [
-    "Zinedine Zidane",
     "Iker Casillas",
     "Sergio Ramos",
     "Toni Kroos",
@@ -59,9 +59,7 @@ window.NIVELLS = [
     "Kaká",
     "Ángel Di María",
     "Xabi Alonso",
-    "Roberto Carlos",
     "Sami Khedira",
-    "Paul Breitner",
     "Álvaro Arbeloa"
    ],
    "psg": [
@@ -73,21 +71,15 @@ window.NIVELLS = [
    ],
    "bayern": [
     "Toni Kroos",
-    "Xabi Alonso",
-    "Paul Breitner"
+    "Xabi Alonso"
    ],
    "juventus": [
-    "Zinedine Zidane",
     "Ángel Di María",
-    "Lilian Thuram",
     "Sami Khedira"
    ],
    "inter-miami": [
     "Lionel Messi",
     "Sergio Busquets"
-   ],
-   "inter": [
-    "Roberto Carlos"
    ],
    "chelsea": [
     "Pedro"
@@ -95,7 +87,30 @@ window.NIVELLS = [
    "man-united": [
     "Raphaël Varane",
     "Gerard Piqué",
-    "Ángel Di María"
+    "Ángel Di María",
+    "Víctor Valdés"
+   ]
+  },
+  "eqAltres": {
+   "barcelona": [
+    "Rivaldo",
+    "Lilian Thuram",
+    "Edmilson"
+   ],
+   "real-madrid": [
+    "Zinedine Zidane",
+    "Roberto Carlos",
+    "Paul Breitner"
+   ],
+   "bayern": [
+    "Paul Breitner"
+   ],
+   "juventus": [
+    "Zinedine Zidane",
+    "Lilian Thuram"
+   ],
+   "inter": [
+    "Roberto Carlos"
    ]
   }
  },
@@ -110,6 +125,7 @@ window.NIVELLS = [
    "Julián Álvarez",
    "Pedro"
   ],
+  "altres": [],
   "eq": {
    "barcelona": [
     "Thierry Henry",
@@ -126,7 +142,8 @@ window.NIVELLS = [
    "man-united": [
     "Gerard Piqué"
    ]
-  }
+  },
+  "eqAltres": {}
  },
  {
   "nac": "mundial",
@@ -139,16 +156,17 @@ window.NIVELLS = [
    "Ousmane Dembélé",
    "Ángel Di María",
    "Olivier Giroud",
+   "Lucas Hernández"
+  ],
+  "altres": [
    "Didier Deschamps",
-   "Lucas Hernández",
    "Edmilson"
   ],
   "eq": {
    "barcelona": [
     "Lionel Messi",
     "Thierry Henry",
-    "Ousmane Dembélé",
-    "Edmilson"
+    "Ousmane Dembélé"
    ],
    "real-madrid": [
     "Sergio Ramos",
@@ -165,18 +183,27 @@ window.NIVELLS = [
     "Lucas Hernández"
    ],
    "juventus": [
-    "Ángel Di María",
-    "Didier Deschamps"
+    "Ángel Di María"
    ],
    "inter-miami": [
     "Lionel Messi"
    ],
    "chelsea": [
-    "Olivier Giroud",
-    "Didier Deschamps"
+    "Olivier Giroud"
    ],
    "man-united": [
     "Ángel Di María"
+   ]
+  },
+  "eqAltres": {
+   "barcelona": [
+    "Edmilson"
+   ],
+   "juventus": [
+    "Didier Deschamps"
+   ],
+   "chelsea": [
+    "Didier Deschamps"
    ]
   }
  },
@@ -185,33 +212,31 @@ window.NIVELLS = [
   "a": "champions",
   "b": "seriea",
   "jugadors": [
-   "Zinedine Zidane",
    "Andrea Pirlo",
    "Kaká",
    "Olivier Giroud",
    "Cafu",
-   "Lilian Thuram",
-   "Marcel Desailly",
    "Sami Khedira",
    "Gennaro Gattuso",
    "Alessandro Nesta",
    "Filippo Inzaghi",
-   "Paolo Rossi",
-   "Didier Deschamps",
    "Benjamin Pavard",
    "Marco Materazzi",
    "Lúcio",
    "Dida",
-   "Jürgen Kohler",
-   "Andreas Möller",
    "Massimo Oddo"
   ],
+  "altres": [
+   "Zinedine Zidane",
+   "Lilian Thuram",
+   "Marcel Desailly",
+   "Paolo Rossi",
+   "Didier Deschamps",
+   "Jürgen Kohler",
+   "Andreas Möller"
+  ],
   "eq": {
-   "barcelona": [
-    "Lilian Thuram"
-   ],
    "real-madrid": [
-    "Zinedine Zidane",
     "Kaká",
     "Sami Khedira"
    ],
@@ -221,15 +246,9 @@ window.NIVELLS = [
     "Massimo Oddo"
    ],
    "juventus": [
-    "Zinedine Zidane",
     "Andrea Pirlo",
-    "Lilian Thuram",
     "Sami Khedira",
-    "Filippo Inzaghi",
-    "Paolo Rossi",
-    "Didier Deschamps",
-    "Jürgen Kohler",
-    "Andreas Möller"
+    "Filippo Inzaghi"
    ],
    "inter": [
     "Andrea Pirlo",
@@ -238,7 +257,25 @@ window.NIVELLS = [
     "Lúcio"
    ],
    "chelsea": [
-    "Olivier Giroud",
+    "Olivier Giroud"
+   ]
+  },
+  "eqAltres": {
+   "barcelona": [
+    "Lilian Thuram"
+   ],
+   "real-madrid": [
+    "Zinedine Zidane"
+   ],
+   "juventus": [
+    "Zinedine Zidane",
+    "Lilian Thuram",
+    "Paolo Rossi",
+    "Didier Deschamps",
+    "Jürgen Kohler",
+    "Andreas Möller"
+   ],
+   "chelsea": [
     "Marcel Desailly",
     "Didier Deschamps"
    ]
@@ -252,28 +289,30 @@ window.NIVELLS = [
    "Toni Kroos",
    "Manuel Neuer",
    "Thomas Müller",
-   "Franz Beckenbauer",
-   "Gerd Müller",
    "Xabi Alonso",
    "Philipp Lahm",
    "Bastian Schweinsteiger",
    "Jérôme Boateng",
-   "Bixente Lizarazu",
    "Lucas Hernández",
    "Benjamin Pavard",
-   "Paul Breitner",
    "Lúcio",
    "Corentin Tolisso",
+   "Javi Martínez",
+   "Massimo Oddo"
+  ],
+  "altres": [
+   "Franz Beckenbauer",
+   "Gerd Müller",
+   "Bixente Lizarazu",
+   "Paul Breitner",
    "Sepp Maier",
    "Jürgen Kohler",
-   "Andreas Möller",
-   "Massimo Oddo"
+   "Andreas Möller"
   ],
   "eq": {
    "real-madrid": [
     "Toni Kroos",
-    "Xabi Alonso",
-    "Paul Breitner"
+    "Xabi Alonso"
    ],
    "psg": [
     "Lucas Hernández"
@@ -285,24 +324,16 @@ window.NIVELLS = [
     "Toni Kroos",
     "Manuel Neuer",
     "Thomas Müller",
-    "Franz Beckenbauer",
-    "Gerd Müller",
     "Xabi Alonso",
     "Philipp Lahm",
     "Bastian Schweinsteiger",
     "Jérôme Boateng",
-    "Bixente Lizarazu",
     "Lucas Hernández",
     "Benjamin Pavard",
-    "Paul Breitner",
     "Lúcio",
     "Corentin Tolisso",
-    "Sepp Maier",
+    "Javi Martínez",
     "Massimo Oddo"
-   ],
-   "juventus": [
-    "Jürgen Kohler",
-    "Andreas Möller"
    ],
    "inter": [
     "Benjamin Pavard",
@@ -310,6 +341,22 @@ window.NIVELLS = [
    ],
    "man-united": [
     "Bastian Schweinsteiger"
+   ]
+  },
+  "eqAltres": {
+   "real-madrid": [
+    "Paul Breitner"
+   ],
+   "bayern": [
+    "Franz Beckenbauer",
+    "Gerd Müller",
+    "Bixente Lizarazu",
+    "Paul Breitner",
+    "Sepp Maier"
+   ],
+   "juventus": [
+    "Jürgen Kohler",
+    "Andreas Möller"
    ]
   }
  },
@@ -323,6 +370,7 @@ window.NIVELLS = [
    "Cesc Fàbregas",
    "Pedro"
   ],
+  "altres": [],
   "eq": {
    "barcelona": [
     "Thierry Henry",
@@ -337,7 +385,8 @@ window.NIVELLS = [
    "man-united": [
     "Gerard Piqué"
    ]
-  }
+  },
+  "eqAltres": {}
  },
  {
   "nac": "mundial",
@@ -348,15 +397,16 @@ window.NIVELLS = [
    "Thierry Henry",
    "Sergio Ramos",
    "Ousmane Dembélé",
-   "Ángel Di María",
+   "Ángel Di María"
+  ],
+  "altres": [
    "Edmilson"
   ],
   "eq": {
    "barcelona": [
     "Lionel Messi",
     "Thierry Henry",
-    "Ousmane Dembélé",
-    "Edmilson"
+    "Ousmane Dembélé"
    ],
    "real-madrid": [
     "Sergio Ramos",
@@ -377,6 +427,11 @@ window.NIVELLS = [
    "man-united": [
     "Ángel Di María"
    ]
+  },
+  "eqAltres": {
+   "barcelona": [
+    "Edmilson"
+   ]
   }
  },
  {
@@ -384,24 +439,32 @@ window.NIVELLS = [
   "a": "laliga",
   "b": "seriea",
   "jugadors": [
-   "Zinedine Zidane",
    "Kaká",
-   "Lilian Thuram",
    "Sami Khedira"
   ],
+  "altres": [
+   "Zinedine Zidane",
+   "Lilian Thuram"
+  ],
   "eq": {
-   "barcelona": [
-    "Lilian Thuram"
-   ],
    "real-madrid": [
-    "Zinedine Zidane",
     "Kaká",
     "Sami Khedira"
    ],
    "juventus": [
-    "Zinedine Zidane",
-    "Lilian Thuram",
     "Sami Khedira"
+   ]
+  },
+  "eqAltres": {
+   "barcelona": [
+    "Lilian Thuram"
+   ],
+   "real-madrid": [
+    "Zinedine Zidane"
+   ],
+   "juventus": [
+    "Zinedine Zidane",
+    "Lilian Thuram"
    ]
   }
  },
@@ -411,18 +474,26 @@ window.NIVELLS = [
   "b": "bundesliga",
   "jugadors": [
    "Toni Kroos",
-   "Xabi Alonso",
+   "Xabi Alonso"
+  ],
+  "altres": [
    "Paul Breitner"
   ],
   "eq": {
    "real-madrid": [
     "Toni Kroos",
-    "Xabi Alonso",
-    "Paul Breitner"
+    "Xabi Alonso"
    ],
    "bayern": [
     "Toni Kroos",
-    "Xabi Alonso",
+    "Xabi Alonso"
+   ]
+  },
+  "eqAltres": {
+   "real-madrid": [
+    "Paul Breitner"
+   ],
+   "bayern": [
     "Paul Breitner"
    ]
   }
@@ -433,17 +504,23 @@ window.NIVELLS = [
   "b": "ligue1",
   "jugadors": [
    "Thierry Henry",
-   "Emmanuel Petit",
-   "Fabien Barthez",
    "Benjamin Mendy"
+  ],
+  "altres": [
+   "Emmanuel Petit",
+   "Fabien Barthez"
   ],
   "eq": {
    "barcelona": [
-    "Thierry Henry",
-    "Emmanuel Petit"
+    "Thierry Henry"
    ],
    "man-city": [
     "Benjamin Mendy"
+   ]
+  },
+  "eqAltres": {
+   "barcelona": [
+    "Emmanuel Petit"
    ],
    "chelsea": [
     "Emmanuel Petit"
@@ -460,9 +537,11 @@ window.NIVELLS = [
   "jugadors": [
    "Gianluigi Buffon",
    "Olivier Giroud",
-   "David Trezeguet",
-   "Didier Deschamps",
    "Blaise Matuidi"
+  ],
+  "altres": [
+   "David Trezeguet",
+   "Didier Deschamps"
   ],
   "eq": {
    "psg": [
@@ -471,15 +550,21 @@ window.NIVELLS = [
    ],
    "juventus": [
     "Gianluigi Buffon",
-    "David Trezeguet",
-    "Didier Deschamps",
     "Blaise Matuidi"
    ],
    "inter-miami": [
     "Blaise Matuidi"
    ],
    "chelsea": [
-    "Olivier Giroud",
+    "Olivier Giroud"
+   ]
+  },
+  "eqAltres": {
+   "juventus": [
+    "David Trezeguet",
+    "Didier Deschamps"
+   ],
+   "chelsea": [
     "Didier Deschamps"
    ]
   }
@@ -489,32 +574,42 @@ window.NIVELLS = [
   "a": "seriea",
   "b": "bundesliga",
   "jugadors": [
-   "Lothar Matthäus",
    "Benjamin Pavard",
    "Lúcio",
-   "Andreas Brehme",
    "Andrea Barzagli",
-   "Jürgen Kohler",
-   "Andreas Möller",
    "Massimo Oddo"
+  ],
+  "altres": [
+   "Lothar Matthäus",
+   "Andreas Brehme",
+   "Jürgen Kohler",
+   "Andreas Möller"
   ],
   "eq": {
    "bayern": [
-    "Lothar Matthäus",
     "Benjamin Pavard",
     "Lúcio",
-    "Andreas Brehme",
     "Massimo Oddo"
    ],
    "juventus": [
-    "Andrea Barzagli",
+    "Andrea Barzagli"
+   ],
+   "inter": [
+    "Benjamin Pavard",
+    "Lúcio"
+   ]
+  },
+  "eqAltres": {
+   "bayern": [
+    "Lothar Matthäus",
+    "Andreas Brehme"
+   ],
+   "juventus": [
     "Jürgen Kohler",
     "Andreas Möller"
    ],
    "inter": [
     "Lothar Matthäus",
-    "Benjamin Pavard",
-    "Lúcio",
     "Andreas Brehme"
    ]
   }
@@ -525,7 +620,6 @@ window.NIVELLS = [
   "b": "laliga",
   "jugadors": [
    "Cristiano Ronaldo",
-   "Zinedine Zidane",
    "Thierry Henry",
    "Andrés Iniesta",
    "Xavi Hernández",
@@ -537,14 +631,19 @@ window.NIVELLS = [
    "David Villa",
    "Xabi Alonso",
    "Dani Carvajal",
-   "Lilian Thuram",
+   "Víctor Valdés",
    "Pedro",
    "Jordi Alba",
    "Álvaro Morata",
-   "Ronald Koeman",
    "Pepe",
    "Álvaro Arbeloa",
-   "Nacho Fernández"
+   "Nacho Fernández",
+   "Joselu"
+  ],
+  "altres": [
+   "Zinedine Zidane",
+   "Lilian Thuram",
+   "Ronald Koeman"
   ],
   "eq": {
    "barcelona": [
@@ -555,14 +654,12 @@ window.NIVELLS = [
     "Sergio Busquets",
     "Carles Puyol",
     "David Villa",
-    "Lilian Thuram",
+    "Víctor Valdés",
     "Pedro",
-    "Jordi Alba",
-    "Ronald Koeman"
+    "Jordi Alba"
    ],
    "real-madrid": [
     "Cristiano Ronaldo",
-    "Zinedine Zidane",
     "Iker Casillas",
     "Sergio Ramos",
     "Xabi Alonso",
@@ -570,7 +667,8 @@ window.NIVELLS = [
     "Álvaro Morata",
     "Pepe",
     "Álvaro Arbeloa",
-    "Nacho Fernández"
+    "Nacho Fernández",
+    "Joselu"
    ],
    "psg": [
     "Sergio Ramos"
@@ -580,8 +678,6 @@ window.NIVELLS = [
    ],
    "juventus": [
     "Cristiano Ronaldo",
-    "Zinedine Zidane",
-    "Lilian Thuram",
     "Álvaro Morata"
    ],
    "inter-miami": [
@@ -594,7 +690,21 @@ window.NIVELLS = [
    ],
    "man-united": [
     "Cristiano Ronaldo",
-    "Gerard Piqué"
+    "Gerard Piqué",
+    "Víctor Valdés"
+   ]
+  },
+  "eqAltres": {
+   "barcelona": [
+    "Lilian Thuram",
+    "Ronald Koeman"
+   ],
+   "real-madrid": [
+    "Zinedine Zidane"
+   ],
+   "juventus": [
+    "Zinedine Zidane",
+    "Lilian Thuram"
    ]
   }
  },
@@ -607,10 +717,12 @@ window.NIVELLS = [
    "Thierry Henry",
    "Gerard Piqué",
    "Rodri",
-   "Peter Schmeichel",
    "Pedro",
    "Aymeric Laporte",
    "Nani"
+  ],
+  "altres": [
+   "Peter Schmeichel"
   ],
   "eq": {
    "barcelona": [
@@ -623,7 +735,6 @@ window.NIVELLS = [
    ],
    "man-city": [
     "Rodri",
-    "Peter Schmeichel",
     "Aymeric Laporte"
    ],
    "juventus": [
@@ -635,8 +746,15 @@ window.NIVELLS = [
    "man-united": [
     "Cristiano Ronaldo",
     "Gerard Piqué",
-    "Peter Schmeichel",
     "Nani"
+   ]
+  },
+  "eqAltres": {
+   "man-city": [
+    "Peter Schmeichel"
+   ],
+   "man-united": [
+    "Peter Schmeichel"
    ]
   }
  },
@@ -647,10 +765,12 @@ window.NIVELLS = [
   "jugadors": [
    "Thierry Henry",
    "Sergio Ramos",
-   "Michel Platini",
    "Gianluigi Donnarumma",
-   "Didier Deschamps",
    "Fabián Ruiz"
+  ],
+  "altres": [
+   "Michel Platini",
+   "Didier Deschamps"
   ],
   "eq": {
    "barcelona": [
@@ -666,7 +786,9 @@ window.NIVELLS = [
    ],
    "man-city": [
     "Gianluigi Donnarumma"
-   ],
+   ]
+  },
+  "eqAltres": {
    "juventus": [
     "Michel Platini",
     "Didier Deschamps"
@@ -682,6 +804,10 @@ window.NIVELLS = [
   "b": "seriea",
   "jugadors": [
    "Cristiano Ronaldo",
+   "Álvaro Morata",
+   "Gianluigi Donnarumma"
+  ],
+  "altres": [
    "Zinedine Zidane",
    "Michel Platini",
    "Marco van Basten",
@@ -689,19 +815,13 @@ window.NIVELLS = [
    "Frank Rijkaard",
    "Lilian Thuram",
    "Marcel Desailly",
-   "Álvaro Morata",
-   "Gianluigi Donnarumma",
    "Didier Deschamps",
    "Jürgen Kohler",
    "Andreas Möller"
   ],
   "eq": {
-   "barcelona": [
-    "Lilian Thuram"
-   ],
    "real-madrid": [
     "Cristiano Ronaldo",
-    "Zinedine Zidane",
     "Álvaro Morata"
    ],
    "psg": [
@@ -712,21 +832,33 @@ window.NIVELLS = [
    ],
    "juventus": [
     "Cristiano Ronaldo",
+    "Álvaro Morata"
+   ],
+   "chelsea": [
+    "Álvaro Morata"
+   ],
+   "man-united": [
+    "Cristiano Ronaldo"
+   ]
+  },
+  "eqAltres": {
+   "barcelona": [
+    "Lilian Thuram"
+   ],
+   "real-madrid": [
+    "Zinedine Zidane"
+   ],
+   "juventus": [
     "Zinedine Zidane",
     "Michel Platini",
     "Lilian Thuram",
-    "Álvaro Morata",
     "Didier Deschamps",
     "Jürgen Kohler",
     "Andreas Möller"
    ],
    "chelsea": [
     "Marcel Desailly",
-    "Álvaro Morata",
     "Didier Deschamps"
-   ],
-   "man-united": [
-    "Cristiano Ronaldo"
    ]
   }
  },
@@ -735,9 +867,12 @@ window.NIVELLS = [
   "a": "champions",
   "b": "bundesliga",
   "jugadors": [
+   "Xabi Alonso",
+   "Javi Martínez"
+  ],
+  "altres": [
    "Franz Beckenbauer",
    "Gerd Müller",
-   "Xabi Alonso",
    "Bixente Lizarazu",
    "Matthias Sammer",
    "Sepp Maier",
@@ -749,9 +884,14 @@ window.NIVELLS = [
     "Xabi Alonso"
    ],
    "bayern": [
+    "Xabi Alonso",
+    "Javi Martínez"
+   ]
+  },
+  "eqAltres": {
+   "bayern": [
     "Franz Beckenbauer",
     "Gerd Müller",
-    "Xabi Alonso",
     "Bixente Lizarazu",
     "Sepp Maier"
    ],
@@ -776,6 +916,7 @@ window.NIVELLS = [
    "Pedro",
    "Ferran Torres"
   ],
+  "altres": [],
   "eq": {
    "barcelona": [
     "Thierry Henry",
@@ -801,7 +942,8 @@ window.NIVELLS = [
     "Cristiano Ronaldo",
     "Gerard Piqué"
    ]
-  }
+  },
+  "eqAltres": {}
  },
  {
   "nac": "eurocopa",
@@ -811,6 +953,7 @@ window.NIVELLS = [
    "Thierry Henry",
    "Sergio Ramos"
   ],
+  "altres": [],
   "eq": {
    "barcelona": [
     "Thierry Henry"
@@ -821,7 +964,8 @@ window.NIVELLS = [
    "psg": [
     "Sergio Ramos"
    ]
-  }
+  },
+  "eqAltres": {}
  },
  {
   "nac": "eurocopa",
@@ -829,128 +973,38 @@ window.NIVELLS = [
   "b": "seriea",
   "jugadors": [
    "Cristiano Ronaldo",
-   "Zinedine Zidane",
-   "Lilian Thuram",
    "Álvaro Morata"
   ],
+  "altres": [
+   "Zinedine Zidane",
+   "Lilian Thuram"
+  ],
   "eq": {
+   "real-madrid": [
+    "Cristiano Ronaldo",
+    "Álvaro Morata"
+   ],
+   "juventus": [
+    "Cristiano Ronaldo",
+    "Álvaro Morata"
+   ],
+   "chelsea": [
+    "Álvaro Morata"
+   ],
+   "man-united": [
+    "Cristiano Ronaldo"
+   ]
+  },
+  "eqAltres": {
    "barcelona": [
     "Lilian Thuram"
    ],
    "real-madrid": [
-    "Cristiano Ronaldo",
+    "Zinedine Zidane"
+   ],
+   "juventus": [
     "Zinedine Zidane",
-    "Álvaro Morata"
-   ],
-   "juventus": [
-    "Cristiano Ronaldo",
-    "Zinedine Zidane",
-    "Lilian Thuram",
-    "Álvaro Morata"
-   ],
-   "chelsea": [
-    "Álvaro Morata"
-   ],
-   "man-united": [
-    "Cristiano Ronaldo"
-   ]
-  }
- },
- {
-  "nac": "eurocopa",
-  "a": "premier",
-  "b": "ligue1",
-  "jugadors": [
-   "Thierry Henry",
-   "Emmanuel Petit",
-   "Fabien Barthez"
-  ],
-  "eq": {
-   "barcelona": [
-    "Thierry Henry",
-    "Emmanuel Petit"
-   ],
-   "chelsea": [
-    "Emmanuel Petit"
-   ],
-   "man-united": [
-    "Fabien Barthez"
-   ]
-  }
- },
- {
-  "nac": "eurocopa",
-  "a": "premier",
-  "b": "seriea",
-  "jugadors": [
-   "Cristiano Ronaldo",
-   "Patrick Vieira"
-  ],
-  "eq": {
-   "real-madrid": [
-    "Cristiano Ronaldo"
-   ],
-   "man-city": [
-    "Patrick Vieira"
-   ],
-   "juventus": [
-    "Cristiano Ronaldo",
-    "Patrick Vieira"
-   ],
-   "inter": [
-    "Patrick Vieira"
-   ],
-   "man-united": [
-    "Cristiano Ronaldo"
-   ]
-  }
- },
- {
-  "nac": "eurocopa",
-  "a": "ligue1",
-  "b": "seriea",
-  "jugadors": [
-   "Michel Platini",
-   "David Trezeguet",
-   "Gianluigi Donnarumma",
-   "Didier Deschamps"
-  ],
-  "eq": {
-   "psg": [
-    "Gianluigi Donnarumma"
-   ],
-   "man-city": [
-    "Gianluigi Donnarumma"
-   ],
-   "juventus": [
-    "Michel Platini",
-    "David Trezeguet",
-    "Didier Deschamps"
-   ],
-   "chelsea": [
-    "Didier Deschamps"
-   ]
-  }
- },
- {
-  "nac": "eurocopa",
-  "a": "seriea",
-  "b": "bundesliga",
-  "jugadors": [
-   "Lothar Matthäus",
-   "Jürgen Kohler",
-   "Andreas Möller"
-  ],
-  "eq": {
-   "bayern": [
-    "Lothar Matthäus"
-   ],
-   "juventus": [
-    "Jürgen Kohler",
-    "Andreas Möller"
-   ],
-   "inter": [
-    "Lothar Matthäus"
+    "Lilian Thuram"
    ]
   }
  },
@@ -965,12 +1019,15 @@ window.NIVELLS = [
    "Kaká",
    "Dani Alves",
    "Ángel Di María",
-   "Rivaldo",
-   "Roberto Carlos",
    "Casemiro",
+   "Éder Militão",
    "Philippe Coutinho",
    "Claudio Bravo",
    "Danilo"
+  ],
+  "altres": [
+   "Rivaldo",
+   "Roberto Carlos"
   ],
   "eq": {
    "barcelona": [
@@ -978,15 +1035,14 @@ window.NIVELLS = [
     "Ronaldinho",
     "Luis Suárez",
     "Dani Alves",
-    "Rivaldo",
     "Philippe Coutinho",
     "Claudio Bravo"
    ],
    "real-madrid": [
     "Kaká",
     "Ángel Di María",
-    "Roberto Carlos",
     "Casemiro",
+    "Éder Militão",
     "Danilo"
    ],
    "psg": [
@@ -1011,12 +1067,20 @@ window.NIVELLS = [
     "Lionel Messi",
     "Luis Suárez"
    ],
-   "inter": [
-    "Roberto Carlos"
-   ],
    "man-united": [
     "Ángel Di María",
     "Casemiro"
+   ]
+  },
+  "eqAltres": {
+   "barcelona": [
+    "Rivaldo"
+   ],
+   "real-madrid": [
+    "Roberto Carlos"
+   ],
+   "inter": [
+    "Roberto Carlos"
    ]
   }
  },
@@ -1031,6 +1095,7 @@ window.NIVELLS = [
    "Roberto Firmino",
    "Danilo"
   ],
+  "altres": [],
   "eq": {
    "real-madrid": [
     "Danilo"
@@ -1042,7 +1107,8 @@ window.NIVELLS = [
    "juventus": [
     "Danilo"
    ]
-  }
+  },
+  "eqAltres": {}
  },
  {
   "nac": "copaamerica",
@@ -1056,6 +1122,7 @@ window.NIVELLS = [
    "Marquinhos",
    "Fabinho"
   ],
+  "altres": [],
   "eq": {
    "barcelona": [
     "Lionel Messi",
@@ -1084,7 +1151,8 @@ window.NIVELLS = [
    "man-united": [
     "Ángel Di María"
    ]
-  }
+  },
+  "eqAltres": {}
  },
  {
   "nac": "copaamerica",
@@ -1096,9 +1164,12 @@ window.NIVELLS = [
    "Thiago Silva",
    "Cafu",
    "Lúcio",
+   "Júlio César",
+   "Maicon",
    "Dida",
    "Danilo"
   ],
+  "altres": [],
   "eq": {
    "barcelona": [
     "Dani Alves"
@@ -1112,6 +1183,7 @@ window.NIVELLS = [
     "Thiago Silva"
    ],
    "man-city": [
+    "Maicon",
     "Danilo"
    ],
    "bayern": [
@@ -1122,12 +1194,15 @@ window.NIVELLS = [
     "Danilo"
    ],
    "inter": [
-    "Lúcio"
+    "Lúcio",
+    "Júlio César",
+    "Maicon"
    ],
    "chelsea": [
     "Thiago Silva"
    ]
-  }
+  },
+  "eqAltres": {}
  },
  {
   "nac": "copaamerica",
@@ -1137,6 +1212,7 @@ window.NIVELLS = [
    "Philippe Coutinho",
    "Lúcio"
   ],
+  "altres": [],
   "eq": {
    "barcelona": [
     "Philippe Coutinho"
@@ -1148,7 +1224,8 @@ window.NIVELLS = [
    "inter": [
     "Lúcio"
    ]
-  }
+  },
+  "eqAltres": {}
  },
  {
   "nac": "copaamerica",
@@ -1159,6 +1236,7 @@ window.NIVELLS = [
    "Dani Alves",
    "Ángel Di María"
   ],
+  "altres": [],
   "eq": {
    "barcelona": [
     "Lionel Messi",
@@ -1182,7 +1260,8 @@ window.NIVELLS = [
    "man-united": [
     "Ángel Di María"
    ]
-  }
+  },
+  "eqAltres": {}
  },
  {
   "nac": "copaamerica",
@@ -1198,6 +1277,7 @@ window.NIVELLS = [
    "Danilo",
    "Arthur Melo"
   ],
+  "altres": [],
   "eq": {
    "barcelona": [
     "Dani Alves",
@@ -1234,7 +1314,8 @@ window.NIVELLS = [
    "man-united": [
     "Alexis Sánchez"
    ]
-  }
+  },
+  "eqAltres": {}
  },
  {
   "nac": "copaamerica",
@@ -1244,6 +1325,7 @@ window.NIVELLS = [
    "Arturo Vidal",
    "Philippe Coutinho"
   ],
+  "altres": [],
   "eq": {
    "barcelona": [
     "Arturo Vidal",
@@ -1259,7 +1341,8 @@ window.NIVELLS = [
    "inter": [
     "Arturo Vidal"
    ]
-  }
+  },
+  "eqAltres": {}
  },
  {
   "nac": "copaamerica",
@@ -1269,6 +1352,7 @@ window.NIVELLS = [
    "Dani Alves",
    "Thiago Silva"
   ],
+  "altres": [],
   "eq": {
    "barcelona": [
     "Dani Alves"
@@ -1283,7 +1367,8 @@ window.NIVELLS = [
    "chelsea": [
     "Thiago Silva"
    ]
-  }
+  },
+  "eqAltres": {}
  },
  {
   "nac": "copaamerica",
@@ -1293,6 +1378,7 @@ window.NIVELLS = [
    "Arturo Vidal",
    "Lúcio"
   ],
+  "altres": [],
   "eq": {
    "barcelona": [
     "Arturo Vidal"
@@ -1308,7 +1394,8 @@ window.NIVELLS = [
     "Arturo Vidal",
     "Lúcio"
    ]
-  }
+  },
+  "eqAltres": {}
  },
  {
   "nac": "mundial-f",
@@ -1324,6 +1411,7 @@ window.NIVELLS = [
    "Irene Paredes",
    "Cata Coll"
   ],
+  "altres": [],
   "eq": {
    "barcelona": [
     "Alèxia Putellas",
@@ -1338,7 +1426,8 @@ window.NIVELLS = [
    "psg": [
     "Irene Paredes"
    ]
-  }
+  },
+  "eqAltres": {}
  },
  {
   "nac": "eurocopa-f",
@@ -1349,6 +1438,7 @@ window.NIVELLS = [
    "Keira Walsh",
    "Lieke Martens"
   ],
+  "altres": [],
   "eq": {
    "barcelona": [
     "Lucy Bronze",
@@ -1365,8 +1455,9 @@ window.NIVELLS = [
    "chelsea": [
     "Lucy Bronze"
    ]
-  }
+  },
+  "eqAltres": {}
  }
 ];
-window.PAIS = {"Zinedine Zidane": "França", "Didier Deschamps": "França", "Lilian Thuram": "França", "Marcel Desailly": "França", "Emmanuel Petit": "França", "Thierry Henry": "França", "David Trezeguet": "França", "Patrick Vieira": "França", "Fabien Barthez": "França", "Bixente Lizarazu": "França", "Laurent Blanc": "França", "Robert Pires": "França", "Paul Pogba": "França", "N'Golo Kanté": "França", "Raphaël Varane": "França", "Olivier Giroud": "França", "Ousmane Dembélé": "França", "Lucas Hernández": "França", "Benjamin Pavard": "França", "Corentin Tolisso": "França", "Benjamin Mendy": "França", "Samuel Umtiti": "França", "Blaise Matuidi": "França", "Michel Platini": "França", "Andrés Iniesta": "Espanya", "Xavi Hernández": "Espanya", "Iker Casillas": "Espanya", "Carles Puyol": "Espanya", "Gerard Piqué": "Espanya", "Sergio Busquets": "Espanya", "David Villa": "Espanya", "Fernando Torres": "Espanya", "Cesc Fàbregas": "Espanya", "Xabi Alonso": "Espanya", "Sergio Ramos": "Espanya", "David Silva": "Espanya", "Pedro": "Espanya", "Jesús Navas": "Espanya", "Juan Mata": "Espanya", "Álvaro Arbeloa": "Espanya", "Pepe Reina": "Espanya", "Fernando Llorente": "Espanya", "Raúl Albiol": "Espanya", "Jordi Alba": "Espanya", "Rodri": "Espanya", "Dani Carvajal": "Espanya", "Nacho Fernández": "Espanya", "Aymeric Laporte": "Espanya", "Álvaro Morata": "Espanya", "Lamine Yamal": "Espanya", "Pedri": "Espanya", "Dani Olmo": "Espanya", "Ferran Torres": "Espanya", "Fabián Ruiz": "Espanya", "Alèxia Putellas": "Espanya", "Aitana Bonmatí": "Espanya", "Salma Paralluelo": "Espanya", "Jenni Hermoso": "Espanya", "Mariona Caldentey": "Espanya", "Ona Batlle": "Espanya", "Irene Paredes": "Espanya", "Cata Coll": "Espanya", "Manuel Neuer": "Alemanya", "Toni Kroos": "Alemanya", "Thomas Müller": "Alemanya", "Jérôme Boateng": "Alemanya", "Philipp Lahm": "Alemanya", "Bastian Schweinsteiger": "Alemanya", "Mesut Özil": "Alemanya", "Sami Khedira": "Alemanya", "Mats Hummels": "Alemanya", "Mario Götze": "Alemanya", "Miroslav Klose": "Alemanya", "Julian Draxler": "Alemanya", "Lukas Podolski": "Alemanya", "Lothar Matthäus": "Alemanya", "Andreas Brehme": "Alemanya", "Jürgen Kohler": "Alemanya", "Andreas Möller": "Alemanya", "Matthias Sammer": "Alemanya", "Oliver Bierhoff": "Alemanya", "Franz Beckenbauer": "Alemanya", "Gerd Müller": "Alemanya", "Sepp Maier": "Alemanya", "Paul Breitner": "Alemanya", "Andrea Pirlo": "Itàlia", "Gianluigi Buffon": "Itàlia", "Fabio Cannavaro": "Itàlia", "Francesco Totti": "Itàlia", "Gennaro Gattuso": "Itàlia", "Alessandro Nesta": "Itàlia", "Filippo Inzaghi": "Itàlia", "Marco Materazzi": "Itàlia", "Andrea Barzagli": "Itàlia", "Massimo Oddo": "Itàlia", "Paolo Rossi": "Itàlia", "Gianluigi Donnarumma": "Itàlia", "Giorgio Chiellini": "Itàlia", "Leonardo Bonucci": "Itàlia", "Marco Verratti": "Itàlia", "Jorginho": "Itàlia", "Nicolò Barella": "Itàlia", "Leonardo Spinazzola": "Itàlia", "Federico Chiesa": "Itàlia", "Emerson Palmieri": "Itàlia", "Federico Bernardeschi": "Itàlia", "Giovanni Di Lorenzo": "Itàlia", "Cristiano Ronaldo": "Portugal", "Pepe": "Portugal", "Nani": "Portugal", "Renato Sanches": "Portugal", "Raphaël Guerreiro": "Portugal", "João Moutinho": "Portugal", "Danilo Pereira": "Portugal", "Ronaldo Nazário": "Brasil", "Ronaldinho": "Brasil", "Rivaldo": "Brasil", "Roberto Carlos": "Brasil", "Cafu": "Brasil", "Kaká": "Brasil", "Dida": "Brasil", "Lúcio": "Brasil", "Edmilson": "Brasil", "Gilberto Silva": "Brasil", "Robinho": "Brasil", "Dani Alves": "Brasil", "Thiago Silva": "Brasil", "Casemiro": "Brasil", "Philippe Coutinho": "Brasil", "Gabriel Jesus": "Brasil", "Alisson Becker": "Brasil", "Fabinho": "Brasil", "Roberto Firmino": "Brasil", "Arthur Melo": "Brasil", "Danilo": "Brasil", "Alex Sandro": "Brasil", "Willian": "Brasil", "Marquinhos": "Brasil", "Lionel Messi": "Argentina", "Ángel Di María": "Argentina", "Julián Álvarez": "Argentina", "Leandro Paredes": "Argentina", "Nicolás Otamendi": "Argentina", "Lautaro Martínez": "Argentina", "Rodrigo De Paul": "Argentina", "Ángel Correa": "Argentina", "Exequiel Palacios": "Argentina", "Alexis Mac Allister": "Argentina", "Paulo Dybala": "Argentina", "Diego Maradona": "Argentina", "Luis Suárez": "Uruguai", "Edinson Cavani": "Uruguai", "Diego Forlán": "Uruguai", "Diego Godín": "Uruguai", "Alexis Sánchez": "Xile", "Arturo Vidal": "Xile", "Claudio Bravo": "Xile", "Mauricio Isla": "Xile", "Marco van Basten": "Països Baixos", "Ruud Gullit": "Països Baixos", "Frank Rijkaard": "Països Baixos", "Ronald Koeman": "Països Baixos", "Lieke Martens": "Països Baixos", "Peter Schmeichel": "Dinamarca", "Lucy Bronze": "Anglaterra", "Keira Walsh": "Anglaterra"};
-window.ALIES = {"Cristiano Ronaldo": ["cristiano", "cr7"], "Ronaldo Nazário": ["ronaldo", "fenomeno", "r9", "ronaldo nazario"], "Lionel Messi": ["leo", "pulga"], "Xavi Hernández": ["xavi"], "Andrés Iniesta": ["iniesta"], "Cesc Fàbregas": ["cesc"], "Gerard Piqué": ["pique"], "Dani Alves": ["alves", "daniel alves"], "Zinedine Zidane": ["zizou"], "Diego Maradona": ["diego armando"], "Luis Suárez": ["luis suarez", "pistolero"], "Aitana Bonmatí": ["aitana"], "Alèxia Putellas": ["alexia", "putellas"], "Pepe": ["kepler"], "Alisson Becker": ["alisson"], "Ángel Di María": ["fideo", "di maria"], "Jenni Hermoso": ["jennifer hermoso"], "Pedro": ["pedro rodriguez"], "Kaká": ["kaka"], "N'Golo Kanté": ["kante"], "Mesut Özil": ["ozil"], "Thomas Müller": ["muller"], "Gerd Müller": ["gerd muller"], "Lamine Yamal": ["yamal"]};
+window.PAIS = {"Zinedine Zidane": "França", "Didier Deschamps": "França", "Lilian Thuram": "França", "Marcel Desailly": "França", "Emmanuel Petit": "França", "Thierry Henry": "França", "David Trezeguet": "França", "Patrick Vieira": "França", "Fabien Barthez": "França", "Bixente Lizarazu": "França", "Laurent Blanc": "França", "Robert Pires": "França", "Paul Pogba": "França", "N'Golo Kanté": "França", "Raphaël Varane": "França", "Olivier Giroud": "França", "Ousmane Dembélé": "França", "Lucas Hernández": "França", "Benjamin Pavard": "França", "Corentin Tolisso": "França", "Benjamin Mendy": "França", "Samuel Umtiti": "França", "Blaise Matuidi": "França", "Michel Platini": "França", "Víctor Valdés": "Espanya", "Javi Martínez": "Espanya", "Joselu": "Espanya", "Andrés Iniesta": "Espanya", "Xavi Hernández": "Espanya", "Iker Casillas": "Espanya", "Carles Puyol": "Espanya", "Gerard Piqué": "Espanya", "Sergio Busquets": "Espanya", "David Villa": "Espanya", "Fernando Torres": "Espanya", "Cesc Fàbregas": "Espanya", "Xabi Alonso": "Espanya", "Sergio Ramos": "Espanya", "David Silva": "Espanya", "Pedro": "Espanya", "Jesús Navas": "Espanya", "Juan Mata": "Espanya", "Álvaro Arbeloa": "Espanya", "Pepe Reina": "Espanya", "Fernando Llorente": "Espanya", "Raúl Albiol": "Espanya", "Jordi Alba": "Espanya", "Rodri": "Espanya", "Dani Carvajal": "Espanya", "Nacho Fernández": "Espanya", "Aymeric Laporte": "Espanya", "Álvaro Morata": "Espanya", "Lamine Yamal": "Espanya", "Pedri": "Espanya", "Dani Olmo": "Espanya", "Ferran Torres": "Espanya", "Fabián Ruiz": "Espanya", "Alèxia Putellas": "Espanya", "Aitana Bonmatí": "Espanya", "Salma Paralluelo": "Espanya", "Jenni Hermoso": "Espanya", "Mariona Caldentey": "Espanya", "Ona Batlle": "Espanya", "Irene Paredes": "Espanya", "Cata Coll": "Espanya", "Manuel Neuer": "Alemanya", "Toni Kroos": "Alemanya", "Thomas Müller": "Alemanya", "Jérôme Boateng": "Alemanya", "Philipp Lahm": "Alemanya", "Bastian Schweinsteiger": "Alemanya", "Mesut Özil": "Alemanya", "Sami Khedira": "Alemanya", "Mats Hummels": "Alemanya", "Mario Götze": "Alemanya", "Miroslav Klose": "Alemanya", "Julian Draxler": "Alemanya", "Lukas Podolski": "Alemanya", "Lothar Matthäus": "Alemanya", "Andreas Brehme": "Alemanya", "Jürgen Kohler": "Alemanya", "Andreas Möller": "Alemanya", "Matthias Sammer": "Alemanya", "Oliver Bierhoff": "Alemanya", "Franz Beckenbauer": "Alemanya", "Gerd Müller": "Alemanya", "Sepp Maier": "Alemanya", "Paul Breitner": "Alemanya", "Andrea Pirlo": "Itàlia", "Gianluigi Buffon": "Itàlia", "Fabio Cannavaro": "Itàlia", "Francesco Totti": "Itàlia", "Gennaro Gattuso": "Itàlia", "Alessandro Nesta": "Itàlia", "Filippo Inzaghi": "Itàlia", "Marco Materazzi": "Itàlia", "Andrea Barzagli": "Itàlia", "Massimo Oddo": "Itàlia", "Paolo Rossi": "Itàlia", "Gianluigi Donnarumma": "Itàlia", "Giorgio Chiellini": "Itàlia", "Leonardo Bonucci": "Itàlia", "Marco Verratti": "Itàlia", "Jorginho": "Itàlia", "Nicolò Barella": "Itàlia", "Leonardo Spinazzola": "Itàlia", "Federico Chiesa": "Itàlia", "Emerson Palmieri": "Itàlia", "Federico Bernardeschi": "Itàlia", "Giovanni Di Lorenzo": "Itàlia", "Cristiano Ronaldo": "Portugal", "Pepe": "Portugal", "Nani": "Portugal", "Renato Sanches": "Portugal", "Raphaël Guerreiro": "Portugal", "João Moutinho": "Portugal", "Danilo Pereira": "Portugal", "Júlio César": "Brasil", "Maicon": "Brasil", "Éder Militão": "Brasil", "Ronaldo Nazário": "Brasil", "Ronaldinho": "Brasil", "Rivaldo": "Brasil", "Roberto Carlos": "Brasil", "Cafu": "Brasil", "Kaká": "Brasil", "Dida": "Brasil", "Lúcio": "Brasil", "Edmilson": "Brasil", "Gilberto Silva": "Brasil", "Robinho": "Brasil", "Dani Alves": "Brasil", "Thiago Silva": "Brasil", "Casemiro": "Brasil", "Philippe Coutinho": "Brasil", "Gabriel Jesus": "Brasil", "Alisson Becker": "Brasil", "Fabinho": "Brasil", "Roberto Firmino": "Brasil", "Arthur Melo": "Brasil", "Danilo": "Brasil", "Alex Sandro": "Brasil", "Willian": "Brasil", "Marquinhos": "Brasil", "Sergio Agüero": "Argentina", "Lionel Messi": "Argentina", "Ángel Di María": "Argentina", "Julián Álvarez": "Argentina", "Leandro Paredes": "Argentina", "Nicolás Otamendi": "Argentina", "Lautaro Martínez": "Argentina", "Rodrigo De Paul": "Argentina", "Ángel Correa": "Argentina", "Exequiel Palacios": "Argentina", "Alexis Mac Allister": "Argentina", "Paulo Dybala": "Argentina", "Diego Maradona": "Argentina", "Luis Suárez": "Uruguai", "Edinson Cavani": "Uruguai", "Diego Forlán": "Uruguai", "Diego Godín": "Uruguai", "Alexis Sánchez": "Xile", "Arturo Vidal": "Xile", "Claudio Bravo": "Xile", "Mauricio Isla": "Xile", "Marco van Basten": "Països Baixos", "Ruud Gullit": "Països Baixos", "Frank Rijkaard": "Països Baixos", "Ronald Koeman": "Països Baixos", "Lieke Martens": "Països Baixos", "Peter Schmeichel": "Dinamarca", "Lucy Bronze": "Anglaterra", "Keira Walsh": "Anglaterra"};
+window.ALIES = {"Cristiano Ronaldo": ["cristiano", "cr7"], "Ronaldo Nazário": ["ronaldo", "fenomeno", "r9", "ronaldo nazario"], "Lionel Messi": ["leo", "pulga"], "Xavi Hernández": ["xavi"], "Andrés Iniesta": ["iniesta"], "Cesc Fàbregas": ["cesc"], "Gerard Piqué": ["pique"], "Dani Alves": ["alves", "daniel alves"], "Zinedine Zidane": ["zizou"], "Diego Maradona": ["diego armando"], "Luis Suárez": ["luis suarez", "pistolero"], "Aitana Bonmatí": ["aitana"], "Alèxia Putellas": ["alexia", "putellas"], "Pepe": ["kepler"], "Alisson Becker": ["alisson"], "Ángel Di María": ["fideo", "di maria"], "Jenni Hermoso": ["jennifer hermoso"], "Pedro": ["pedro rodriguez"], "Kaká": ["kaka"], "N'Golo Kanté": ["kante"], "Mesut Özil": ["ozil"], "Thomas Müller": ["muller"], "Gerd Müller": ["gerd muller"], "Lamine Yamal": ["yamal"], "Éder Militão": ["militao"], "Sergio Agüero": ["kun", "aguero"], "Víctor Valdés": ["valdes"]};
