@@ -38,3 +38,8 @@ window.ENLLACOS = [
     ["Alexia", "alexia-putellas", "Espanya"],
     ["Aitana", "aitana-bonmati", "Espanya"] ] }
 ];
+// Escut de cada equip (escuts/<fitxer>.png). "Barça · PSG" -> dos escuts.
+window.ESCUTS = { "Inter Miami": "inter-miami", "Argentina": "argentina", "PSG": "psg", "Barça": "barcelona",
+  "Reial Societat": "real-sociedad", "Orlando City": "orlando-city", "Atlètic de Madrid": "atletico", "França": "franca",
+  "Espanyol": "espanyol", "Fenerbahçe": "fenerbahce", "Espanya": "espanya", "Reial Madrid": "real-madrid",
+  "Sporting CP": "sporting", "Braga": "braga", "Wolves": "wolves", "Portugal": "portugal" };
