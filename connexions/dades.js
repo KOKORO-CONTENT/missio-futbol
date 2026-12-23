@@ -10,4 +10,6 @@ window.GRUPS = [
 ];
 // Ordre inicial a la graella (4 columnes × 5 files). Cada número és grup*4 + posició.
 window.ORDRE = [0, 5, 14, 16, 9, 12, 1, 7, 18, 3, 4, 10, 13, 17, 8, 2, 6, 19, 15, 11];
-window.VIDES = 4;
+window.VIDES = 3;   // per grup: en gastar-les surt una pista i se'n donen 3 més
+// Ordre en què es donen les pistes (índex de GRUPS): del més fàcil al més difícil.
+window.PISTES = [1, 0, 2, 4, 3];
