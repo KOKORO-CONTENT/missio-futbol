@@ -101,11 +101,15 @@ window.CATS = {
   "llarg": "Ha guanyat la Copa Amèrica",
   "curt": "campió d'Amèrica"
  },
- "europa": {
-  "nom": "Europa League",
-  "llarg": "Ha guanyat l'Europa League",
-  "curt": "campió d'Europa League",
-  "svg": "<svg viewBox=\"0 0 74 70\"><path d=\"M22 6h30l-3 24q-3 12-8 14v12l11 6v4H22v-4l11-6V44q-5-2-8-14Z\" fill=\"#ff8a00\" stroke=\"#0a0b08\" stroke-width=\"3\"/></svg>"
+ "milan": {
+  "nom": "Milan",
+  "llarg": "Ha jugat al Milan",
+  "curt": "del Milan"
+ },
+ "inter": {
+  "nom": "Inter",
+  "llarg": "Ha jugat a l'Inter",
+  "curt": "de l'Inter"
  },
  "laliga": {
   "nom": "Guanyador La Liga",
@@ -137,23 +141,15 @@ window.CATS = {
   "llarg": "Internacional amb França",
   "curt": "internacional francès"
  },
- "tres": {
-  "nom": "3+ grans lligues",
-  "llarg": "Ha jugat a 3 grans lligues",
-  "curt": "de 3 grans lligues",
-  "svg": "<svg viewBox=\"0 0 74 70\"><circle cx=\"37\" cy=\"35\" r=\"33\" fill=\"#0a0b08\"/><text x=\"37\" y=\"46\" text-anchor=\"middle\" font-family=\"Kanit, Arial Black\" font-style=\"italic\" font-weight=\"900\" font-size=\"30\" fill=\"#25e24b\">3+</text></svg>"
+ "deportivo": {
+  "nom": "Deportivo",
+  "llarg": "Ha jugat al Deportivo",
+  "curt": "del Deportivo"
  },
- "jove": {
-  "nom": "Nascut el 2000 o més",
-  "llarg": "Nascut el 2000 o després",
-  "curt": "nascut des del 2000",
-  "svg": "<svg viewBox=\"0 0 74 70\"><circle cx=\"37\" cy=\"35\" r=\"33\" fill=\"#0a0b08\"/><text x=\"37\" y=\"46\" text-anchor=\"middle\" font-family=\"Kanit, Arial Black\" font-style=\"italic\" font-weight=\"900\" font-size=\"22\" fill=\"#25e24b\">2000</text></svg>"
- },
- "arabia": {
-  "nom": "Lliga saudita",
-  "llarg": "Ha jugat a l'Aràbia Saudita",
-  "curt": "de la lliga saudita",
-  "svg": "<svg viewBox=\"0 0 74 70\"><rect x=\"3\" y=\"11\" width=\"68\" height=\"48\" rx=\"4\" fill=\"#0b6b34\"/><text x=\"37\" y=\"40\" text-anchor=\"middle\" font-family=\"Arial\" font-weight=\"900\" font-size=\"17\" fill=\"#fff\">السعودية</text><path d=\"M19 49h36\" stroke=\"#fff\" stroke-width=\"3\"/></svg>"
+ "lazio": {
+  "nom": "Lazio",
+  "llarg": "Ha jugat a la Lazio",
+  "curt": "de la Lazio"
  }
 };
-window.TAULER = ["athletic", "eurocopa", "madrid", "bayern", "sociedad", "espanya", "laliga", "champions", "liverpool", "valencia", "atletico", "chelsea", "premier", "betis", "argentina", "jove", "arsenal", "mundial", "copaamerica", "psg", "franca", "villarreal", "europa", "brasil", "tres", "arabia", "sevilla", "united", "juventus", "city"];
+window.TAULER = ["betis", "madrid", "bayern", "juventus", "villarreal", "laliga", "champions", "milan", "lazio", "valencia", "psg", "brasil", "inter", "sevilla", "franca", "copaamerica", "argentina", "united", "chelsea", "mundial", "atletico", "liverpool", "premier", "eurocopa", "espanya", "deportivo", "city", "arsenal", "sociedad", "athletic"];
